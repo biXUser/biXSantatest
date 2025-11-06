@@ -4,12 +4,14 @@ Supports both old format (with coordinates) and new format (addresses only)
 """
 import csv
 import json
+import os
 from dataclasses import dataclass
 from typing import List, Dict, Optional
 from datetime import datetime, time
 
 from utils.gifts import get_catalog
 from utils.geocode import get_geocoder
+from utils.paths import get_data_path
 
 
 @dataclass
@@ -90,15 +92,19 @@ class GameSettings:
         return self.reload.get('optimal_trips_threshold', 250)
 
 
-def load_game_settings(filepath: str = 'data/game_settings.json') -> GameSettings:
+def load_game_settings(filepath: str = None) -> GameSettings:
     """Load game settings from JSON file"""
+    if filepath is None:
+        filepath = get_data_path('game_settings.json')
     with open(filepath, 'r') as f:
         data = json.load(f)
     return GameSettings(**data)
 
 
-def load_depot(filepath: str = 'data/santa_depot.csv') -> Depot:
+def load_depot(filepath: str = None) -> Depot:
     """Load depot information from CSV file"""
+    if filepath is None:
+        filepath = get_data_path('santa_depot.csv')
     with open(filepath, 'r') as f:
         reader = csv.DictReader(f)
         row = next(reader)
@@ -275,10 +281,13 @@ def load_children_new_format(filepath: str, settings: GameSettings, gift_catalog
     return children
 
 
-def load_children(filepath: str = 'data/santa_children_1500.csv',
+def load_children(filepath: str = None,
                   settings: GameSettings = None,
                   geocode: bool = False) -> List[Child]:
     """Load children from CSV file (auto-detects format)"""
+    if filepath is None:
+        filepath = get_data_path('santa_children_1500.csv')
+
     if settings is None:
         settings = load_game_settings()
 
@@ -296,18 +305,14 @@ def load_children(filepath: str = 'data/santa_children_1500.csv',
 
 def load_all_data(children_file: str = None, geocode: bool = False):
     """Load all data files and return as tuple"""
-    import os
-
     settings = load_game_settings()
     depot = load_depot()
 
     # Try to find children file
     if children_file is None:
         possible_files = [
-            'data/children_10000.csv',
-            'data/santa_children_1500.csv',
-            'children_10000.csv',
-            'santa_children_1500.csv'
+            get_data_path('children_10000.csv'),
+            get_data_path('santa_children_1500.csv'),
         ]
 
         for f in possible_files:
@@ -316,7 +321,8 @@ def load_all_data(children_file: str = None, geocode: bool = False):
                 break
 
     if children_file is None:
-        raise FileNotFoundError("Could not find children CSV file")
+        # Default to old format
+        children_file = get_data_path('santa_children_1500.csv')
 
     print(f"Loading children from: {children_file}")
     children = load_children(children_file, settings, geocode)
