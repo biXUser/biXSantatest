@@ -90,6 +90,7 @@ class SantaRouter:
             'late_deliveries': 0,
             'capacity_violations': 0,
             'energy_depleted_count': 0,
+            'children_not_delivered': 0,
             'all_delivered': False,
             'all_timewindows_met': True,
             'no_violations': True,
@@ -124,6 +125,7 @@ class SantaRouter:
 
         # Final statistics
         self.stats['total_trips'] = len(self.trips)
+        self.stats['children_not_delivered'] = len(self.undelivered_children)
         self.stats['all_delivered'] = len(self.undelivered_children) == 0
         self.stats['no_violations'] = (
             self.stats['capacity_violations'] == 0 and
@@ -156,8 +158,11 @@ class SantaRouter:
         current_lon = self.depot.longitude
 
         # Load children at depot first (greedy by proximity)
+        # Filter only children with valid coordinates
+        children_with_coords = [c for c in self.undelivered_children if c.has_coordinates()]
+
         to_deliver = []
-        for child in sorted(self.undelivered_children,
+        for child in sorted(children_with_coords,
                            key=lambda c: haversine_distance(self.depot.latitude, self.depot.longitude,
                                                            c.latitude, c.longitude)):
             if self.capacity.can_add_child(child):
