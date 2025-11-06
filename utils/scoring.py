@@ -21,6 +21,20 @@ class ScoreCalculator:
         """
         Calculate total score based on delivery statistics
 
+        NEW SCORE SYSTEM:
+        Bonuses:
+        - +150 all delivered
+        - +40 no time violations
+        - +20 no capacity violations
+        - +20 optimal trips (< 250)
+        - +10 no energy crashes
+
+        Penalties:
+        - -40 per time violation
+        - -20 per capacity violation
+        - -10 per energy depletion
+        - -100 per undelivered child
+
         Args:
             stats: Dictionary containing delivery statistics
 
@@ -44,19 +58,24 @@ class ScoreCalculator:
             score_breakdown['bonuses']['all_timewindows_met'] = bonus
             score_breakdown['total'] += bonus
 
-        if stats.get('no_violations', False):
-            bonus = self.bonuses['no_violations']
-            score_breakdown['bonuses']['no_violations'] = bonus
+        if stats.get('capacity_violations', 0) == 0:
+            bonus = self.bonuses['no_capacity_violations']
+            score_breakdown['bonuses']['no_capacity_violations'] = bonus
             score_breakdown['total'] += bonus
 
-        # Distance bonus (per 100km saved)
-        # Assume baseline is some reasonable distance
-        # For simplicity, we award points based on efficiency
-        total_distance_km = stats.get('total_distance_km', 0)
-        distance_bonus = int(total_distance_km / 100) * self.bonuses['per_100km_saved']
-        if distance_bonus > 0:
-            score_breakdown['bonuses']['distance_efficiency'] = distance_bonus
-            score_breakdown['total'] += distance_bonus
+        # Optimal trips bonus
+        total_trips = stats.get('total_trips', 0)
+        optimal_threshold = self.settings.optimal_trips_threshold
+        if total_trips > 0 and total_trips < optimal_threshold:
+            bonus = self.bonuses['optimal_trips']
+            score_breakdown['bonuses']['optimal_trips'] = bonus
+            score_breakdown['total'] += bonus
+
+        # No energy crashes bonus
+        if stats.get('energy_depleted_count', 0) == 0:
+            bonus = self.bonuses['no_energy_crashes']
+            score_breakdown['bonuses']['no_energy_crashes'] = bonus
+            score_breakdown['total'] += bonus
 
         # Penalties
         late_deliveries = stats.get('late_deliveries', 0)
@@ -75,6 +94,13 @@ class ScoreCalculator:
         if energy_depleted_count > 0:
             penalty = energy_depleted_count * self.penalties['energy_depleted']
             score_breakdown['penalties']['energy_depleted'] = -penalty
+            score_breakdown['total'] -= penalty
+
+        # Undelivered children penalty
+        children_not_delivered = stats.get('children_not_delivered', 0)
+        if children_not_delivered > 0:
+            penalty = children_not_delivered * self.penalties['child_not_delivered']
+            score_breakdown['penalties']['children_not_delivered'] = -penalty
             score_breakdown['total'] -= penalty
 
         return score_breakdown
