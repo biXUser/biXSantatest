@@ -6,6 +6,8 @@ import csv
 from dataclasses import dataclass
 from typing import Dict, Optional
 
+from utils.paths import get_data_path
+
 
 @dataclass
 class Gift:
@@ -18,13 +20,15 @@ class Gift:
 class GiftCatalog:
     """Manages the gift catalog"""
 
-    def __init__(self, filepath: str = 'data/gifts_catalog.csv'):
+    def __init__(self, filepath: str = None):
         """
         Initialize gift catalog
 
         Args:
             filepath: Path to gifts catalog CSV file
         """
+        if filepath is None:
+            filepath = get_data_path('gifts_catalog.csv')
         self.gifts: Dict[str, Gift] = {}
         self.filepath = filepath
         self._load_catalog()
@@ -118,7 +122,7 @@ class GiftCatalog:
 _catalog_instance = None
 
 
-def get_catalog(filepath: str = 'data/gifts_catalog.csv') -> GiftCatalog:
+def get_catalog(filepath: str = None) -> GiftCatalog:
     """
     Get global gift catalog instance (singleton pattern)
 

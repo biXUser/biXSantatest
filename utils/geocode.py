@@ -10,17 +10,21 @@ from urllib.parse import quote
 from urllib.request import urlopen, Request
 from urllib.error import URLError
 
+from utils.paths import get_data_path
+
 
 class Geocoder:
     """Geocode addresses to latitude/longitude coordinates"""
 
-    def __init__(self, cache_file: str = 'data/geocode_cache.json'):
+    def __init__(self, cache_file: str = None):
         """
         Initialize geocoder with cache
 
         Args:
             cache_file: Path to cache file
         """
+        if cache_file is None:
+            cache_file = get_data_path('geocode_cache.json')
         self.cache_file = cache_file
         self.cache = {}
         self.last_request_time = 0
@@ -165,7 +169,7 @@ class Geocoder:
 _geocoder_instance = None
 
 
-def get_geocoder(cache_file: str = 'data/geocode_cache.json') -> Geocoder:
+def get_geocoder(cache_file: str = None) -> Geocoder:
     """
     Get global geocoder instance (singleton pattern)
 
