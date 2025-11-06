@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎅 Santa Route Map</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        #map {
+            height: 80vh;
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .map-legend {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 8px 0;
+            gap: 10px;
+        }
+
+        .legend-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .nice-child { background: #4CAF50; }
+        .naughty-child { background: #f44336; }
+        .depot-marker { background: #2196F3; }
+        .late-delivery { background: #FF9800; }
+
+        .map-controls {
+            margin: 20px 0;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .map-controls button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background: #2196F3;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+
+        .map-controls button:hover {
+            background: #1976D2;
+        }
+
+        .map-controls button.active {
+            background: #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎅 Santa Route Map 🗺️</h1>
+            <nav>
+                <a href="/">Dashboard</a>
+                <a href="/map" class="active">Map View</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="map-legend">
+                <h3>Legend</h3>
+                <div class="legend-item">
+                    <span class="legend-icon nice-child"></span>
+                    <span>Nice Children (Gifts)</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon naughty-child"></span>
+                    <span>Naughty Children (Coal)</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon late-delivery"></span>
+                    <span>Late Delivery (Outside Time Window)</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon depot-marker"></span>
+                    <span>North Pole Depot</span>
+                </div>
+            </section>
+
+            <div class="map-controls">
+                <button onclick="showAllTrips()" class="active" id="btn-all">Show All Trips</button>
+                <button onclick="fitBounds()">Fit to Route</button>
+            </div>
+
+            <div id="map"></div>
+        </main>
+
+        <footer>
+            <p>🎄 Santa Delivery Optimization System v1.0 🎄</p>
+        </footer>
+    </div>
+
+    <script>
+        let map;
+        let routeData;
+        let layers = {
+            routes: L.layerGroup(),
+            deliveries: L.layerGroup(),
+            depot: L.layerGroup()
+        };
+
+        // Initialize map
+        function initMap() {
+            map = L.map('map').setView([30, 0], 2);
+
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '© OpenStreetMap contributors',
+                maxZoom: 18
+            }).addTo(map);
+
+            // Add layer groups
+            layers.routes.addTo(map);
+            layers.deliveries.addTo(map);
+            layers.depot.addTo(map);
+
+            // Load route data
+            loadRouteData();
+        }
+
+        // Load route data from API
+        async function loadRouteData() {
+            try {
+                const response = await fetch('/api/route');
+                routeData = await response.json();
+                displayRoute(routeData);
+            } catch (error) {
+                console.error('Error loading route data:', error);
+            }
+        }
+
+        // Display route on map
+        function displayRoute(geojson) {
+            geojson.features.forEach(feature => {
+                const props = feature.properties;
+
+                if (feature.geometry.type === 'Point') {
+                    if (props.type === 'depot') {
+                        // Depot marker
+                        const marker = L.circleMarker(
+                            [feature.geometry.coordinates[1], feature.geometry.coordinates[0]],
+                            {
+                                radius: 10,
+                                fillColor: '#2196F3',
+                                color: '#fff',
+                                weight: 2,
+                                opacity: 1,
+                                fillOpacity: 0.9
+                            }
+                        );
+
+                        marker.bindPopup(`
+                            <strong>${props.name}</strong><br>
+                            Trip ${props.trip} Start/End
+                        `);
+
+                        marker.addTo(layers.depot);
+
+                    } else if (props.type === 'delivery') {
+                        // Delivery marker
+                        let color = props.nice ? '#4CAF50' : '#f44336';
+                        if (!props.in_time_window) {
+                            color = '#FF9800'; // Orange for late deliveries
+                        }
+
+                        const marker = L.circleMarker(
+                            [feature.geometry.coordinates[1], feature.geometry.coordinates[0]],
+                            {
+                                radius: 6,
+                                fillColor: color,
+                                color: '#fff',
+                                weight: 1,
+                                opacity: 1,
+                                fillOpacity: 0.8
+                            }
+                        );
+
+                        const timeWindow = props.in_time_window ? '✅ On Time' : '⚠️ Late';
+                        const childType = props.nice ? '🎁 Nice' : '🪨 Naughty (Coal)';
+
+                        marker.bindPopup(`
+                            <strong>${props.name}</strong><br>
+                            ${props.city}, ${props.country}<br>
+                            <br>
+                            <strong>Trip:</strong> ${props.trip}<br>
+                            <strong>Stop:</strong> #${props.stop_number}<br>
+                            <strong>Type:</strong> ${childType}<br>
+                            <strong>Status:</strong> ${timeWindow}<br>
+                            <strong>Arrival:</strong> ${new Date(props.arrival_time).toLocaleString()}<br>
+                            ${props.wait_time_min > 0 ? `<strong>Wait Time:</strong> ${props.wait_time_min} min<br>` : ''}
+                        `);
+
+                        marker.addTo(layers.deliveries);
+                    }
+
+                } else if (feature.geometry.type === 'LineString') {
+                    // Route line
+                    const coords = feature.geometry.coordinates.map(c => [c[1], c[0]]);
+                    const color = props.type === 'return' ? '#9E9E9E' : '#2196F3';
+                    const weight = props.type === 'return' ? 2 : 3;
+                    const dashArray = props.type === 'return' ? '5, 10' : null;
+
+                    const line = L.polyline(coords, {
+                        color: color,
+                        weight: weight,
+                        opacity: 0.6,
+                        dashArray: dashArray
+                    });
+
+                    line.bindPopup(`
+                        <strong>${props.type === 'return' ? 'Return to Depot' : 'Delivery Route'}</strong><br>
+                        Trip ${props.trip}<br>
+                        Distance: ${props.distance_km} km
+                    `);
+
+                    line.addTo(layers.routes);
+                }
+            });
+
+            // Fit map to route bounds
+            fitBounds();
+        }
+
+        // Show all trips
+        function showAllTrips() {
+            layers.routes.addTo(map);
+            layers.deliveries.addTo(map);
+            layers.depot.addTo(map);
+        }
+
+        // Fit map to route bounds
+        function fitBounds() {
+            const bounds = L.latLngBounds([]);
+
+            routeData.features.forEach(feature => {
+                if (feature.geometry.type === 'Point') {
+                    bounds.extend([feature.geometry.coordinates[1], feature.geometry.coordinates[0]]);
+                }
+            });
+
+            if (bounds.isValid()) {
+                map.fitBounds(bounds, { padding: [50, 50] });
+            }
+        }
+
+        // Initialize map when page loads
+        window.onload = initMap;
+    </script>
+</body>
+</html>

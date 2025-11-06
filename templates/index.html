@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎅 Santa Delivery Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎅 Santa Delivery Dashboard 🎄</h1>
+            <nav>
+                <a href="/" class="active">Dashboard</a>
+                <a href="/map">Map View</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Score Card -->
+            <section class="score-card">
+                <h2>Final Score</h2>
+                <div class="score-value">{{ score.total }}</div>
+
+                <div class="score-breakdown">
+                    {% if score.bonuses %}
+                    <div class="bonuses">
+                        <h3>Bonuses</h3>
+                        {% for key, value in score.bonuses.items() %}
+                        <div class="score-item bonus">
+                            <span>{{ key.replace('_', ' ').title() }}</span>
+                            <span>+{{ value }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+
+                    {% if score.penalties %}
+                    <div class="penalties">
+                        <h3>Penalties</h3>
+                        {% for key, value in score.penalties.items() %}
+                        <div class="score-item penalty">
+                            <span>{{ key.replace('_', ' ').title() }}</span>
+                            <span>{{ value }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                </div>
+            </section>
+
+            <!-- Statistics Grid -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📦</div>
+                    <div class="stat-value">{{ total_children - stats.get('all_delivered', False) * total_children + (total_children if stats.get('all_delivered', False) else 0) }}</div>
+                    <div class="stat-label">Children Delivered</div>
+                    <div class="stat-detail">Total: {{ total_children }}</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🛷</div>
+                    <div class="stat-value">{{ stats.total_trips }}</div>
+                    <div class="stat-label">Total Trips</div>
+                    <div class="stat-detail">From North Pole</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-value">{{ "%.2f"|format(stats.total_distance_km) }}</div>
+                    <div class="stat-label">Distance (km)</div>
+                    <div class="stat-detail">Total traveled</div>
+                </div>
+
+                <div class="stat-card {% if stats.late_deliveries > 0 %}warning{% endif %}">
+                    <div class="stat-icon">⏰</div>
+                    <div class="stat-value">{{ stats.late_deliveries }}</div>
+                    <div class="stat-label">Late Deliveries</div>
+                    <div class="stat-detail">Outside time window</div>
+                </div>
+
+                <div class="stat-card {% if stats.capacity_violations > 0 %}warning{% endif %}">
+                    <div class="stat-icon">⚖️</div>
+                    <div class="stat-value">{{ stats.capacity_violations }}</div>
+                    <div class="stat-label">Capacity Violations</div>
+                    <div class="stat-detail">Weight/Volume exceeded</div>
+                </div>
+
+                <div class="stat-card {% if stats.energy_depleted_count > 0 %}warning{% endif %}">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-value">{{ stats.energy_depleted_count }}</div>
+                    <div class="stat-label">Energy Depleted</div>
+                    <div class="stat-detail">Ran out of energy</div>
+                </div>
+            </section>
+
+            <!-- Completion Badges -->
+            <section class="badges">
+                <h2>Achievement Badges</h2>
+                <div class="badge-grid">
+                    <div class="badge {% if stats.all_delivered %}achieved{% endif %}">
+                        <div class="badge-icon">✅</div>
+                        <div class="badge-name">All Delivered</div>
+                    </div>
+                    <div class="badge {% if stats.all_timewindows_met %}achieved{% endif %}">
+                        <div class="badge-icon">⏰</div>
+                        <div class="badge-name">Perfect Timing</div>
+                    </div>
+                    <div class="badge {% if stats.no_violations %}achieved{% endif %}">
+                        <div class="badge-icon">🏆</div>
+                        <div class="badge-name">No Violations</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trip Details -->
+            <section class="trips">
+                <h2>Trip Details</h2>
+                <div class="trip-list">
+                    {% for trip in trips %}
+                    <div class="trip-card">
+                        <div class="trip-header">
+                            <h3>Trip {{ trip.trip_number }}</h3>
+                            <span class="trip-stops">{{ trip.stops }} stops</span>
+                        </div>
+                        <div class="trip-details">
+                            <div class="trip-detail">
+                                <strong>Distance:</strong> {{ trip.distance_km }} km
+                            </div>
+                            <div class="trip-detail">
+                                <strong>Start:</strong> {{ trip.start_time }}
+                            </div>
+                            <div class="trip-detail">
+                                <strong>End:</strong> {{ trip.end_time }}
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>🎄 Santa Delivery Optimization System v1.0 🎄</p>
+        </footer>
+    </div>
+</body>
+</html>
