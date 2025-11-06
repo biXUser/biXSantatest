@@ -1,0 +1,1501 @@
+child_id,name,address,city,country,latitude,longitude,timezone,wishlist_item,gift_weight_kg,gift_volume_l,nice,delivery_window_start_local,delivery_window_end_local
+1,Tammy Alexander,90115 Andre Turnpike,Sydney,Australia,-33.884347,151.218962,Australia/Sydney,Drone,1.63,12.09,1,22:00,05:00
+2,Allen Wong,721 Jennifer Vista Apt. 873,Singapore,Singapore,1.353915,103.82342,Asia/Singapore,Teddy Bear,0.42,9.06,1,22:00,05:00
+3,Calvin Weaver,91890 Holloway Circles Suite 754,New York,USA,40.71525,-73.997359,America/New_York,Puzzle 1000pcs,0.72,5.95,1,22:00,05:00
+4,John Mahoney,081 Matthew Station Suite 620,Cape Town,South Africa,-33.910128,18.434452,Africa/Johannesburg,Puzzle 1000pcs,0.84,3.78,1,22:00,05:00
+5,Charles Crawford,320 Wise Pines,Cape Town,South Africa,-33.931436,18.40781,Africa/Johannesburg,Doll,0.56,4.32,1,22:00,05:00
+6,Donald Torres,4024 Kevin Vista,Sao Paulo,Brazil,-23.552123,-46.648307,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+7,Eric Bass,657 Aguilar Mountain,Tokyo,Japan,35.691618,139.644765,Asia/Tokyo,Teddy Bear,0.25,5.73,1,22:00,05:00
+8,Thomas Patton,278 Phillips Crossing Apt. 661,London,UK,51.526809,-0.113587,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+9,Sheila Garcia,4351 Betty Grove Apt. 571,Paris,France,48.843106,2.346411,Europe/Paris,Teddy Bear,0.81,5.05,1,22:00,05:00
+10,Christian Lewis,38154 Jones Glens Apt. 631,Sao Paulo,Brazil,-23.560708,-46.63481,America/Sao_Paulo,Action Figure,0.17,0.53,1,22:00,05:00
+11,Randy Bush,353 Thompson Prairie Apt. 405,Cape Town,South Africa,-33.91386,18.413262,Africa/Johannesburg,Doll,0.44,1.73,1,22:00,05:00
+12,Amanda Porter,2209 Sara Ville Apt. 520,Singapore,Singapore,1.369816,103.834855,Asia/Singapore,Football,0.48,6.83,1,22:00,05:00
+13,Elizabeth Brown,30665 Teresa Spring,Madrid,Spain,40.402515,-3.718215,Europe/Madrid,Action Figure,0.18,0.71,1,22:00,05:00
+14,Patrick Sawyer,465 Mary Course Suite 466,Singapore,Singapore,1.355441,103.81428,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+15,Michaela Hill,643 Moran Radial,New York,USA,40.727244,-74.019886,America/New_York,Puzzle 1000pcs,1.1,4.92,1,22:00,05:00
+16,Raymond Bailey,72640 Timothy Hills Suite 726,Tokyo,Japan,35.696045,139.651465,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+17,Courtney Moore,953 April Port Suite 707,Singapore,Singapore,1.353579,103.810473,Asia/Singapore,Teddy Bear,0.49,4.9,1,22:00,05:00
+18,Donna Garcia,1295 Molina Highway Suite 959,New York,USA,40.730953,-73.990966,America/New_York,Action Figure,0.33,0.66,1,22:00,05:00
+19,Sonya Carter,418 Matthew Isle,Los Angeles,USA,34.067021,-118.251762,America/Los_Angeles,Game Console,2.4,6.24,1,22:00,05:00
+20,Robin Ellis,998 Madison Glens,Chicago,USA,41.879675,-87.618655,America/Chicago,LEGO Set,2.0,6.89,1,22:00,05:00
+21,Nathan Harrell,03258 Hamilton Passage Apt. 447,Los Angeles,USA,34.069364,-118.228551,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+22,Regina Robinson,095 Francisco Parks,Tokyo,Japan,35.694078,139.633726,Asia/Tokyo,Teddy Bear,1.18,9.39,1,22:00,05:00
+23,Gail Lowe,991 Amanda Villages,Chicago,USA,41.863236,-87.630789,America/Chicago,RC Car,1.7,9.25,1,22:00,05:00
+24,John Martin,2898 Williams Cliff Suite 609,Toronto,Canada,43.668227,-79.336804,America/Toronto,RC Car,1.48,9.7,1,22:00,05:00
+25,Cheryl Edwards,8697 Anthony Valley,Paris,France,48.854124,2.352903,Europe/Paris,Board Game,0.78,4.13,1,22:00,05:00
+26,Christopher Carter,73059 Perry Club Apt. 339,Rome,Italy,41.892005,12.485209,Europe/Rome,LEGO Set,1.07,11.05,1,22:00,05:00
+27,Christine Cross,409 Ward Stream,Dubai,UAE,25.198017,55.271366,Asia/Dubai,Football,0.44,5.26,1,22:00,05:00
+28,Nathan Sanders,40594 Amy Camp Apt. 899,Singapore,Singapore,1.367395,103.822848,Asia/Singapore,Football,0.56,5.38,1,22:00,05:00
+29,Mike White,4272 Tammy Plains Suite 337,Los Angeles,USA,34.058559,-118.249528,America/Los_Angeles,LEGO Set,2.18,11.84,1,22:00,05:00
+30,Joshua Dillon,9687 Clayton Passage,Los Angeles,USA,34.034625,-118.234571,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+31,Sean Cross,186 Daniel Mountains Suite 188,Madrid,Spain,40.402407,-3.71646,Europe/Madrid,Teddy Bear,0.64,13.34,1,22:00,05:00
+32,David Carrillo,156 Dawson Knoll,Rome,Italy,41.886716,12.502486,Europe/Rome,LEGO Set,2.92,11.26,1,22:00,05:00
+33,Richard Nash,757 Amber Mountain Apt. 132,Dubai,UAE,25.194255,55.267057,Asia/Dubai,Puzzle 1000pcs,1.4,3.82,1,22:00,05:00
+34,Cathy Rogers,3402 Guzman Cape Apt. 465,New York,USA,40.732212,-74.015392,America/New_York,Football,0.46,6.39,1,22:00,05:00
+35,Matthew Petty,926 Smith Ranch Suite 593,Sao Paulo,Brazil,-23.530683,-46.631069,America/Sao_Paulo,Drone,0.87,7.96,1,22:00,05:00
+36,Eric Mccall,797 Shaw Junction,New York,USA,40.715967,-74.004312,America/New_York,LEGO Set,0.63,6.77,1,22:00,05:00
+37,Alexandra Patrick,4975 Marissa Estate Apt. 620,Singapore,Singapore,1.366209,103.806097,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+38,Jesse Haley,836 Johnson Lodge Apt. 113,Los Angeles,USA,34.059209,-118.254292,America/Los_Angeles,Game Console,2.49,7.57,1,22:00,05:00
+39,Margaret James,3485 Shaffer Springs Apt. 408,Tokyo,Japan,35.659479,139.656595,Asia/Tokyo,Doll,0.76,2.21,1,22:00,05:00
+40,Henry Thomas,82417 Burke Grove Suite 745,Sao Paulo,Brazil,-23.557933,-46.642675,America/Sao_Paulo,RC Car,1.58,11.5,1,22:00,05:00
+41,Gary Conner,3142 Thomas Lock,Singapore,Singapore,1.335002,103.818131,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+42,Tonya Harris,59608 Khan Row,London,UK,51.492698,-0.13384,Europe/London,Board Game,1.18,4.95,1,22:00,05:00
+43,Jeffrey Tran,7306 Crawford Isle,Dubai,UAE,25.206529,55.262901,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+44,Sherry Wong,997 Harrison Brook,London,UK,51.52467,-0.143657,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+45,Andrew Wolfe,9366 Bobby Lock,Rome,Italy,41.889018,12.48767,Europe/Rome,Doll,0.32,3.72,1,22:00,05:00
+46,Daniel Gutierrez,152 Linda Passage,London,UK,51.507616,-0.137755,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+47,Noah Martinez,8048 Robin Loop,London,UK,51.489163,-0.134458,Europe/London,RC Car,1.07,8.09,1,22:00,05:00
+48,Stacey Johnson,39790 Sanchez Mount Apt. 426,Sao Paulo,Brazil,-23.553393,-46.652913,America/Sao_Paulo,Drone,1.36,13.51,1,22:00,05:00
+49,Dawn Collins,5932 Denise Roads,Tokyo,Japan,35.678301,139.647491,Asia/Tokyo,Doll,0.74,4.29,1,22:00,05:00
+50,Joanna Porter,2659 Booth Common,Dubai,UAE,25.186396,55.265112,Asia/Dubai,Teddy Bear,0.55,9.72,1,22:00,05:00
+51,Martha Gross,906 Warren Lodge Apt. 885,Dubai,UAE,25.201055,55.275626,Asia/Dubai,Board Game,1.82,9.86,1,22:00,05:00
+52,Denise Holmes,816 Louis Passage,Cape Town,South Africa,-33.937818,18.420592,Africa/Johannesburg,Doll,0.67,2.94,1,22:00,05:00
+53,David Foley,597 Charles Trail,Sydney,Australia,-33.854237,151.22173,Australia/Sydney,Teddy Bear,0.58,3.46,1,22:00,05:00
+54,Charles Barr,050 Daniel Shores Suite 829,Madrid,Spain,40.405697,-3.691137,Europe/Madrid,RC Car,2.19,11.1,1,22:00,05:00
+55,Bob Shaw,9909 Grimes Junctions Apt. 183,Toronto,Canada,43.632017,-79.35929,America/Toronto,Teddy Bear,1.17,6.35,1,22:00,05:00
+56,Shari Parsons,10489 Montgomery Roads,Sydney,Australia,-33.868424,151.216481,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+57,Lisa Lynch,7131 Holland Knoll,London,UK,51.494543,-0.109299,Europe/London,Teddy Bear,0.8,7.15,1,22:00,05:00
+58,Paul Dominguez,27521 Joseph Estate,Cape Town,South Africa,-33.932353,18.428348,Africa/Johannesburg,Puzzle 1000pcs,1.4,3.95,1,22:00,05:00
+59,Anthony Morgan,186 Roberson Manor Suite 382,New York,USA,40.721151,-74.025932,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+60,Claudia Andrews,67268 Moran Lights Suite 944,Sao Paulo,Brazil,-23.543675,-46.638731,America/Sao_Paulo,Doll,0.57,3.82,1,22:00,05:00
+61,Douglas Anderson,434 Eric Roads Suite 046,Los Angeles,USA,34.06099,-118.251687,America/Los_Angeles,Puzzle 1000pcs,0.83,6.49,1,22:00,05:00
+62,Miguel Williams,080 Christina Field Suite 645,Rome,Italy,41.887892,12.493218,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+63,Wendy Hoffman,4780 Scott Turnpike Suite 169,Rome,Italy,41.916149,12.488555,Europe/Rome,Game Console,3.21,5.93,1,22:00,05:00
+64,Michael Simmons,4492 Carroll Flats Apt. 069,Madrid,Spain,40.414486,-3.715252,Europe/Madrid,Drone,1.52,8.55,1,22:00,05:00
+65,Shawn Hull,64569 Walker Point,Sydney,Australia,-33.863482,151.202708,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+66,Scott Edwards,284 Richard Green,Toronto,Canada,43.636964,-79.365166,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+67,Katherine Hayes,770 Danielle Terrace,Berlin,Germany,52.535445,13.408027,Europe/Berlin,Puzzle 1000pcs,0.99,4.22,1,22:00,05:00
+68,Jason Anderson,24542 Schroeder Center,Sydney,Australia,-33.861295,151.225006,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+69,Sherry Johnston,1290 Connor Curve Apt. 751,Cape Town,South Africa,-33.906581,18.424818,Africa/Johannesburg,Board Game,1.89,4.73,1,22:00,05:00
+70,Natalie Smith,56496 Walters Mission,Chicago,USA,41.890157,-87.623097,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+71,Jerry Edwards,468 Joyce Pine,Madrid,Spain,40.421306,-3.695029,Europe/Madrid,Action Figure,0.23,0.41,1,22:00,05:00
+72,Troy Torres,59005 Carr Motorway,Dubai,UAE,25.203787,55.261168,Asia/Dubai,RC Car,2.1,8.65,1,22:00,05:00
+73,Kathleen Kim,681 Taylor Lock Suite 706,Sydney,Australia,-33.87923,151.206895,Australia/Sydney,Board Game,1.05,5.92,1,22:00,05:00
+74,Adam Dickerson,898 Brandi Path,Rome,Italy,41.886023,12.482433,Europe/Rome,Drone,1.59,6.58,1,22:00,05:00
+75,Nathan Love,00098 Michelle Valley Apt. 648,Berlin,Germany,52.513235,13.403637,Europe/Berlin,Puzzle 1000pcs,0.89,6.85,1,22:00,05:00
+76,Angela Bautista,1194 Lambert Junctions Suite 707,Sao Paulo,Brazil,-23.569719,-46.618074,America/Sao_Paulo,Football,0.4,5.7,1,22:00,05:00
+77,Robert Dyer,34068 Taylor Groves,Cape Town,South Africa,-33.929301,18.439766,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+78,Ryan Smith,966 Stephanie Mission,Tokyo,Japan,35.692112,139.649829,Asia/Tokyo,Football,0.41,5.67,1,22:00,05:00
+79,Nicole Young,14039 Blankenship Unions,Sydney,Australia,-33.856874,151.218267,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+80,Amy Lopez,151 Christopher Mission,Singapore,Singapore,1.347861,103.822376,Asia/Singapore,Puzzle 1000pcs,0.64,5.31,1,22:00,05:00
+81,Michelle Harris,59500 Stephens Mills Apt. 797,New York,USA,40.703206,-74.012906,America/New_York,Doll,0.66,2.83,1,22:00,05:00
+82,William Cox,947 Michelle Grove Suite 575,Cape Town,South Africa,-33.906852,18.420963,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+83,Teresa Thomas,6478 Nelson Point,Paris,France,48.845569,2.334945,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+84,Beth Copeland,578 Stacey Centers Apt. 031,Toronto,Canada,43.664639,-79.342162,America/Toronto,Football,0.53,6.13,1,22:00,05:00
+85,Cody Cochran,514 Brooke Plains Apt. 554,Toronto,Canada,43.649671,-79.356765,America/Toronto,Game Console,3.21,8.49,1,22:00,05:00
+86,Olivia Dyer,87060 Daniel Hills Apt. 486,Los Angeles,USA,34.063312,-118.257149,America/Los_Angeles,Game Console,2.05,5.87,1,22:00,05:00
+87,Linda Cisneros,7181 Matthew Court,Sydney,Australia,-33.852479,151.204312,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+88,Steven Wilson,4416 Austin Pine Suite 274,Sydney,Australia,-33.879086,151.217188,Australia/Sydney,Game Console,3.61,8.78,1,22:00,05:00
+89,Tyrone Noble,37881 Clayton Corner Apt. 096,Tokyo,Japan,35.687505,139.644188,Asia/Tokyo,Doll,0.24,3.77,1,22:00,05:00
+90,Kevin Sanders,332 Sarah Square,New York,USA,40.726783,-73.993107,America/New_York,Doll,0.58,4.4,1,22:00,05:00
+91,Morgan Juarez,320 Price Stream Suite 322,Sao Paulo,Brazil,-23.56438,-46.646255,America/Sao_Paulo,RC Car,1.85,11.44,1,22:00,05:00
+92,Amy Graham,522 Trujillo Isle,Cape Town,South Africa,-33.92556,18.421523,Africa/Johannesburg,RC Car,1.35,6.72,1,22:00,05:00
+93,Maurice Perez,8574 Tiffany Place,Singapore,Singapore,1.335567,103.835065,Asia/Singapore,Football,0.51,6.34,1,22:00,05:00
+94,Peter Cox,3354 Derek Dam Suite 487,Paris,France,48.837748,2.366238,Europe/Paris,Board Game,1.16,5.55,1,22:00,05:00
+95,Joshua Wright,15490 Clifford Brooks Apt. 743,London,UK,51.522613,-0.119753,Europe/London,LEGO Set,1.79,3.91,1,22:00,05:00
+96,Jonathan Davis,59054 Steven Port,Toronto,Canada,43.659873,-79.347472,America/Toronto,Football,0.53,5.98,1,22:00,05:00
+97,Corey Wang,72782 Mills Brooks Apt. 839,Cape Town,South Africa,-33.94421,18.415869,Africa/Johannesburg,Board Game,1.1,7.49,1,22:00,05:00
+98,Nicole Anderson,03023 Larry Junction Suite 514,Madrid,Spain,40.418939,-3.71005,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+99,Joshua Garrett,2103 Amanda Camp Apt. 167,London,UK,51.499665,-0.138578,Europe/London,Doll,0.27,3.38,1,22:00,05:00
+100,Alexandra Mccullough,690 Proctor Island Apt. 185,Cape Town,South Africa,-33.917293,18.411762,Africa/Johannesburg,RC Car,2.03,11.84,1,22:00,05:00
+101,Candice Davis,679 Joy Unions Apt. 679,Rome,Italy,41.906672,12.51562,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+102,Lori Hill,6514 Watson Hollow,New York,USA,40.721121,-74.020937,America/New_York,LEGO Set,1.88,8.97,1,22:00,05:00
+103,Mary Davis,499 Porter Trace,Chicago,USA,41.883615,-87.619688,America/Chicago,LEGO Set,1.94,6.69,1,22:00,05:00
+104,Lori Lopez,5505 Fields Walks,Madrid,Spain,40.410428,-3.68518,Europe/Madrid,Football,0.42,5.13,1,22:00,05:00
+105,Steven Chavez,071 Martinez Forest,Madrid,Spain,40.399763,-3.698622,Europe/Madrid,Drone,1.74,14.54,1,22:00,05:00
+106,Jonathon Grant,84945 Melton Mission,Los Angeles,USA,34.071957,-118.258962,America/Los_Angeles,Game Console,3.19,7.71,1,22:00,05:00
+107,Luis White,47484 Shaw Terrace Suite 858,Cape Town,South Africa,-33.923997,18.422121,Africa/Johannesburg,Game Console,3.98,5.83,1,22:00,05:00
+108,Jennifer White,821 Nicole Trail Apt. 559,Tokyo,Japan,35.658609,139.668704,Asia/Tokyo,Board Game,1.51,5.59,1,22:00,05:00
+109,April Johnson,785 Coleman Turnpike Apt. 266,Los Angeles,USA,34.038482,-118.256747,America/Los_Angeles,LEGO Set,1.52,8.89,1,22:00,05:00
+110,Tina Hester,495 Ronald Brook Suite 608,Madrid,Spain,40.40845,-3.714541,Europe/Madrid,Football,0.41,5.47,1,22:00,05:00
+111,Laurie Bowen,42742 Laura Shoal Suite 600,London,UK,51.518913,-0.122798,Europe/London,Board Game,1.25,7.27,1,22:00,05:00
+112,Cynthia Anthony,45316 Brooke Row Apt. 697,Sydney,Australia,-33.88284,151.199925,Australia/Sydney,LEGO Set,0.91,5.08,1,22:00,05:00
+113,Joseph Ellis,61721 Walker Locks,Sao Paulo,Brazil,-23.53753,-46.616452,America/Sao_Paulo,Football,0.54,6.4,1,22:00,05:00
+114,Rachel Rich,0832 Matthew Pines Suite 553,London,UK,51.507419,-0.128048,Europe/London,LEGO Set,2.72,9.35,1,22:00,05:00
+115,Ann Juarez,409 Garcia Ports,Tokyo,Japan,35.666215,139.633953,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+116,Eileen Taylor,53200 Abbott Overpass,Cape Town,South Africa,-33.918009,18.41488,Africa/Johannesburg,Drone,1.26,11.86,1,22:00,05:00
+117,Mark Reed,74585 Mann Tunnel Suite 174,Singapore,Singapore,1.343226,103.839678,Asia/Singapore,Football,0.59,5.94,1,22:00,05:00
+118,Tina Robinson,0484 Timothy Lane Suite 488,Berlin,Germany,52.513332,13.411805,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+119,Brandon Wyatt,011 Briggs Canyon,Sydney,Australia,-33.850992,151.221843,Australia/Sydney,Football,0.42,5.5,1,22:00,05:00
+120,Jennifer Chapman,7438 Fernandez Village Apt. 758,Los Angeles,USA,34.071007,-118.247533,America/Los_Angeles,LEGO Set,2.14,7.43,1,22:00,05:00
+121,Diana Rose,652 Angie Roads,Berlin,Germany,52.502168,13.405738,Europe/Berlin,Football,0.53,6.52,1,22:00,05:00
+122,Chad Rowe,7283 Justin Walk Suite 322,Toronto,Canada,43.641752,-79.361774,America/Toronto,Football,0.42,6.95,1,22:00,05:00
+123,Derrick Romero,076 Lisa Glen,Tokyo,Japan,35.688173,139.658691,Asia/Tokyo,LEGO Set,1.88,2.93,1,22:00,05:00
+124,Rodney Jones,8548 Michael Causeway,Dubai,UAE,25.221317,55.269258,Asia/Dubai,Drone,1.3,12.45,1,22:00,05:00
+125,Glenda Carter,082 Gonzalez Light,Rome,Italy,41.911016,12.49302,Europe/Rome,Football,0.45,6.1,1,22:00,05:00
+126,Kimberly Salazar,9371 Garcia Ports,Berlin,Germany,52.507624,13.408975,Europe/Berlin,Drone,1.81,8.49,1,22:00,05:00
+127,Kathryn Hanson,28846 Hunt Light,Cape Town,South Africa,-33.910724,18.417695,Africa/Johannesburg,RC Car,2.19,6.98,1,22:00,05:00
+128,Austin Short,6646 Deleon Hills,London,UK,51.520899,-0.124603,Europe/London,Drone,1.23,10.36,1,22:00,05:00
+129,Gregory Carter,839 Garcia Ports,Paris,France,48.858677,2.353937,Europe/Paris,Doll,0.72,4.93,1,22:00,05:00
+130,Jon Atkins,6054 Thomas Falls Apt. 090,Toronto,Canada,43.653942,-79.357673,America/Toronto,LEGO Set,1.3,6.73,1,22:00,05:00
+131,Andrew Adams,45511 Annette Terrace Suite 546,Singapore,Singapore,1.364556,103.815243,Asia/Singapore,Drone,1.29,6.33,1,22:00,05:00
+132,Beth Obrien,022 Hill Parkways,Rome,Italy,41.921414,12.48968,Europe/Rome,Football,0.42,6.82,1,22:00,05:00
+133,Brittany Shah,56386 Ruiz Causeway,New York,USA,40.721698,-74.009601,America/New_York,Drone,0.7,13.03,1,22:00,05:00
+134,Caleb Davidson,58494 Oconnor Club,London,UK,51.500942,-0.120092,Europe/London,Doll,0.71,4.51,1,22:00,05:00
+135,Amanda Delgado,2580 Brown Brooks,Berlin,Germany,52.538166,13.410072,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+136,Steven Hunter,17532 Sandoval Canyon,Los Angeles,USA,34.041591,-118.236324,America/Los_Angeles,Board Game,1.67,6.6,1,22:00,05:00
+137,Brian Davis,44240 Stephen Squares,Los Angeles,USA,34.062615,-118.235544,America/Los_Angeles,Drone,1.57,14.13,1,22:00,05:00
+138,Megan Anderson,0776 Harris Street,New York,USA,40.705775,-74.023755,America/New_York,Puzzle 1000pcs,0.65,5.66,1,22:00,05:00
+139,Deborah Gonzalez,124 Wells Pike Suite 461,Tokyo,Japan,35.683472,139.637502,Asia/Tokyo,Game Console,3.74,7.72,1,22:00,05:00
+140,Edwin Carroll,963 Robert Prairie Apt. 485,Toronto,Canada,43.650977,-79.343689,America/Toronto,RC Car,1.58,9.67,1,22:00,05:00
+141,Nathan Benton,4383 Duncan Cliff,Singapore,Singapore,1.364285,103.835848,Asia/Singapore,Drone,0.7,14.51,1,22:00,05:00
+142,Kayla Arias,13609 Bailey Dam Suite 891,Tokyo,Japan,35.668166,139.668781,Asia/Tokyo,Football,0.57,5.4,1,22:00,05:00
+143,Emily Goodman,0294 Arroyo Forge,Berlin,Germany,52.534133,13.389266,Europe/Berlin,Doll,0.54,4.97,1,22:00,05:00
+144,Haley Watson,6306 David Mill Apt. 087,London,UK,51.488278,-0.114598,Europe/London,LEGO Set,1.91,8.86,1,22:00,05:00
+145,Willie Martin,8403 Brooks Via Apt. 886,Sao Paulo,Brazil,-23.531556,-46.616875,America/Sao_Paulo,RC Car,2.12,6.61,1,22:00,05:00
+146,Nicholas Williams,003 Hall Creek Apt. 014,Cape Town,South Africa,-33.930807,18.429565,Africa/Johannesburg,Drone,1.48,14.13,1,22:00,05:00
+147,Michaela Brown,789 Park Extensions,Sydney,Australia,-33.887223,151.220844,Australia/Sydney,Doll,0.64,1.82,1,22:00,05:00
+148,Dennis Richardson,18423 Elliott Garden Apt. 307,London,UK,51.500469,-0.13118,Europe/London,Action Figure,0.36,0.56,1,22:00,05:00
+149,Ashley Jackson,449 Mary Island Apt. 164,Rome,Italy,41.919339,12.509619,Europe/Rome,Football,0.59,5.59,1,22:00,05:00
+150,Ryan Campbell,7287 April Turnpike,Dubai,UAE,25.198349,55.255407,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+151,Margaret Rivera,523 Harris Spurs Apt. 076,Sydney,Australia,-33.859831,151.228498,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+152,Emily Ward,975 Stephen Gardens Suite 830,New York,USA,40.703378,-74.021056,America/New_York,RC Car,1.79,10.76,1,22:00,05:00
+153,Eric Marshall,682 Schmidt Expressway,Paris,France,48.840934,2.341553,Europe/Paris,Action Figure,0.2,0.73,1,22:00,05:00
+154,James Frazier,507 Parker Expressway,Sydney,Australia,-33.886271,151.222254,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+155,Timothy Sanchez,85389 Anderson Island,New York,USA,40.73065,-74.013825,America/New_York,Teddy Bear,0.43,9.45,1,22:00,05:00
+156,Curtis Haynes,529 Stephanie Row Apt. 112,Berlin,Germany,52.518146,13.411819,Europe/Berlin,Action Figure,0.23,0.82,1,22:00,05:00
+157,Michael Santos,518 Sabrina Parkway,Chicago,USA,41.893517,-87.623603,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+158,David Grant,78995 Hoover Views Apt. 460,New York,USA,40.720411,-74.017309,America/New_York,Board Game,1.81,4.6,1,22:00,05:00
+159,Joshua Pacheco,297 Alfred Ramp Apt. 436,Sydney,Australia,-33.874107,151.225368,Australia/Sydney,LEGO Set,1.5,3.9,1,22:00,05:00
+160,Joseph Reid,302 Ryan Run,Los Angeles,USA,34.07016,-118.230732,America/Los_Angeles,Board Game,1.53,7.58,1,22:00,05:00
+161,Kyle Meyer,11206 Patterson Gateway Suite 879,New York,USA,40.694823,-74.01266,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+162,David Clark,1000 Randall Greens Apt. 444,Rome,Italy,41.891086,12.485038,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+163,Jason Lowe,10760 Sherri Ranch,Tokyo,Japan,35.656313,139.664636,Asia/Tokyo,Drone,1.36,13.19,1,22:00,05:00
+164,Charles Wheeler,9235 Christina Cove,Los Angeles,USA,34.058642,-118.262669,America/Los_Angeles,Board Game,1.47,4.09,1,22:00,05:00
+165,Donna Russell,0029 Troy Spring,London,UK,51.489496,-0.118131,Europe/London,Teddy Bear,0.68,12.34,1,22:00,05:00
+166,Samantha Brown,4174 Michele Gardens Suite 245,Rome,Italy,41.906547,12.49448,Europe/Rome,Game Console,2.09,8.7,1,22:00,05:00
+167,Ann Wells,65584 Jones Stream,Dubai,UAE,25.211156,55.262865,Asia/Dubai,LEGO Set,0.65,6.79,1,22:00,05:00
+168,Justin Newman,8943 Samantha Port,Berlin,Germany,52.517051,13.389318,Europe/Berlin,Football,0.41,5.16,1,22:00,05:00
+169,Patricia Gregory,707 Paula Creek,Tokyo,Japan,35.662133,139.635348,Asia/Tokyo,Game Console,3.1,5.95,1,22:00,05:00
+170,Stephen Lozano,930 Edwin Courts Suite 842,Tokyo,Japan,35.677422,139.648449,Asia/Tokyo,Teddy Bear,0.99,4.37,1,22:00,05:00
+171,Nicholas Garner,9786 Samuel Mill Apt. 078,Sydney,Australia,-33.862763,151.220059,Australia/Sydney,Board Game,1.26,9.33,1,22:00,05:00
+172,Arthur Moore,6753 William Manor,Berlin,Germany,52.513557,13.40314,Europe/Berlin,Teddy Bear,0.51,6.75,1,22:00,05:00
+173,Kristin Knight,579 John Springs Suite 052,London,UK,51.502372,-0.141694,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+174,Brandon Lucas,923 Debra Port,Berlin,Germany,52.503863,13.414552,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+175,Sean Ruiz,010 Michael Spurs Apt. 821,Rome,Italy,41.895986,12.481289,Europe/Rome,Puzzle 1000pcs,1.37,6.61,1,22:00,05:00
+176,Shawna Diaz,69931 Arthur Manor,London,UK,51.511416,-0.133734,Europe/London,Board Game,0.9,6.89,1,22:00,05:00
+177,Gregory Collins,64335 Brooks Track,Dubai,UAE,25.189129,55.284615,Asia/Dubai,RC Car,1.78,10.65,1,22:00,05:00
+178,Jose Gardner,39579 Anna Prairie,Dubai,UAE,25.207239,55.281497,Asia/Dubai,Action Figure,0.11,0.95,1,22:00,05:00
+179,Veronica Young,593 Alvarez Ville Apt. 632,Dubai,UAE,25.212539,55.251958,Asia/Dubai,RC Car,2.37,7.46,1,22:00,05:00
+180,Steven Lawson,1860 Kevin Plain,Chicago,USA,41.892895,-87.627147,America/Chicago,Drone,1.64,14.75,1,22:00,05:00
+181,Shawn Harris,930 Oliver Point,Los Angeles,USA,34.062044,-118.255095,America/Los_Angeles,Doll,0.29,2.59,1,22:00,05:00
+182,Edward Chase,7971 Randall Islands,Paris,France,48.867673,2.354904,Europe/Paris,LEGO Set,0.89,9.54,1,22:00,05:00
+183,Amanda Lambert,5707 Christopher Radial Suite 116,New York,USA,40.719759,-74.015116,America/New_York,Football,0.52,5.83,1,22:00,05:00
+184,Janet Lester,655 Hunt Prairie Suite 762,Toronto,Canada,43.661268,-79.362462,America/Toronto,RC Car,1.95,9.15,1,22:00,05:00
+185,Scott Dorsey,04839 Dorsey Walk,Rome,Italy,41.909485,12.478217,Europe/Rome,Game Console,2.11,5.23,1,22:00,05:00
+186,Tim Richards,3171 Moore Ridge,Toronto,Canada,43.661764,-79.336449,America/Toronto,Teddy Bear,0.21,11.96,1,22:00,05:00
+187,Zachary Sanchez,94888 Sanchez Rest Suite 030,Chicago,USA,41.863267,-87.628497,America/Chicago,Action Figure,0.35,0.86,1,22:00,05:00
+188,Wendy Weber,91976 Garcia Harbors,Los Angeles,USA,34.048083,-118.234018,America/Los_Angeles,Football,0.58,6.72,1,22:00,05:00
+189,Tina Scott,5476 Ayala Shores Suite 286,Tokyo,Japan,35.673371,139.646477,Asia/Tokyo,RC Car,1.0,5.15,1,22:00,05:00
+190,Pamela Evans,862 Gonzalez Ford Apt. 850,Paris,France,48.843475,2.370105,Europe/Paris,Doll,0.25,4.46,1,22:00,05:00
+191,Angel Berry,948 Stevens Gardens Apt. 237,Toronto,Canada,43.648497,-79.350997,America/Toronto,RC Car,2.07,6.55,1,22:00,05:00
+192,Lisa Thomas,694 Hill Point,Cape Town,South Africa,-33.938175,18.424519,Africa/Johannesburg,Action Figure,0.16,0.84,1,22:00,05:00
+193,Joshua Davis,12663 Armstrong Plains,Paris,France,48.865695,2.364958,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+194,Dawn Aguilar,790 Smith Keys Suite 005,Chicago,USA,41.882196,-87.619391,America/Chicago,Drone,1.93,11.65,1,22:00,05:00
+195,Pamela Davis,007 Atkinson Junctions,Madrid,Spain,40.426978,-3.693405,Europe/Madrid,Game Console,3.29,9.92,1,22:00,05:00
+196,Charles Ramos,22611 Jean Course Apt. 777,Paris,France,48.87117,2.357289,Europe/Paris,Teddy Bear,0.67,10.58,1,22:00,05:00
+197,Derek Mosley,42965 Clarke Gateway,Cape Town,South Africa,-33.933913,18.406347,Africa/Johannesburg,RC Car,1.58,5.26,1,22:00,05:00
+198,Andrea Wright,92883 Alison Glen,Paris,France,48.869868,2.335269,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+199,Christopher Harris,3981 Elizabeth Islands Suite 909,Madrid,Spain,40.420013,-3.685631,Europe/Madrid,LEGO Set,1.62,10.1,1,22:00,05:00
+200,Katherine Ward,2475 Cooper Glens,Sydney,Australia,-33.88127,151.2135,Australia/Sydney,LEGO Set,1.63,10.11,1,22:00,05:00
+201,Mitchell Bell,418 Tiffany Prairie,Dubai,UAE,25.198538,55.279373,Asia/Dubai,Drone,0.65,12.37,1,22:00,05:00
+202,Norma Kennedy,54043 Shelton Fields,Madrid,Spain,40.417763,-3.699408,Europe/Madrid,RC Car,1.46,10.42,1,22:00,05:00
+203,Deborah Tran,7437 Bradshaw Oval,Sydney,Australia,-33.864885,151.220869,Australia/Sydney,Teddy Bear,0.53,9.7,1,22:00,05:00
+204,Destiny Sellers,1849 Eric Court Suite 558,Berlin,Germany,52.511366,13.413949,Europe/Berlin,Game Console,3.75,6.0,1,22:00,05:00
+205,Cathy Contreras,973 Mueller Canyon,Tokyo,Japan,35.682744,139.66697,Asia/Tokyo,Puzzle 1000pcs,0.63,6.54,1,22:00,05:00
+206,Wendy Russell,543 Kim Trail,Los Angeles,USA,34.044583,-118.248633,America/Los_Angeles,Drone,1.54,13.46,1,22:00,05:00
+207,Richard Webb,78303 Stevens Roads,Sao Paulo,Brazil,-23.530613,-46.616802,America/Sao_Paulo,Puzzle 1000pcs,1.01,3.09,1,22:00,05:00
+208,Shannon Hoffman,60326 Wright Spring Suite 956,London,UK,51.494611,-0.139232,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+209,Linda Barton,591 Weaver Plaza,Chicago,USA,41.861187,-87.616023,America/Chicago,Action Figure,0.35,0.92,1,22:00,05:00
+210,Charles Green,305 Wells Pass Suite 196,New York,USA,40.719277,-73.990944,America/New_York,Game Console,2.75,4.97,1,22:00,05:00
+211,Andrew Nichols,1597 Haas Forks Apt. 725,Dubai,UAE,25.212514,55.27579,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+212,Raymond Leon,85536 Parker Orchard,Sao Paulo,Brazil,-23.560999,-46.635532,America/Sao_Paulo,Football,0.45,5.48,1,22:00,05:00
+213,Alan Williams,9137 Caleb Alley Suite 990,Cape Town,South Africa,-33.913525,18.440259,Africa/Johannesburg,Game Console,3.97,6.77,1,22:00,05:00
+214,Shane Carr,449 Lisa Coves Apt. 288,London,UK,51.518525,-0.127684,Europe/London,Drone,1.74,13.21,1,22:00,05:00
+215,Jennifer Medina,29675 David Skyway Apt. 937,Chicago,USA,41.89302,-87.647713,America/Chicago,Doll,0.53,1.86,1,22:00,05:00
+216,Alexandria Mills,29506 Stacy Viaduct,Dubai,UAE,25.205436,55.255787,Asia/Dubai,Drone,0.98,14.15,1,22:00,05:00
+217,Tanner Howard,1868 Powell Drive Suite 651,Chicago,USA,41.891342,-87.646131,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+218,Thomas Jimenez,46242 Arthur Drive,Berlin,Germany,52.50213,13.40508,Europe/Berlin,Teddy Bear,0.57,3.34,1,22:00,05:00
+219,Tiffany Neal,267 Jennifer Well Apt. 154,Singapore,Singapore,1.336063,103.828388,Asia/Singapore,Drone,0.79,8.58,1,22:00,05:00
+220,Juan Vasquez,031 Holmes Fields Apt. 092,Dubai,UAE,25.203698,55.284044,Asia/Dubai,Football,0.49,5.01,1,22:00,05:00
+221,Michelle Nichols,841 Benjamin Loop,Los Angeles,USA,34.03296,-118.255074,America/Los_Angeles,Game Console,3.06,4.67,1,22:00,05:00
+222,Stephanie Wagner,6264 Powell Summit Suite 044,London,UK,51.496906,-0.142926,Europe/London,Game Console,2.91,4.67,1,22:00,05:00
+223,Ronnie Alexander,953 David Points Apt. 213,Singapore,Singapore,1.352093,103.821242,Asia/Singapore,Game Console,2.48,4.86,1,22:00,05:00
+224,Gregory Morales,29715 Jeffrey Shore,Berlin,Germany,52.500063,13.399113,Europe/Berlin,Drone,1.53,6.77,1,22:00,05:00
+225,Karen Bailey,3985 Stephen Springs,Paris,France,48.839307,2.353242,Europe/Paris,Action Figure,0.27,0.57,1,22:00,05:00
+226,Paula Bates,4729 Crawford Brooks,Madrid,Spain,40.398541,-3.708325,Europe/Madrid,LEGO Set,1.39,2.68,1,22:00,05:00
+227,Julie Stewart,25441 Solis Knoll Suite 342,Toronto,Canada,43.660388,-79.341885,America/Toronto,Doll,0.28,2.73,1,22:00,05:00
+228,Jessica Watson,01009 Laura Manor Suite 093,Paris,France,48.86914,2.339204,Europe/Paris,Football,0.6,5.96,1,22:00,05:00
+229,Virginia Fields,272 Aguirre Alley,Chicago,USA,41.89056,-87.647276,America/Chicago,Football,0.41,5.4,1,22:00,05:00
+230,Amanda Ingram,98255 Timothy Summit,Cape Town,South Africa,-33.936921,18.405776,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+231,Janet Moreno,14278 Ho Estate Suite 186,Madrid,Spain,40.406933,-3.693668,Europe/Madrid,Doll,0.72,1.67,1,22:00,05:00
+232,Jennifer Peters,784 Kerr Burgs Suite 091,Sydney,Australia,-33.875523,151.194279,Australia/Sydney,Puzzle 1000pcs,1.24,7.47,1,22:00,05:00
+233,Dana Lee,54127 Courtney Drive Apt. 244,Berlin,Germany,52.513561,13.392473,Europe/Berlin,Doll,0.75,3.32,1,22:00,05:00
+234,Natasha Bates,33255 Cantrell Lodge Apt. 985,Cape Town,South Africa,-33.941596,18.42108,Africa/Johannesburg,Drone,1.36,8.89,1,22:00,05:00
+235,Kevin Davis,409 Luis Club,Los Angeles,USA,34.045317,-118.251874,America/Los_Angeles,Puzzle 1000pcs,0.67,5.22,1,22:00,05:00
+236,Denise Raymond,71065 Harrison Manor,Madrid,Spain,40.398494,-3.688999,Europe/Madrid,Puzzle 1000pcs,0.77,7.9,1,22:00,05:00
+237,Alan Rodriguez,57942 Devon Manors,New York,USA,40.695802,-74.000499,America/New_York,Drone,1.93,7.29,1,22:00,05:00
+238,Jonathan Smith,3375 Amy Motorway Apt. 721,Tokyo,Japan,35.683324,139.647827,Asia/Tokyo,Board Game,1.71,6.2,1,22:00,05:00
+239,David Moreno,082 Stephen Expressway,Berlin,Germany,52.537979,13.386295,Europe/Berlin,Football,0.59,5.74,1,22:00,05:00
+240,Mark Ibarra,598 Wood Loaf Suite 257,Cape Town,South Africa,-33.941825,18.409608,Africa/Johannesburg,Doll,0.59,2.37,1,22:00,05:00
+241,Cathy Rich,158 Lopez Street Apt. 610,Los Angeles,USA,34.033237,-118.256258,America/Los_Angeles,Action Figure,0.14,0.84,1,22:00,05:00
+242,Christina Rocha,477 Calhoun Trail Suite 830,Sao Paulo,Brazil,-23.552649,-46.613445,America/Sao_Paulo,Football,0.44,5.27,1,22:00,05:00
+243,Sara Logan,01142 Natalie Canyon,Los Angeles,USA,34.050282,-118.227753,America/Los_Angeles,Teddy Bear,1.01,14.61,1,22:00,05:00
+244,Eric Joseph,62829 Miller Grove,Paris,France,48.863314,2.360582,Europe/Paris,RC Car,2.32,10.96,1,22:00,05:00
+245,Maria Brown,584 Christian Causeway,Sao Paulo,Brazil,-23.542117,-46.625291,America/Sao_Paulo,Doll,0.51,1.92,1,22:00,05:00
+246,Timothy Gordon,15357 Kari Dale,Toronto,Canada,43.662753,-79.357546,America/Toronto,Doll,0.53,2.79,1,22:00,05:00
+247,James Hill,389 Alexander Dam,Cape Town,South Africa,-33.90558,18.409291,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+248,Tiffany Gonzalez,1417 Valentine Vista Apt. 174,Sao Paulo,Brazil,-23.551353,-46.636868,America/Sao_Paulo,Game Console,2.15,9.83,1,22:00,05:00
+249,Lee Norton,26898 Smith Center Suite 997,Sydney,Australia,-33.885833,151.207933,Australia/Sydney,Drone,1.83,13.02,1,22:00,05:00
+250,Dalton Cooper,3572 Caleb Views,Sydney,Australia,-33.865289,151.220011,Australia/Sydney,Action Figure,0.37,0.34,1,22:00,05:00
+251,Sheena Thompson,1964 Robin Cliff,Los Angeles,USA,34.052924,-118.251535,America/Los_Angeles,Board Game,1.15,9.65,1,22:00,05:00
+252,Jeremy Kramer,259 Brown Bypass Apt. 626,Singapore,Singapore,1.343462,103.802954,Asia/Singapore,Action Figure,0.18,0.74,1,22:00,05:00
+253,Dale Myers,177 Neil Divide Suite 025,Tokyo,Japan,35.677539,139.650403,Asia/Tokyo,Game Console,2.31,7.95,1,22:00,05:00
+254,David Benson,264 Lyons Crossroad,Sao Paulo,Brazil,-23.53442,-46.639795,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+255,Brianna Gallegos,1022 Snyder Manor Apt. 931,New York,USA,40.730742,-73.995159,America/New_York,Board Game,1.7,6.5,1,22:00,05:00
+256,Sarah Castro,86741 Nicholas Dam,Sydney,Australia,-33.887589,151.22486,Australia/Sydney,RC Car,1.62,10.63,1,22:00,05:00
+257,Douglas Taylor,3386 Rasmussen Center Suite 211,Sydney,Australia,-33.872556,151.207442,Australia/Sydney,Drone,1.22,10.36,1,22:00,05:00
+258,Cindy Lewis,9620 Mooney Summit,Toronto,Canada,43.644678,-79.361268,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+259,Alvin Costa,169 William Centers,Berlin,Germany,52.505231,13.399822,Europe/Berlin,Doll,0.35,1.93,1,22:00,05:00
+260,Colin Smith,008 Donald Way Apt. 502,Madrid,Spain,40.406717,-3.719928,Europe/Madrid,Puzzle 1000pcs,1.36,5.09,1,22:00,05:00
+261,Sarah Ramirez,5941 Chapman Common Suite 518,Dubai,UAE,25.220892,55.283339,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+262,William Wolf,225 Michael Knoll,Rome,Italy,41.901473,12.511563,Europe/Rome,Teddy Bear,1.15,9.07,1,22:00,05:00
+263,Michelle Stuart,60902 Cain Brook Apt. 912,Toronto,Canada,43.639676,-79.352899,America/Toronto,Football,0.52,6.69,1,22:00,05:00
+264,Michelle Hancock,0309 Derek Place,Sydney,Australia,-33.869977,151.210768,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+265,Jessica Kennedy,0494 Robert Fort,Paris,France,48.867154,2.346837,Europe/Paris,Game Console,3.12,6.18,1,22:00,05:00
+266,Regina Tapia,884 Phillips Lodge,London,UK,51.490341,-0.12763,Europe/London,RC Car,2.2,9.36,1,22:00,05:00
+267,Krystal Richards,91670 Moran Well Suite 684,Tokyo,Japan,35.660952,139.669303,Asia/Tokyo,Doll,0.53,2.78,1,22:00,05:00
+268,John Trujillo,18076 Nolan Cliffs Apt. 752,Chicago,USA,41.866062,-87.629435,America/Chicago,LEGO Set,0.6,9.14,1,22:00,05:00
+269,Hector Andersen,6752 Rebecca Hollow Suite 012,Cape Town,South Africa,-33.92595,18.42238,Africa/Johannesburg,Action Figure,0.14,0.95,1,22:00,05:00
+270,Kristy Ramirez,2518 Kimberly Walk,Paris,France,48.8431,2.371825,Europe/Paris,RC Car,1.81,8.55,1,22:00,05:00
+271,Jennifer Flynn,877 Morales Stravenue,Rome,Italy,41.904094,12.50475,Europe/Rome,LEGO Set,1.42,8.74,1,22:00,05:00
+272,Shannon Gonzalez,7434 Hale Corner Apt. 864,Berlin,Germany,52.523348,13.41687,Europe/Berlin,LEGO Set,1.99,4.66,1,22:00,05:00
+273,Adam Dominguez,124 Rivera Knoll,Sydney,Australia,-33.857484,151.220346,Australia/Sydney,LEGO Set,1.96,3.71,1,22:00,05:00
+274,Brandy Clark,92398 Davies Union,Sydney,Australia,-33.859953,151.220284,Australia/Sydney,Board Game,0.74,9.69,1,22:00,05:00
+275,Timothy Green,93832 Kelly Course Apt. 812,Los Angeles,USA,34.039831,-118.246058,America/Los_Angeles,Puzzle 1000pcs,1.19,5.05,1,22:00,05:00
+276,Timothy Martinez,5790 Clinton Squares,Cape Town,South Africa,-33.920441,18.422964,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+277,Shane Perez,18289 Lara Extensions Suite 368,Rome,Italy,41.895802,12.502889,Europe/Rome,Doll,0.77,3.11,1,22:00,05:00
+278,Ashley Martin,442 Michele Freeway Suite 519,Rome,Italy,41.896493,12.490571,Europe/Rome,RC Car,1.84,6.35,1,22:00,05:00
+279,Anna Johnson,373 Joy Street,Toronto,Canada,43.64223,-79.355075,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+280,Bradley Perez,401 Michael Parkways,Sao Paulo,Brazil,-23.5423,-46.640618,America/Sao_Paulo,RC Car,1.29,9.01,1,22:00,05:00
+281,Jody Lee,43111 Hopkins Fork Suite 091,Rome,Italy,41.897988,12.515606,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+282,Michelle Vaughan,89772 Morgan Haven Apt. 915,Sao Paulo,Brazil,-23.567339,-46.61634,America/Sao_Paulo,Football,0.44,6.66,1,22:00,05:00
+283,Renee Watts,074 Matthew Shoal,London,UK,51.524721,-0.119953,Europe/London,Game Console,3.48,5.44,1,22:00,05:00
+284,Ryan Taylor,067 Richards Lakes Apt. 758,New York,USA,40.719593,-74.004758,America/New_York,LEGO Set,0.75,5.3,1,22:00,05:00
+285,Robert Perry,831 Miller Junctions,Madrid,Spain,40.400822,-3.692969,Europe/Madrid,Action Figure,0.39,0.41,1,22:00,05:00
+286,Megan White,9963 Mitchell Villages Suite 643,Sydney,Australia,-33.851399,151.224436,Australia/Sydney,Board Game,1.68,5.72,1,22:00,05:00
+287,Sean Hunter,954 Young Unions Apt. 290,London,UK,51.513236,-0.111483,Europe/London,Game Console,2.46,8.43,1,22:00,05:00
+288,Daniel Gonzales,867 Melissa Fords,Dubai,UAE,25.222267,55.287329,Asia/Dubai,Drone,1.91,6.33,1,22:00,05:00
+289,Richard Hess,63947 Angelica Villages Apt. 207,Dubai,UAE,25.20068,55.270615,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+290,Benjamin Sanders,49176 Liu Springs,Tokyo,Japan,35.680311,139.667438,Asia/Tokyo,Football,0.6,6.09,1,22:00,05:00
+291,Jackie Johnston,180 Keller Gateway,Madrid,Spain,40.43237,-3.718432,Europe/Madrid,RC Car,1.13,5.79,1,22:00,05:00
+292,Danielle Carter,13835 Adrian Bypass Suite 872,Chicago,USA,41.887345,-87.623869,America/Chicago,LEGO Set,2.34,9.91,1,22:00,05:00
+293,Mary Davis,50348 Brewer Valley,Tokyo,Japan,35.683176,139.638026,Asia/Tokyo,Puzzle 1000pcs,1.33,5.58,1,22:00,05:00
+294,Jessica Craig,3054 Mark Islands,Los Angeles,USA,34.048233,-118.259885,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+295,Joanne Valdez,073 Pierce Forge Suite 813,London,UK,51.502743,-0.129931,Europe/London,Doll,0.38,4.03,1,22:00,05:00
+296,April Pennington,4488 Dylan Flats Suite 032,New York,USA,40.703262,-74.011618,America/New_York,Teddy Bear,0.67,4.92,1,22:00,05:00
+297,Ashley Johnson,587 James Club,Sydney,Australia,-33.868699,151.225105,Australia/Sydney,RC Car,1.97,9.47,1,22:00,05:00
+298,Jessica Harrison,3315 Andrea Ridge Suite 141,London,UK,51.502102,-0.138966,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+299,Antonio Kennedy,1063 Sarah Lane Apt. 574,Tokyo,Japan,35.671145,139.658378,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+300,Hannah Kaiser,500 Michelle Burgs Suite 703,Cape Town,South Africa,-33.935001,18.43429,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+301,David May,96826 Abbott Extensions,Paris,France,48.839724,2.354767,Europe/Paris,Action Figure,0.37,0.44,1,22:00,05:00
+302,John Kirby,168 Andrew Fork,Rome,Italy,41.888794,12.489525,Europe/Rome,Teddy Bear,0.88,11.6,1,22:00,05:00
+303,Susan Smith,79710 Russell Trafficway Suite 894,Madrid,Spain,40.400438,-3.703385,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+304,Benjamin Franklin,160 Rowe Groves,Tokyo,Japan,35.658509,139.648795,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+305,Travis Hart,894 Thornton Glens Suite 634,Sao Paulo,Brazil,-23.561784,-46.650379,America/Sao_Paulo,Teddy Bear,0.74,3.72,1,22:00,05:00
+306,Jeffrey Rhodes,310 Jennifer Ports Suite 107,Singapore,Singapore,1.334861,103.837151,Asia/Singapore,Puzzle 1000pcs,0.68,3.68,1,22:00,05:00
+307,Barbara Orr,4766 Wood Heights,Sydney,Australia,-33.849667,151.215135,Australia/Sydney,Puzzle 1000pcs,0.95,7.59,1,22:00,05:00
+308,Christian Garner,91947 George Mall Apt. 656,Berlin,Germany,52.515026,13.412309,Europe/Berlin,Action Figure,0.14,0.9,1,22:00,05:00
+309,Amber Hickman,4591 Roberts Walks Suite 178,Los Angeles,USA,34.039339,-118.24221,America/Los_Angeles,Board Game,1.79,8.54,1,22:00,05:00
+310,John Sanchez,27113 Alyssa Garden,London,UK,51.50592,-0.119036,Europe/London,Puzzle 1000pcs,1.32,4.24,1,22:00,05:00
+311,Benjamin Brown,381 Donna Plaza Suite 866,Paris,France,48.842805,2.339739,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+312,Emily Davidson,266 Dale Row,Tokyo,Japan,35.686842,139.66565,Asia/Tokyo,Board Game,0.79,7.56,1,22:00,05:00
+313,Tracy Grimes,59463 Chang Dale,Madrid,Spain,40.420711,-3.695669,Europe/Madrid,LEGO Set,1.51,4.34,1,22:00,05:00
+314,Daniel Cain,454 Melinda Summit Apt. 371,Toronto,Canada,43.661245,-79.335972,America/Toronto,RC Car,1.2,11.41,1,22:00,05:00
+315,Brenda Sims,822 Jefferson Shores Suite 211,Tokyo,Japan,35.668956,139.654217,Asia/Tokyo,Doll,0.34,4.57,1,22:00,05:00
+316,Paula Blake,26362 Timothy Mountain,Sydney,Australia,-33.86795,151.205842,Australia/Sydney,Action Figure,0.38,0.92,1,22:00,05:00
+317,Angela Hubbard,748 Campbell Cliff Apt. 345,Singapore,Singapore,1.339105,103.82695,Asia/Singapore,LEGO Set,2.93,11.42,1,22:00,05:00
+318,Joshua Franklin,109 Steven Forest,Sydney,Australia,-33.873554,151.210279,Australia/Sydney,Puzzle 1000pcs,0.65,4.88,1,22:00,05:00
+319,Jessica Dennis,6710 Joseph View,Cape Town,South Africa,-33.923383,18.413739,Africa/Johannesburg,Drone,1.73,14.23,1,22:00,05:00
+320,Kimberly Brown,79121 Cox Walk Apt. 365,Rome,Italy,41.899307,12.49306,Europe/Rome,Puzzle 1000pcs,0.74,4.02,1,22:00,05:00
+321,William Thomas,70401 Monica Place,Sydney,Australia,-33.885637,151.207291,Australia/Sydney,Action Figure,0.32,0.43,1,22:00,05:00
+322,Evan Bean,446 Reynolds Highway Suite 116,London,UK,51.502487,-0.123601,Europe/London,Teddy Bear,0.39,12.14,1,22:00,05:00
+323,Jason York,76143 Thompson Mountains,Sao Paulo,Brazil,-23.543642,-46.644619,America/Sao_Paulo,Doll,0.38,4.68,1,22:00,05:00
+324,Christina Ruiz,78110 Matthew Port,Toronto,Canada,43.668556,-79.328532,America/Toronto,Football,0.58,6.39,1,22:00,05:00
+325,Derrick Jenkins,34227 Kim Common,Sao Paulo,Brazil,-23.562319,-46.616695,America/Sao_Paulo,RC Car,1.45,8.74,1,22:00,05:00
+326,Dennis Hopkins,191 Christina Island,Paris,France,48.848937,2.346586,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+327,Jacqueline Rojas,89657 Paul Course Suite 636,Madrid,Spain,40.427265,-3.710991,Europe/Madrid,Doll,0.45,3.47,1,22:00,05:00
+328,Jessica Butler,9326 Todd Pike,Toronto,Canada,43.66072,-79.366366,America/Toronto,Game Console,3.16,6.51,1,22:00,05:00
+329,Judith Mays,09248 Cruz Row Apt. 825,Chicago,USA,41.865948,-87.640599,America/Chicago,Board Game,1.35,7.93,1,22:00,05:00
+330,William Hanson,141 Wendy Mills,Sydney,Australia,-33.875297,151.219834,Australia/Sydney,Football,0.49,6.47,1,22:00,05:00
+331,Ashley Deleon,0363 Krista Courts Suite 172,Paris,France,48.843371,2.361013,Europe/Paris,Action Figure,0.4,0.97,1,22:00,05:00
+332,Veronica Sims,13173 Holmes Islands,Rome,Italy,41.884153,12.510268,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+333,Michaela Rose,8305 Marks Viaduct,Dubai,UAE,25.210028,55.253519,Asia/Dubai,Board Game,1.36,6.24,1,22:00,05:00
+334,Anna Crawford,290 Perez Brook,Tokyo,Japan,35.681709,139.667656,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+335,Rebekah Harrington,765 Gonzalez Harbors Apt. 970,Berlin,Germany,52.500474,13.406177,Europe/Berlin,RC Car,0.83,10.69,1,22:00,05:00
+336,Tara Valencia,90272 Steven Squares Suite 618,Sydney,Australia,-33.871577,151.226888,Australia/Sydney,Teddy Bear,0.72,5.89,1,22:00,05:00
+337,David Nelson,4352 Williams Glens,Tokyo,Japan,35.677258,139.662909,Asia/Tokyo,Puzzle 1000pcs,0.58,7.8,1,22:00,05:00
+338,Steven Delgado,579 Raymond Highway,Madrid,Spain,40.4194,-3.684191,Europe/Madrid,Teddy Bear,0.85,13.3,1,22:00,05:00
+339,Shelly Roth,436 Burke Valley Apt. 166,Cape Town,South Africa,-33.943633,18.420311,Africa/Johannesburg,Football,0.41,5.02,1,22:00,05:00
+340,Samantha Garcia,060 Michael Estates Apt. 054,Chicago,USA,41.861407,-87.615987,America/Chicago,Doll,0.54,4.5,1,22:00,05:00
+341,Alan Dudley,3603 Jennifer Skyway Suite 593,Los Angeles,USA,34.067992,-118.226934,America/Los_Angeles,Game Console,2.95,4.28,1,22:00,05:00
+342,Jose Hawkins,56467 Shannon Canyon,Los Angeles,USA,34.059577,-118.252485,America/Los_Angeles,LEGO Set,0.95,10.5,1,22:00,05:00
+343,Stephanie White,59691 Brenda Trail,New York,USA,40.731259,-74.002519,America/New_York,Puzzle 1000pcs,1.43,4.5,1,22:00,05:00
+344,Jennifer Foster,2875 Lowe Square Suite 923,Tokyo,Japan,35.665819,139.663686,Asia/Tokyo,Action Figure,0.2,0.83,1,22:00,05:00
+345,John Bradley,107 Marc Mews,Chicago,USA,41.88972,-87.622228,America/Chicago,Doll,0.23,3.03,1,22:00,05:00
+346,Abigail Wallace,5148 Ramirez Mills,Dubai,UAE,25.187841,55.275007,Asia/Dubai,Game Console,2.79,8.64,1,22:00,05:00
+347,Lindsey Simpson,79631 Jeffrey Square Apt. 502,New York,USA,40.718165,-73.994658,America/New_York,Board Game,1.16,9.65,1,22:00,05:00
+348,Michelle Vargas,41699 Christina Curve Suite 702,Berlin,Germany,52.50743,13.408435,Europe/Berlin,Game Console,2.59,5.48,1,22:00,05:00
+349,Barbara Frazier,736 Ramos Drives Apt. 919,Los Angeles,USA,34.035482,-118.257531,America/Los_Angeles,Drone,1.64,8.85,1,22:00,05:00
+350,Melissa Saunders,2042 Kelsey Crossroad,Los Angeles,USA,34.035861,-118.225982,America/Los_Angeles,RC Car,0.97,5.61,1,22:00,05:00
+351,Kristina Cowan,552 Jackson Cliff,Berlin,Germany,52.517954,13.40719,Europe/Berlin,LEGO Set,0.72,7.54,1,22:00,05:00
+352,Donald Maldonado,67660 Powell Key,Tokyo,Japan,35.680122,139.643277,Asia/Tokyo,RC Car,1.5,10.45,1,22:00,05:00
+353,Michael Ward,7549 Felicia Gardens Suite 033,Sao Paulo,Brazil,-23.534455,-46.617092,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+354,Jessica Price,98167 Joshua View Apt. 462,Chicago,USA,41.863654,-87.637755,America/Chicago,Teddy Bear,0.37,6.31,1,22:00,05:00
+355,April Harper,025 Raymond Pine Suite 238,London,UK,51.506769,-0.144723,Europe/London,Board Game,1.64,6.97,1,22:00,05:00
+356,Mark Sawyer,441 Jay Court,Tokyo,Japan,35.664022,139.634579,Asia/Tokyo,Puzzle 1000pcs,0.83,6.1,1,22:00,05:00
+357,Logan Buck,0728 Maria Stream Suite 870,Cape Town,South Africa,-33.910412,18.421709,Africa/Johannesburg,Game Console,2.27,5.92,1,22:00,05:00
+358,Dawn Ward,36570 Elizabeth Hills Apt. 215,Sao Paulo,Brazil,-23.562466,-46.640733,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+359,Elizabeth Mcbride,9590 Jenna Glens Suite 003,Madrid,Spain,40.435511,-3.692521,Europe/Madrid,RC Car,2.19,7.75,1,22:00,05:00
+360,Ashley Nelson,10310 Tiffany Mall,Los Angeles,USA,34.069483,-118.255708,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+361,Amanda Mcmillan,41854 Hill Fork Apt. 662,Sao Paulo,Brazil,-23.552035,-46.624965,America/Sao_Paulo,RC Car,2.21,5.48,1,22:00,05:00
+362,Danny Morales,2402 Anderson Glens Apt. 163,Dubai,UAE,25.216626,55.267166,Asia/Dubai,RC Car,1.21,9.61,1,22:00,05:00
+363,Steven Bell,99140 Yates Unions Suite 596,Sao Paulo,Brazil,-23.553575,-46.63822,America/Sao_Paulo,Game Console,2.96,6.4,1,22:00,05:00
+364,Jessica Miles,1668 Douglas Glen Suite 648,Rome,Italy,41.91974,12.511185,Europe/Rome,LEGO Set,2.48,5.6,1,22:00,05:00
+365,Andre Ruiz,32008 Mathew Track Suite 184,Singapore,Singapore,1.364592,103.823553,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+366,Malik Carter,0598 Nancy Brooks Apt. 991,Paris,France,48.843254,2.356707,Europe/Paris,Puzzle 1000pcs,1.47,4.66,1,22:00,05:00
+367,Dalton Nixon,553 Adams Crest Apt. 998,Cape Town,South Africa,-33.927682,18.404522,Africa/Johannesburg,Action Figure,0.32,0.69,1,22:00,05:00
+368,Scott Weber,37302 Johnson Neck Suite 274,Sao Paulo,Brazil,-23.547491,-46.635469,America/Sao_Paulo,Game Console,3.38,4.9,1,22:00,05:00
+369,Carlos Davis,7271 Williams Extension,New York,USA,40.712111,-74.014183,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+370,Sheila Reese,61545 Phillips Mountains,Chicago,USA,41.872033,-87.636077,America/Chicago,Action Figure,0.24,0.63,1,22:00,05:00
+371,Terry Simon,27877 Krystal Springs,Madrid,Spain,40.42568,-3.705702,Europe/Madrid,LEGO Set,2.53,3.15,1,22:00,05:00
+372,Heather Chase,7293 Nichole Mountain Apt. 507,Dubai,UAE,25.198523,55.255175,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+373,Matthew Miles,314 Craig Locks Suite 547,Paris,France,48.858994,2.370539,Europe/Paris,Puzzle 1000pcs,1.13,3.93,1,22:00,05:00
+374,Keith Martinez,66087 Duncan Circle Apt. 490,Sydney,Australia,-33.871515,151.190468,Australia/Sydney,Board Game,1.28,6.58,1,22:00,05:00
+375,David Gonzalez,48110 Douglas Ferry,New York,USA,40.720989,-74.017769,America/New_York,Teddy Bear,0.78,12.59,1,22:00,05:00
+376,Anthony Fernandez,3067 Nicholas Villages,Rome,Italy,41.890278,12.489439,Europe/Rome,RC Car,1.94,8.43,1,22:00,05:00
+377,Anthony Robinson,876 Leslie Locks,Sydney,Australia,-33.876264,151.204846,Australia/Sydney,Teddy Bear,0.55,13.15,1,22:00,05:00
+378,Jean Hall,69455 Robert Crescent,Tokyo,Japan,35.663101,139.657244,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+379,Michael Jenkins,6868 Shawn Streets Suite 969,Paris,France,48.841314,2.344415,Europe/Paris,Drone,1.32,9.76,1,22:00,05:00
+380,Melinda Rodriguez,335 Jamie Knolls Apt. 236,Chicago,USA,41.881092,-87.632878,America/Chicago,Action Figure,0.31,0.75,1,22:00,05:00
+381,Adam Leonard,006 Cox Overpass,Chicago,USA,41.880297,-87.630214,America/Chicago,Doll,0.71,3.67,1,22:00,05:00
+382,Natalie Osborne,0297 Fuller Shoal Apt. 050,Dubai,UAE,25.199162,55.251183,Asia/Dubai,Puzzle 1000pcs,1.46,5.53,1,22:00,05:00
+383,Valerie Montoya,476 Burns Hills,Madrid,Spain,40.413165,-3.704131,Europe/Madrid,Football,0.5,5.17,1,22:00,05:00
+384,Jeff Smith,9435 Cain Square Apt. 516,New York,USA,40.724635,-74.017179,America/New_York,Board Game,1.4,5.01,1,22:00,05:00
+385,James Gaines,81509 Coffey Road,Madrid,Spain,40.419426,-3.692898,Europe/Madrid,Action Figure,0.13,0.38,1,22:00,05:00
+386,Kristin White,82744 Rogers Green,Cape Town,South Africa,-33.923176,18.443736,Africa/Johannesburg,LEGO Set,2.4,6.41,1,22:00,05:00
+387,Elizabeth Sandoval,82557 Jerry Gateway,Toronto,Canada,43.670661,-79.362918,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+388,Angel Rivera,494 Sanford Curve Apt. 526,Madrid,Spain,40.407313,-3.689312,Europe/Madrid,Teddy Bear,0.98,5.84,1,22:00,05:00
+389,Nathan Green,5814 Mckinney View,Cape Town,South Africa,-33.915395,18.431665,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+390,Ashley Diaz,70442 Leonard Forge Suite 824,Chicago,USA,41.889494,-87.617259,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+391,Stacy Perry,662 Matthew Causeway Suite 116,Rome,Italy,41.889535,12.51556,Europe/Rome,Game Console,2.53,9.15,1,22:00,05:00
+392,Tammy Navarro,58049 Johnson Street,Singapore,Singapore,1.359272,103.803609,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+393,Joshua Smith,5624 Molly Crossroad Suite 361,Dubai,UAE,25.211036,55.278857,Asia/Dubai,Drone,1.6,13.46,1,22:00,05:00
+394,Steve Taylor,8277 Heather Circle,Cape Town,South Africa,-33.911158,18.419808,Africa/Johannesburg,RC Car,1.87,7.63,1,22:00,05:00
+395,John Hill,7676 Michael Loop Apt. 303,Los Angeles,USA,34.057545,-118.228495,America/Los_Angeles,Action Figure,0.32,0.79,1,22:00,05:00
+396,Craig Freeman,46388 Andrade Extensions Apt. 611,Singapore,Singapore,1.346863,103.83781,Asia/Singapore,LEGO Set,2.67,10.47,1,22:00,05:00
+397,Stephanie Mueller,728 Crystal Ranch,Los Angeles,USA,34.061437,-118.245362,America/Los_Angeles,Doll,0.71,4.28,1,22:00,05:00
+398,Christopher David,6824 Hester Neck,Berlin,Germany,52.508713,13.402186,Europe/Berlin,RC Car,1.35,6.99,1,22:00,05:00
+399,David Vaughan,47999 Galvan Oval Suite 651,Rome,Italy,41.905917,12.499046,Europe/Rome,Doll,0.74,4.17,1,22:00,05:00
+400,Patrick Ware,4102 Cox Pass Suite 339,New York,USA,40.696783,-73.994644,America/New_York,Teddy Bear,1.13,4.9,1,22:00,05:00
+401,Karen Bird,73276 Paula Valley,Madrid,Spain,40.396827,-3.685479,Europe/Madrid,Drone,1.84,8.72,1,22:00,05:00
+402,Robert Frazier,12542 Hardin Ramp,Dubai,UAE,25.222109,55.261761,Asia/Dubai,RC Car,0.94,9.65,1,22:00,05:00
+403,Sandra Gomez,89850 Timothy Ranch,Sydney,Australia,-33.882179,151.205154,Australia/Sydney,Board Game,1.26,4.55,1,22:00,05:00
+404,Elizabeth Sampson,25172 Ortiz Spurs,Los Angeles,USA,34.032243,-118.244628,America/Los_Angeles,Board Game,1.38,6.67,1,22:00,05:00
+405,Patrick Smith,72806 Green Divide Suite 428,New York,USA,40.720624,-73.993316,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+406,Jennifer Guzman,01951 Spears Unions,Toronto,Canada,43.646393,-79.337784,America/Toronto,Doll,0.42,2.55,1,22:00,05:00
+407,Shane Obrien,08661 Melissa Harbor,Berlin,Germany,52.530938,13.415126,Europe/Berlin,Drone,0.7,11.07,1,22:00,05:00
+408,Jessica Conner,8615 Davis Ridge,Tokyo,Japan,35.682201,139.647904,Asia/Tokyo,Drone,1.89,11.54,1,22:00,05:00
+409,Anna Henderson,403 Jennifer Stream,Madrid,Spain,40.431199,-3.720332,Europe/Madrid,Teddy Bear,0.79,7.61,1,22:00,05:00
+410,Leslie Green,7923 Tara Hills,Berlin,Germany,52.51258,13.390593,Europe/Berlin,Teddy Bear,0.45,10.21,1,22:00,05:00
+411,Joseph Ayala,78391 Dylan Ford Apt. 184,Sao Paulo,Brazil,-23.546196,-46.622141,America/Sao_Paulo,RC Car,1.15,9.25,1,22:00,05:00
+412,Lisa Fleming,0746 Christine Common,Toronto,Canada,43.660984,-79.355193,America/Toronto,Board Game,1.34,4.68,1,22:00,05:00
+413,Robert Farrell,9926 Karl Brooks Suite 381,Madrid,Spain,40.422323,-3.72096,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+414,Patricia Garner,3479 James Terrace,Chicago,USA,41.873574,-87.616241,America/Chicago,Action Figure,0.3,0.83,1,22:00,05:00
+415,Anne Graham,4791 Matthews Harbor,Cape Town,South Africa,-33.94198,18.427595,Africa/Johannesburg,Board Game,0.75,4.36,1,22:00,05:00
+416,Debra Smith,71330 Irwin Burgs Apt. 844,Cape Town,South Africa,-33.928981,18.41556,Africa/Johannesburg,Puzzle 1000pcs,0.92,5.01,1,22:00,05:00
+417,Caroline Johnson,8136 Jones Junction,Sydney,Australia,-33.867337,151.213942,Australia/Sydney,RC Car,0.93,11.45,1,22:00,05:00
+418,Jennifer Williams,58498 Roberts Greens,Cape Town,South Africa,-33.938685,18.41717,Africa/Johannesburg,Teddy Bear,0.51,8.25,1,22:00,05:00
+419,Brandon Sosa,54529 Logan Fort,Dubai,UAE,25.194345,55.260579,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+420,Angela Hernandez,79435 Brock Mall,London,UK,51.514043,-0.121478,Europe/London,LEGO Set,2.27,9.01,1,22:00,05:00
+421,Cody Cruz,49112 Jones Corner Apt. 434,Chicago,USA,41.877957,-87.635932,America/Chicago,RC Car,1.08,5.89,1,22:00,05:00
+422,Lauren Hansen,660 Estes Villages Suite 835,Cape Town,South Africa,-33.909962,18.433417,Africa/Johannesburg,LEGO Set,1.34,6.29,1,22:00,05:00
+423,Jason Reyes,18503 Grace Alley Suite 563,Rome,Italy,41.885355,12.504893,Europe/Rome,Teddy Bear,0.7,9.13,1,22:00,05:00
+424,Emily Boyle,3903 Gary Drive,New York,USA,40.712784,-74.003325,America/New_York,RC Car,2.11,11.26,1,22:00,05:00
+425,Jeffery Lin,419 Aaron Mission,Sydney,Australia,-33.859889,151.198436,Australia/Sydney,LEGO Set,2.65,2.12,1,22:00,05:00
+426,Xavier Ramsey,609 Nguyen Vista Suite 520,New York,USA,40.711671,-74.010681,America/New_York,LEGO Set,1.88,11.14,1,22:00,05:00
+427,Michael Kelly,21811 Wright Shore,Sao Paulo,Brazil,-23.544272,-46.644319,America/Sao_Paulo,Doll,0.36,1.77,1,22:00,05:00
+428,Robert Thompson,82998 Williams Landing,Paris,France,48.841376,2.359133,Europe/Paris,Board Game,1.75,9.89,1,22:00,05:00
+429,Pamela Carter,690 Kayla Meadow Apt. 873,Berlin,Germany,52.502757,13.403604,Europe/Berlin,RC Car,1.36,8.87,1,22:00,05:00
+430,Ashley Coleman,314 Williams Unions Apt. 397,New York,USA,40.707557,-74.014336,America/New_York,Game Console,2.49,6.21,1,22:00,05:00
+431,Randy Sullivan,959 Susan Garden Apt. 731,Madrid,Spain,40.436711,-3.692765,Europe/Madrid,Action Figure,0.33,0.47,1,22:00,05:00
+432,Ian Allen,74672 Hunter Mountains Apt. 694,New York,USA,40.730096,-74.025044,America/New_York,LEGO Set,2.88,2.01,1,22:00,05:00
+433,Daniel Schwartz,263 Austin Trafficway,Sydney,Australia,-33.873749,151.218823,Australia/Sydney,Board Game,1.39,5.43,1,22:00,05:00
+434,Adrian Mack,081 Maynard Views,Madrid,Spain,40.435247,-3.684898,Europe/Madrid,RC Car,0.96,11.45,1,22:00,05:00
+435,Deborah Nixon,6512 Kelly Port Apt. 125,Singapore,Singapore,1.36592,103.816322,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+436,Lisa Bond,862 Berg Locks,Los Angeles,USA,34.052417,-118.238211,America/Los_Angeles,Game Console,3.14,6.61,1,22:00,05:00
+437,Shawn Rodriguez,2977 Mcclure Tunnel Apt. 553,Chicago,USA,41.867571,-87.63936,America/Chicago,Puzzle 1000pcs,1.2,6.68,1,22:00,05:00
+438,Charles Boone,613 Jimenez Inlet,Paris,France,48.85471,2.341544,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+439,Dawn Rivera,3215 John Forks Suite 856,Chicago,USA,41.862326,-87.631817,America/Chicago,Teddy Bear,0.74,14.58,1,22:00,05:00
+440,Anthony Barnes,397 Leah Manor Apt. 674,Toronto,Canada,43.649147,-79.348481,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+441,Amy Brooks,66929 Peters Valleys,Dubai,UAE,25.212988,55.274932,Asia/Dubai,Doll,0.29,3.99,1,22:00,05:00
+442,Nicholas Carrillo,578 Sharon Route,Paris,France,48.85245,2.334158,Europe/Paris,Drone,0.64,9.64,1,22:00,05:00
+443,Rhonda Love,4365 Amy Roads,Madrid,Spain,40.419038,-3.701795,Europe/Madrid,Teddy Bear,1.0,4.68,1,22:00,05:00
+444,Michael Watkins,659 Devon Pines,New York,USA,40.695267,-73.994762,America/New_York,Board Game,1.77,6.23,1,22:00,05:00
+445,Phillip Meza,7918 Lewis Isle Suite 797,Sydney,Australia,-33.851297,151.192662,Australia/Sydney,Teddy Bear,0.22,3.77,1,22:00,05:00
+446,Tanya Sanders,551 Kenneth Plains Suite 569,Singapore,Singapore,1.357939,103.832172,Asia/Singapore,Doll,0.27,4.8,1,22:00,05:00
+447,Jessica Smith,182 Joshua Oval Suite 568,New York,USA,40.69952,-74.003045,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+448,Dana Woodward,5407 Sherry Burgs Apt. 812,Berlin,Germany,52.506912,13.393589,Europe/Berlin,RC Car,1.56,6.04,1,22:00,05:00
+449,Charlene Hale,3059 Jensen Extensions,Tokyo,Japan,35.680967,139.640131,Asia/Tokyo,Puzzle 1000pcs,1.38,5.4,1,22:00,05:00
+450,Melissa Brown,86324 Margaret Crescent,Los Angeles,USA,34.043391,-118.258211,America/Los_Angeles,Action Figure,0.17,1.0,1,22:00,05:00
+451,Denise Chan,3202 Betty Extensions Suite 581,Rome,Italy,41.914594,12.515976,Europe/Rome,Doll,0.49,4.24,1,22:00,05:00
+452,Becky Hicks,812 Mason Ports,Paris,France,48.873107,2.352296,Europe/Paris,Drone,0.64,11.37,1,22:00,05:00
+453,Tara Craig,790 Nicole Tunnel,New York,USA,40.728631,-73.994858,America/New_York,Football,0.51,6.53,1,22:00,05:00
+454,Christopher Pollard,9003 Taylor Tunnel Suite 813,Toronto,Canada,43.670029,-79.36301,America/Toronto,RC Car,1.71,10.54,1,22:00,05:00
+455,Dan Stevenson,87436 Chavez Meadow Suite 672,Sao Paulo,Brazil,-23.568264,-46.613444,America/Sao_Paulo,Puzzle 1000pcs,0.85,7.2,1,22:00,05:00
+456,Frank Long,8577 Richard Mission Apt. 498,Dubai,UAE,25.191748,55.260262,Asia/Dubai,Doll,0.75,1.6,1,22:00,05:00
+457,Whitney Rollins,91167 Taylor Court,Sao Paulo,Brazil,-23.556433,-46.630594,America/Sao_Paulo,Board Game,1.79,8.86,1,22:00,05:00
+458,Benjamin Hernandez,745 Jessica Passage,Madrid,Spain,40.418485,-3.716778,Europe/Madrid,LEGO Set,1.08,4.19,1,22:00,05:00
+459,Tony Guzman,98499 Hernandez Squares,Rome,Italy,41.90192,12.489669,Europe/Rome,Drone,1.08,7.6,1,22:00,05:00
+460,Tiffany Carter,056 Holmes Way,Cape Town,South Africa,-33.911129,18.417044,Africa/Johannesburg,Game Console,3.41,4.85,1,22:00,05:00
+461,Wendy Baker,22604 Stacey Plaza,Los Angeles,USA,34.066059,-118.229273,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+462,Carl Rhodes,119 Benjamin Landing,Tokyo,Japan,35.660241,139.642371,Asia/Tokyo,Drone,1.63,9.93,1,22:00,05:00
+463,Lisa York,308 Williams Parks Apt. 915,Sydney,Australia,-33.850374,151.215267,Australia/Sydney,Action Figure,0.31,0.95,1,22:00,05:00
+464,Benjamin Marsh,06942 Bush Lake,Cape Town,South Africa,-33.930627,18.430721,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+465,Becky Camacho,112 Michael Prairie Apt. 091,Chicago,USA,41.865208,-87.649728,America/Chicago,Game Console,2.78,9.97,1,22:00,05:00
+466,Jason James,8765 Stanley Ferry,Tokyo,Japan,35.657495,139.654396,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+467,Christopher Burton,3371 David Knoll Apt. 423,Singapore,Singapore,1.351947,103.813047,Asia/Singapore,Doll,0.79,2.09,1,22:00,05:00
+468,Christina Holloway,799 Timothy Course Apt. 369,Singapore,Singapore,1.370623,103.832666,Asia/Singapore,Doll,0.47,2.43,1,22:00,05:00
+469,Martha Lucas,3806 Pamela Ridges,Toronto,Canada,43.658797,-79.352996,America/Toronto,LEGO Set,0.62,6.38,1,22:00,05:00
+470,Michelle Miller,398 Angela Wells Suite 684,Berlin,Germany,52.538764,13.420382,Europe/Berlin,Puzzle 1000pcs,0.85,4.88,1,22:00,05:00
+471,Paula Colon,6198 Teresa Mill,Dubai,UAE,25.20398,55.285362,Asia/Dubai,Board Game,0.91,4.44,1,22:00,05:00
+472,Daniel Gordon,4766 Malone Corners,Dubai,UAE,25.186137,55.251603,Asia/Dubai,Teddy Bear,0.27,5.04,1,22:00,05:00
+473,Damon Green,142 Jones Trace,Berlin,Germany,52.506436,13.388,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+474,Jessica Brown,6767 Morgan Junction Apt. 771,Singapore,Singapore,1.351409,103.80104,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+475,Philip Sexton,0504 Victoria Manor,New York,USA,40.69685,-74.017778,America/New_York,Action Figure,0.32,0.81,1,22:00,05:00
+476,Charles Henry,30965 David Crossroad Apt. 860,London,UK,51.513824,-0.135904,Europe/London,Puzzle 1000pcs,1.07,7.2,1,22:00,05:00
+477,Stephen Morgan,8186 Williams Heights Apt. 008,Chicago,USA,41.86028,-87.649647,America/Chicago,Game Console,2.96,4.58,1,22:00,05:00
+478,Rachel Curry,6549 Cannon Unions Apt. 945,Toronto,Canada,43.637903,-79.355343,America/Toronto,Teddy Bear,0.51,7.77,1,22:00,05:00
+479,Jose Aguilar,6269 Powers Plaza,Madrid,Spain,40.432595,-3.7132,Europe/Madrid,Puzzle 1000pcs,0.68,7.43,1,22:00,05:00
+480,Jason Sawyer,105 Warren Walk,Paris,France,48.844063,2.333985,Europe/Paris,RC Car,1.18,6.88,1,22:00,05:00
+481,Destiny Townsend,788 Jose Fort Apt. 720,New York,USA,40.698845,-73.998141,America/New_York,Doll,0.68,2.95,1,22:00,05:00
+482,Carmen Golden,88643 Gonzalez Gateway Suite 253,Cape Town,South Africa,-33.921311,18.426244,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+483,Phillip Graves,2313 Ashley Mission Apt. 658,Dubai,UAE,25.222254,55.273709,Asia/Dubai,RC Car,0.93,11.32,1,22:00,05:00
+484,Danielle Guzman,84089 Henderson Pine Suite 994,Sao Paulo,Brazil,-23.569111,-46.630451,America/Sao_Paulo,Game Console,3.36,7.72,1,22:00,05:00
+485,Joseph Moore,3489 Russell Street,Los Angeles,USA,34.07017,-118.245738,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+486,Edward Salazar,7046 Martinez Cove,Chicago,USA,41.859807,-87.646665,America/Chicago,Board Game,2.0,7.76,1,22:00,05:00
+487,Kristi Zimmerman,304 Graham Tunnel,Dubai,UAE,25.208602,55.26359,Asia/Dubai,Teddy Bear,0.29,9.68,1,22:00,05:00
+488,William Harrison,6097 Ryan Wells,Rome,Italy,41.895845,12.487448,Europe/Rome,LEGO Set,2.47,8.23,1,22:00,05:00
+489,Mark Williams,006 Suarez Locks,Rome,Italy,41.914067,12.480901,Europe/Rome,Game Console,3.18,8.55,1,22:00,05:00
+490,Charles Morgan,423 Jacqueline Crest Apt. 750,Los Angeles,USA,34.069197,-118.241193,America/Los_Angeles,RC Car,2.27,11.16,1,22:00,05:00
+491,Tony Hardy,216 Alyssa Lane Apt. 422,Singapore,Singapore,1.348536,103.815122,Asia/Singapore,Game Console,2.95,5.03,1,22:00,05:00
+492,April Bryant,911 Robert Road,Berlin,Germany,52.505754,13.409346,Europe/Berlin,LEGO Set,1.49,10.79,1,22:00,05:00
+493,Amanda Dixon,05696 Castaneda Inlet,Sao Paulo,Brazil,-23.560997,-46.62347,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+494,Timothy Wilson,3398 Schwartz Fort Suite 294,London,UK,51.499838,-0.114086,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+495,Steven Flores,44408 Henry Island Suite 603,London,UK,51.526369,-0.130076,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+496,Jeffrey Gallegos,2433 Michelle Orchard Suite 165,Los Angeles,USA,34.039717,-118.255244,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+497,Daniel Johnson,070 Jamie Parkways,Dubai,UAE,25.187048,55.28246,Asia/Dubai,Action Figure,0.22,0.85,1,22:00,05:00
+498,Heather Boone,35764 Reyes Mall,Rome,Italy,41.917973,12.477558,Europe/Rome,Board Game,1.79,5.5,1,22:00,05:00
+499,Joshua Gomez,433 Johnathan Gateway,Madrid,Spain,40.398822,-3.709385,Europe/Madrid,Doll,0.69,3.27,1,22:00,05:00
+500,Rachel Payne,3793 Joy Rest Suite 894,Sydney,Australia,-33.851877,151.216547,Australia/Sydney,Football,0.52,5.36,1,22:00,05:00
+501,Kimberly Mckenzie,0165 Lambert Extension,Dubai,UAE,25.203783,55.272853,Asia/Dubai,RC Car,2.07,9.82,1,22:00,05:00
+502,Brittany Taylor,405 Miller Views,London,UK,51.488498,-0.145814,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+503,Stephen Dyer,271 Thomas Vista Apt. 021,Sydney,Australia,-33.880531,151.215363,Australia/Sydney,LEGO Set,1.69,3.32,1,22:00,05:00
+504,Andrew Larsen,460 Stephanie Port,Chicago,USA,41.882146,-87.649461,America/Chicago,RC Car,2.01,9.97,1,22:00,05:00
+505,Mary Anderson,53036 Salazar Bypass,London,UK,51.504352,-0.132741,Europe/London,RC Car,1.17,7.12,1,22:00,05:00
+506,Lisa Davis,99252 Stacy Junctions,Rome,Italy,41.915772,12.492286,Europe/Rome,Action Figure,0.4,0.98,1,22:00,05:00
+507,Melissa Fields,5324 Ashley Mission,Dubai,UAE,25.199769,55.276694,Asia/Dubai,RC Car,1.96,8.37,1,22:00,05:00
+508,Thomas Garcia,736 Warren Roads,Paris,France,48.876134,2.357824,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+509,Sean Ward,864 Brian Ranch Apt. 164,Sydney,Australia,-33.876848,151.195297,Australia/Sydney,LEGO Set,2.51,10.02,1,22:00,05:00
+510,Leah Franklin,2257 William Union Suite 824,Tokyo,Japan,35.672364,139.643083,Asia/Tokyo,LEGO Set,2.14,11.97,1,22:00,05:00
+511,Michael Hensley,07810 Dalton Crescent,London,UK,51.523676,-0.131616,Europe/London,Game Console,3.42,7.43,1,22:00,05:00
+512,Shannon Rojas,9193 Foster Highway,Toronto,Canada,43.644797,-79.33848,America/Toronto,Football,0.58,6.34,1,22:00,05:00
+513,Carol Barrera,4440 Conrad Squares Suite 290,Rome,Italy,41.894808,12.483199,Europe/Rome,Action Figure,0.15,0.37,1,22:00,05:00
+514,Samuel Young,98274 Jose Fields,Chicago,USA,41.887737,-87.620793,America/Chicago,Drone,1.93,14.1,1,22:00,05:00
+515,Tyler Ruiz,907 Osborne Summit Apt. 431,Sydney,Australia,-33.885228,151.203511,Australia/Sydney,RC Car,1.51,11.21,1,22:00,05:00
+516,Michael Gonzales,5756 Ramirez Islands,Paris,France,48.847022,2.343962,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+517,David Frazier,9929 Williams Courts,Tokyo,Japan,35.693972,139.633149,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+518,Dylan Parks,676 Erica Track Suite 931,Rome,Italy,41.894734,12.478562,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+519,Kathryn Thompson,8694 Deanna Crest,Tokyo,Japan,35.691914,139.669766,Asia/Tokyo,Drone,1.69,10.39,1,22:00,05:00
+520,Stephanie Calderon,9866 Carter Flats,Sydney,Australia,-33.849334,151.201837,Australia/Sydney,Football,0.45,6.52,1,22:00,05:00
+521,Johnny West,99456 Yates Ranch Apt. 973,Chicago,USA,41.881151,-87.643463,America/Chicago,Teddy Bear,0.33,8.2,1,22:00,05:00
+522,Dean Houston,54307 Blair Manors Suite 121,Berlin,Germany,52.516136,13.423613,Europe/Berlin,LEGO Set,1.83,9.31,1,22:00,05:00
+523,Stephanie Yang,4160 Ali Ramp,New York,USA,40.72848,-73.995726,America/New_York,LEGO Set,2.19,8.27,1,22:00,05:00
+524,Dawn Davis,229 King Parks,Toronto,Canada,43.640121,-79.331936,America/Toronto,Teddy Bear,0.58,10.06,1,22:00,05:00
+525,Brian Sanchez,64137 Patricia Circle,Chicago,USA,41.860711,-87.647971,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+526,Tracy Edwards,55940 Fred Views Apt. 347,Paris,France,48.853947,2.359671,Europe/Paris,Football,0.47,5.38,1,22:00,05:00
+527,Christopher Lee,3446 Cynthia Unions Apt. 809,Singapore,Singapore,1.368828,103.815936,Asia/Singapore,Drone,0.9,6.2,1,22:00,05:00
+528,Justin Anderson,9143 Julia Lodge,Rome,Italy,41.889559,12.491064,Europe/Rome,LEGO Set,1.44,8.4,1,22:00,05:00
+529,Anna Lopez,0321 Hardin Landing,Cape Town,South Africa,-33.923511,18.406043,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+530,Valerie Banks,44647 John Rapid,Sao Paulo,Brazil,-23.565868,-46.635527,America/Sao_Paulo,RC Car,1.61,6.07,1,22:00,05:00
+531,Brendan Bell,2282 Peters Stream,Sao Paulo,Brazil,-23.54307,-46.652928,America/Sao_Paulo,Teddy Bear,0.86,6.24,1,22:00,05:00
+532,Eric Griffin,4395 Darlene Drive Suite 247,Tokyo,Japan,35.684229,139.647053,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+533,Robert Quinn,183 Jackson Tunnel,Los Angeles,USA,34.06359,-118.24379,America/Los_Angeles,RC Car,2.21,11.81,1,22:00,05:00
+534,Richard Burke,752 Levy Tunnel,Paris,France,48.864737,2.344014,Europe/Paris,Football,0.58,6.38,1,22:00,05:00
+535,Christopher Wood,9555 Reyes Extensions,Madrid,Spain,40.410024,-3.72369,Europe/Madrid,Teddy Bear,1.04,11.03,1,22:00,05:00
+536,Michaela Leon,556 Alexis Ways,Chicago,USA,41.896078,-87.618619,America/Chicago,Teddy Bear,1.1,10.73,1,22:00,05:00
+537,Hayley Rivera,989 Mary Drives Suite 166,Madrid,Spain,40.436347,-3.711959,Europe/Madrid,Teddy Bear,1.01,13.49,1,22:00,05:00
+538,Brian Murillo,0391 Carlson Tunnel,Dubai,UAE,25.196423,55.282864,Asia/Dubai,Teddy Bear,0.29,12.1,1,22:00,05:00
+539,Raymond Jackson,314 Angela Mall,New York,USA,40.693187,-74.020464,America/New_York,Doll,0.41,3.03,1,22:00,05:00
+540,Lisa Price,7738 Robert Alley,Tokyo,Japan,35.666932,139.659623,Asia/Tokyo,Doll,0.31,2.9,1,22:00,05:00
+541,David Rodriguez,9316 Jones Lock,Madrid,Spain,40.407673,-3.708371,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+542,Sheri Moore,160 Carl Rue Suite 593,Los Angeles,USA,34.0375,-118.234644,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+543,Samantha Pierce,1603 Erik Spring,Madrid,Spain,40.428891,-3.696664,Europe/Madrid,Puzzle 1000pcs,1.28,6.06,1,22:00,05:00
+544,Brian Williams,72702 Nelson Inlet,Dubai,UAE,25.212179,55.284341,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+545,Mark Harris,43825 Tiffany Burg Apt. 300,Singapore,Singapore,1.348551,103.801639,Asia/Singapore,Doll,0.21,4.54,1,22:00,05:00
+546,Rachel Ellis,14907 Michael Shoals Suite 725,Rome,Italy,41.913501,12.499466,Europe/Rome,Doll,0.51,3.91,1,22:00,05:00
+547,Daniel Meza,185 Deborah Squares,Tokyo,Japan,35.66001,139.656769,Asia/Tokyo,Doll,0.6,3.74,1,22:00,05:00
+548,Eric Kirk,058 Alex Pass Suite 760,Chicago,USA,41.891661,-87.627466,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+549,Samantha Santiago,051 Stephanie Flats Apt. 789,Rome,Italy,41.916754,12.510475,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+550,Jennifer Ferguson,3689 William Divide Apt. 074,Paris,France,48.875406,2.334214,Europe/Paris,Puzzle 1000pcs,0.9,4.17,1,22:00,05:00
+551,Richard Coleman,1111 Kristina Corner Suite 945,Madrid,Spain,40.414568,-3.700879,Europe/Madrid,Football,0.49,5.24,1,22:00,05:00
+552,Amy Rice,91142 Mills Fort Suite 420,Madrid,Spain,40.42661,-3.723089,Europe/Madrid,LEGO Set,1.89,2.0,1,22:00,05:00
+553,Karen Vasquez,4912 Deleon Track,Los Angeles,USA,34.063871,-118.225173,America/Los_Angeles,Action Figure,0.27,0.76,1,22:00,05:00
+554,Angela Garcia,9899 Webb Parkways Apt. 990,Madrid,Spain,40.434814,-3.709266,Europe/Madrid,Board Game,1.8,5.99,1,22:00,05:00
+555,Sheila Collins,26525 Davis Way Suite 087,Cape Town,South Africa,-33.92011,18.423025,Africa/Johannesburg,Football,0.42,6.52,1,22:00,05:00
+556,Jeremiah Perez,734 Riley Camp Apt. 078,Toronto,Canada,43.631158,-79.352809,America/Toronto,RC Car,1.73,7.62,1,22:00,05:00
+557,Diana Leach,5642 Bryant Well Apt. 088,Los Angeles,USA,34.034031,-118.257134,America/Los_Angeles,Puzzle 1000pcs,0.61,6.05,1,22:00,05:00
+558,Joyce Lewis,732 Foster Crossroad Suite 560,Toronto,Canada,43.6359,-79.332927,America/Toronto,Board Game,1.63,4.65,1,22:00,05:00
+559,Brian Wilson,33506 Knight Squares,Berlin,Germany,52.50186,13.41033,Europe/Berlin,Teddy Bear,0.97,8.41,1,22:00,05:00
+560,Christian Donaldson,136 Elizabeth Overpass Apt. 304,Sydney,Australia,-33.865227,151.209468,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+561,Richard Davis,6822 Brown Bridge,Singapore,Singapore,1.349412,103.823205,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+562,James Martinez,698 Diamond Burg Apt. 217,Dubai,UAE,25.189935,55.266296,Asia/Dubai,Doll,0.5,2.85,1,22:00,05:00
+563,Jeffrey Jones,4094 Traci Brook,Tokyo,Japan,35.692836,139.660795,Asia/Tokyo,Doll,0.78,3.08,1,22:00,05:00
+564,Ethan Pruitt,8384 Johnson Meadow,Chicago,USA,41.863627,-87.625699,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+565,Kenneth Brown,8348 Taylor Turnpike,Dubai,UAE,25.197356,55.280273,Asia/Dubai,Board Game,0.96,7.75,1,22:00,05:00
+566,Monica Martinez,945 Joseph Lights Suite 119,London,UK,51.514864,-0.110952,Europe/London,Drone,1.31,12.25,1,22:00,05:00
+567,Ashley Martin,568 Karen Circles,Paris,France,48.865014,2.362631,Europe/Paris,Game Console,3.14,8.0,1,22:00,05:00
+568,Kristin Kelley,721 Becky Summit Apt. 788,Berlin,Germany,52.52697,13.420755,Europe/Berlin,Puzzle 1000pcs,1.31,5.61,1,22:00,05:00
+569,Robin Johnston,1352 Dennis Roads Suite 485,New York,USA,40.708035,-74.023877,America/New_York,RC Car,2.08,6.13,1,22:00,05:00
+570,John Waters,584 Morales Viaduct Apt. 520,London,UK,51.514736,-0.141943,Europe/London,RC Car,1.15,8.79,1,22:00,05:00
+571,Madison Drake,38375 Erica Flat,Paris,France,48.869161,2.336299,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+572,Christopher Kim,39357 Walker Ferry Suite 145,Rome,Italy,41.898355,12.496837,Europe/Rome,RC Car,1.98,5.33,1,22:00,05:00
+573,William Schroeder,702 Shaw Rue Suite 179,Berlin,Germany,52.515502,13.423268,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+574,Christopher Phillips,6010 James Fields,Sao Paulo,Brazil,-23.560446,-46.628478,America/Sao_Paulo,Football,0.57,6.82,1,22:00,05:00
+575,Douglas Martinez,6401 Cuevas Knolls,Sao Paulo,Brazil,-23.542118,-46.63859,America/Sao_Paulo,Game Console,2.39,8.35,1,22:00,05:00
+576,Zachary Mckenzie,286 Rebecca Throughway Suite 458,Toronto,Canada,43.642837,-79.359918,America/Toronto,Drone,1.95,12.62,1,22:00,05:00
+577,Danny Patton,15157 Ricky Court,Los Angeles,USA,34.047288,-118.24656,America/Los_Angeles,Drone,0.83,13.61,1,22:00,05:00
+578,James Todd,3186 Carter Keys,New York,USA,40.706023,-73.997612,America/New_York,Drone,1.9,11.37,1,22:00,05:00
+579,Tracy Diaz,3242 Brandon View,Cape Town,South Africa,-33.907605,18.428724,Africa/Johannesburg,Football,0.56,6.1,1,22:00,05:00
+580,Zachary Daniels,0999 Dawn Flats Apt. 084,Los Angeles,USA,34.063561,-118.250986,America/Los_Angeles,Drone,1.33,13.08,1,22:00,05:00
+581,Jordan Hancock,5839 Carrillo Courts,Chicago,USA,41.874737,-87.628319,America/Chicago,Board Game,1.85,7.98,1,22:00,05:00
+582,Michael Smith,215 Lori Estate Apt. 448,Paris,France,48.851032,2.340938,Europe/Paris,Action Figure,0.24,0.69,1,22:00,05:00
+583,Gregory Wilson,32797 Lisa Route,Cape Town,South Africa,-33.905655,18.404452,Africa/Johannesburg,Football,0.45,6.28,1,22:00,05:00
+584,Melissa Woodard,22306 Leonard Club,Singapore,Singapore,1.356945,103.838156,Asia/Singapore,Doll,0.43,4.29,1,22:00,05:00
+585,Richard Ramos,1806 Jennifer Creek,Los Angeles,USA,34.047635,-118.242091,America/Los_Angeles,Action Figure,0.35,0.56,1,22:00,05:00
+586,Michelle Gomez,0427 Paige Keys,Cape Town,South Africa,-33.924551,18.423572,Africa/Johannesburg,Board Game,1.12,4.49,1,22:00,05:00
+587,Johnny Miller,55090 Danielle Trail,Los Angeles,USA,34.038896,-118.225449,America/Los_Angeles,LEGO Set,2.07,4.11,1,22:00,05:00
+588,Denise Romero,178 Amy Course,Sydney,Australia,-33.857857,151.223898,Australia/Sydney,Teddy Bear,0.41,12.94,1,22:00,05:00
+589,Allison Garcia,68960 Joy Pine,Singapore,Singapore,1.371149,103.830808,Asia/Singapore,Teddy Bear,0.95,4.85,1,22:00,05:00
+590,Dominique Jones,7027 Kristina Groves,Madrid,Spain,40.425475,-3.722285,Europe/Madrid,Drone,1.71,11.02,1,22:00,05:00
+591,Madison Larsen,24112 Nguyen Field Suite 977,Tokyo,Japan,35.689065,139.666739,Asia/Tokyo,Football,0.53,5.87,1,22:00,05:00
+592,Stephanie Hodges,71286 Danielle Meadow Suite 065,New York,USA,40.70838,-74.021268,America/New_York,Game Console,2.13,8.48,1,22:00,05:00
+593,Allen Burke,3123 Yu Cliff Apt. 716,New York,USA,40.720835,-74.023096,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+594,Sydney Ibarra,798 Waters Forge Apt. 665,Tokyo,Japan,35.65966,139.660911,Asia/Tokyo,Puzzle 1000pcs,1.32,3.15,1,22:00,05:00
+595,Kathleen Gonzalez,31994 Courtney Place Apt. 928,Chicago,USA,41.879439,-87.644345,America/Chicago,Action Figure,0.19,0.74,1,22:00,05:00
+596,Sally Garrett,2491 Smith Route Suite 409,London,UK,51.514492,-0.111233,Europe/London,Doll,0.77,1.54,1,22:00,05:00
+597,Heather Horne,249 Todd Hills,Dubai,UAE,25.207003,55.255729,Asia/Dubai,Game Console,2.79,7.29,1,22:00,05:00
+598,Sharon Pearson,69595 Cannon Cliffs Apt. 342,Los Angeles,USA,34.044388,-118.233768,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+599,Samuel Henry,025 Andrea Isle,Dubai,UAE,25.205302,55.257238,Asia/Dubai,RC Car,1.13,6.27,1,22:00,05:00
+600,Christopher Smith,08227 Valerie Keys,Cape Town,South Africa,-33.922208,18.406276,Africa/Johannesburg,Action Figure,0.24,0.68,1,22:00,05:00
+601,Hayley Lutz,234 Matthew Radial,London,UK,51.514267,-0.137772,Europe/London,Game Console,2.97,5.99,1,22:00,05:00
+602,Donald Ray,3760 Collier Row Apt. 284,Chicago,USA,41.884952,-87.640419,America/Chicago,Teddy Bear,1.1,6.81,1,22:00,05:00
+603,Jennifer Wright,6229 Chase Hills,Madrid,Spain,40.409934,-3.697423,Europe/Madrid,Drone,1.39,9.28,1,22:00,05:00
+604,Marvin Hubbard,80247 Evans Mews,Paris,France,48.874946,2.338946,Europe/Paris,Board Game,1.63,7.85,1,22:00,05:00
+605,Jesus Wallace,27911 Johnson Mews Apt. 923,London,UK,51.521004,-0.142428,Europe/London,Football,0.49,5.72,1,22:00,05:00
+606,Diane Brown,285 Brown Underpass,London,UK,51.506879,-0.143447,Europe/London,Teddy Bear,1.04,13.3,1,22:00,05:00
+607,Matthew Mcintosh,53249 James Lock Apt. 792,Chicago,USA,41.893752,-87.641943,America/Chicago,Teddy Bear,0.93,13.71,1,22:00,05:00
+608,Dennis Rice,188 Andrea Common,Dubai,UAE,25.205087,55.252048,Asia/Dubai,Puzzle 1000pcs,1.27,4.06,1,22:00,05:00
+609,Scott Ford,151 Short Lakes,New York,USA,40.714864,-74.004261,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+610,David Yates,580 Willis Fall Suite 855,Berlin,Germany,52.508932,13.415886,Europe/Berlin,RC Car,1.03,8.51,1,22:00,05:00
+611,John Melendez,9204 Cindy Brooks,Los Angeles,USA,34.048071,-118.243613,America/Los_Angeles,Game Console,3.37,8.54,1,22:00,05:00
+612,Justin Davidson,57820 George Garden,Chicago,USA,41.875949,-87.642634,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+613,Scott Flores,47658 Zachary Meadow,Paris,France,48.838217,2.362659,Europe/Paris,RC Car,1.43,5.3,1,22:00,05:00
+614,Holly Ford,65075 Alexis Mountains Suite 871,Toronto,Canada,43.651785,-79.335357,America/Toronto,Football,0.58,5.08,1,22:00,05:00
+615,James Garcia,37176 Hodges Village,Sydney,Australia,-33.875837,151.217449,Australia/Sydney,RC Car,2.22,6.84,1,22:00,05:00
+616,Anna Knight,9258 Kirk Shores,Rome,Italy,41.905606,12.491466,Europe/Rome,Game Console,3.31,9.01,1,22:00,05:00
+617,Janet Willis,36472 Billy Ford,Rome,Italy,41.892863,12.515307,Europe/Rome,Puzzle 1000pcs,0.85,7.34,1,22:00,05:00
+618,Charles Duncan,99107 Campbell Stravenue,Madrid,Spain,40.428506,-3.688313,Europe/Madrid,Drone,1.22,8.07,1,22:00,05:00
+619,Christina Ryan,76439 Palmer Pine,Rome,Italy,41.908539,12.484861,Europe/Rome,Doll,0.56,4.36,1,22:00,05:00
+620,Sandra Joyce,3749 Paul Corner,Sydney,Australia,-33.879586,151.221747,Australia/Sydney,Football,0.54,5.96,1,22:00,05:00
+621,Daisy Shaw,505 Ann Burgs,Tokyo,Japan,35.66265,139.663635,Asia/Tokyo,LEGO Set,0.82,7.92,1,22:00,05:00
+622,Michael Maddox,424 Buck Radial,Chicago,USA,41.883282,-87.648232,America/Chicago,LEGO Set,0.92,11.22,1,22:00,05:00
+623,Francisco Carlson,4670 Daniel Road,Rome,Italy,41.92113,12.500374,Europe/Rome,LEGO Set,2.7,9.28,1,22:00,05:00
+624,Kelli Smith,657 Natasha Parks Suite 036,Dubai,UAE,25.196138,55.25423,Asia/Dubai,Football,0.57,5.34,1,22:00,05:00
+625,Elizabeth Kelley,8313 Mason Crest,Dubai,UAE,25.201231,55.256508,Asia/Dubai,Drone,1.47,10.6,1,22:00,05:00
+626,Ethan Bolton,24430 Kristi Club,Chicago,USA,41.887067,-87.636093,America/Chicago,Game Console,2.14,6.27,1,22:00,05:00
+627,Shawn Davidson,60813 Nguyen Valleys,Chicago,USA,41.862443,-87.641706,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+628,Michael Henry,815 Tina Turnpike,Tokyo,Japan,35.660052,139.649335,Asia/Tokyo,LEGO Set,2.69,7.31,1,22:00,05:00
+629,Erin Bolton,7744 Susan Spring Suite 050,Cape Town,South Africa,-33.940199,18.42339,Africa/Johannesburg,Game Console,3.08,4.01,1,22:00,05:00
+630,Melissa Cox,6864 Morris Loop,Cape Town,South Africa,-33.917758,18.42136,Africa/Johannesburg,LEGO Set,2.24,6.29,1,22:00,05:00
+631,Michael Edwards,0681 Andrade Greens,Cape Town,South Africa,-33.925615,18.434847,Africa/Johannesburg,Game Console,2.2,4.8,1,22:00,05:00
+632,Elizabeth Brown,526 Scott Mountain Apt. 025,Madrid,Spain,40.427434,-3.687397,Europe/Madrid,Game Console,3.75,6.45,1,22:00,05:00
+633,Rachael Maxwell,5548 Montoya Key Apt. 432,Toronto,Canada,43.631289,-79.337269,America/Toronto,Action Figure,0.14,0.31,1,22:00,05:00
+634,David Cooper,975 Olsen Roads,Sydney,Australia,-33.880583,151.221471,Australia/Sydney,Teddy Bear,0.35,10.82,1,22:00,05:00
+635,Jeremy Nielsen,27575 Roger Fall Apt. 063,London,UK,51.497852,-0.126356,Europe/London,Game Console,2.55,8.08,1,22:00,05:00
+636,Diana Vazquez,87542 Mason Points,Cape Town,South Africa,-33.936752,18.426184,Africa/Johannesburg,Drone,1.12,10.99,1,22:00,05:00
+637,James Holder,552 Moore Avenue,London,UK,51.52694,-0.124694,Europe/London,Puzzle 1000pcs,1.24,7.27,1,22:00,05:00
+638,Todd Marshall,931 Cynthia Lakes,Sydney,Australia,-33.884037,151.198491,Australia/Sydney,Drone,0.74,10.58,1,22:00,05:00
+639,Heather Aguirre,1930 Tamara View,Cape Town,South Africa,-33.931362,18.426123,Africa/Johannesburg,LEGO Set,0.9,11.65,1,22:00,05:00
+640,Lisa Sellers,19481 Salazar Hollow,New York,USA,40.724975,-73.99307,America/New_York,Game Console,2.87,4.38,1,22:00,05:00
+641,Jason Allen,61542 Hughes Green Suite 211,Toronto,Canada,43.645903,-79.342654,America/Toronto,Puzzle 1000pcs,1.11,5.61,1,22:00,05:00
+642,Brandon Hahn,1415 Larson Crest Apt. 147,Sao Paulo,Brazil,-23.531959,-46.651001,America/Sao_Paulo,Drone,1.5,9.95,1,22:00,05:00
+643,Heather Wood,721 Sarah Lock,Toronto,Canada,43.665093,-79.329785,America/Toronto,Board Game,0.74,7.6,1,22:00,05:00
+644,John Hebert,444 Diane Grove Suite 154,Rome,Italy,41.910738,12.501008,Europe/Rome,Doll,0.34,1.5,1,22:00,05:00
+645,Cindy Good,9468 Flynn Club,Chicago,USA,41.861574,-87.638763,America/Chicago,Puzzle 1000pcs,0.91,4.0,1,22:00,05:00
+646,Katelyn Glover,718 Johnny Keys,New York,USA,40.722277,-74.023255,America/New_York,RC Car,2.03,8.91,1,22:00,05:00
+647,Jennifer Watson,714 Andrew Mountain,Tokyo,Japan,35.670124,139.668832,Asia/Tokyo,Game Console,3.93,6.73,1,22:00,05:00
+648,Andrea Jones,0013 Andrew Brooks,Berlin,Germany,52.522996,13.395444,Europe/Berlin,Teddy Bear,0.76,9.04,1,22:00,05:00
+649,Joseph Harris,582 Castaneda Terrace Suite 750,Paris,France,48.874481,2.364318,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+650,David Sanders,4741 Fisher Manor,Sao Paulo,Brazil,-23.552789,-46.638217,America/Sao_Paulo,Board Game,1.68,9.77,1,22:00,05:00
+651,Amanda Kirby,459 Walters Junctions,Madrid,Spain,40.424064,-3.687939,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+652,Alexandra Sanchez,888 Maria Estates,Sydney,Australia,-33.857254,151.198115,Australia/Sydney,Doll,0.45,2.74,1,22:00,05:00
+653,Richard Green,1284 Ryan Overpass Apt. 202,Rome,Italy,41.883189,12.509687,Europe/Rome,Teddy Bear,0.6,11.99,1,22:00,05:00
+654,Willie Fowler,438 Martin Estate,Paris,France,48.839641,2.369456,Europe/Paris,Doll,0.33,3.51,1,22:00,05:00
+655,Lance Marshall,755 Nichols Track,Chicago,USA,41.895985,-87.622476,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+656,Bradley Hale,0907 Joseph Highway Apt. 403,Toronto,Canada,43.66598,-79.358744,America/Toronto,Board Game,1.79,6.14,1,22:00,05:00
+657,Kenneth Adams,29288 Jimmy Isle,Cape Town,South Africa,-33.940632,18.440908,Africa/Johannesburg,Football,0.52,6.53,1,22:00,05:00
+658,Joseph Garza,0172 Abigail Route Suite 520,Rome,Italy,41.92112,12.51032,Europe/Rome,Doll,0.5,4.95,1,22:00,05:00
+659,Jeremy Valentine,98206 Hernandez Light Apt. 575,Singapore,Singapore,1.355081,103.810789,Asia/Singapore,Action Figure,0.18,0.46,1,22:00,05:00
+660,Gary Peck,80379 Philip Corners,Tokyo,Japan,35.66133,139.651329,Asia/Tokyo,Action Figure,0.11,0.54,1,22:00,05:00
+661,Paige Miller,1935 Abbott Glen,Dubai,UAE,25.212254,55.257792,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+662,Sabrina Charles,935 Justin Fords Apt. 823,New York,USA,40.719764,-74.010823,America/New_York,Doll,0.57,2.41,1,22:00,05:00
+663,Carl Rogers,39137 Carlos Well Suite 736,Rome,Italy,41.893314,12.487176,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+664,Kathy Paul,51473 Mark Trail Apt. 925,Toronto,Canada,43.647834,-79.336927,America/Toronto,Puzzle 1000pcs,0.78,3.9,1,22:00,05:00
+665,Bobby Wise,46611 Dean Stream,Chicago,USA,41.897271,-87.62236,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+666,Timothy Anderson,03131 Rice Brook Suite 968,Dubai,UAE,25.200035,55.256634,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+667,David Callahan,4377 Paul Walk Suite 297,Berlin,Germany,52.519984,13.424822,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+668,Robert Sanchez,24214 Manning Circle,Madrid,Spain,40.408801,-3.701314,Europe/Madrid,Puzzle 1000pcs,0.6,3.82,1,22:00,05:00
+669,Zachary Rogers,078 Sean Springs,Toronto,Canada,43.663623,-79.347953,America/Toronto,Football,0.55,5.52,1,22:00,05:00
+670,Emily Blair,75924 Mason Parkways Apt. 216,Paris,France,48.859014,2.369474,Europe/Paris,LEGO Set,1.53,5.51,1,22:00,05:00
+671,Daniel Ingram,672 Olson Plains,Sydney,Australia,-33.850275,151.197258,Australia/Sydney,Action Figure,0.15,0.85,1,22:00,05:00
+672,Jared Thomas,11483 Stephen Points,Paris,France,48.849604,2.352618,Europe/Paris,Football,0.58,5.76,1,22:00,05:00
+673,Kristen Nielsen,062 Trevor Plaza,London,UK,51.50595,-0.109536,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+674,Jean Jones,24459 Martin Gateway,Berlin,Germany,52.533956,13.387854,Europe/Berlin,Board Game,1.11,7.92,1,22:00,05:00
+675,Jeffrey Khan,4572 Anderson Divide Apt. 983,Sao Paulo,Brazil,-23.559801,-46.627514,America/Sao_Paulo,Football,0.56,6.88,1,22:00,05:00
+676,Matthew Williams,413 Hunter Highway Apt. 929,Sao Paulo,Brazil,-23.547023,-46.614679,America/Sao_Paulo,Drone,1.8,7.13,1,22:00,05:00
+677,Nicole Jones,13229 Carlos Camp Suite 319,Toronto,Canada,43.657551,-79.329398,America/Toronto,Teddy Bear,0.41,7.76,1,22:00,05:00
+678,William Morris,139 Janet Summit Suite 354,Los Angeles,USA,34.034752,-118.228552,America/Los_Angeles,LEGO Set,2.43,7.24,1,22:00,05:00
+679,Tami Bautista,5380 Rita Lights Suite 190,Los Angeles,USA,34.036357,-118.238976,America/Los_Angeles,Puzzle 1000pcs,0.81,4.24,1,22:00,05:00
+680,Rebecca Simpson,2845 Christopher Pine,London,UK,51.505126,-0.142744,Europe/London,Drone,0.64,11.97,1,22:00,05:00
+681,Paige Gonzalez,47589 Reed Shoals Suite 727,Dubai,UAE,25.221411,55.28537,Asia/Dubai,Action Figure,0.38,0.68,1,22:00,05:00
+682,Tiffany Maxwell,63530 Guzman Cape,Chicago,USA,41.896882,-87.621895,America/Chicago,Game Console,2.91,8.49,1,22:00,05:00
+683,Jennifer Smith,898 Kelly Bypass,Singapore,Singapore,1.354659,103.820738,Asia/Singapore,RC Car,2.35,8.37,1,22:00,05:00
+684,Katie Sutton,959 Jessica Manors Suite 372,Toronto,Canada,43.663258,-79.349341,America/Toronto,RC Car,1.06,5.07,1,22:00,05:00
+685,Janet Sanders,613 Davila Spurs,Rome,Italy,41.915415,12.510318,Europe/Rome,Football,0.51,6.38,1,22:00,05:00
+686,Kylie Kelly,42299 Angel Spurs,Madrid,Spain,40.434678,-3.704717,Europe/Madrid,Puzzle 1000pcs,1.3,5.99,1,22:00,05:00
+687,Amanda Frank,88413 Danielle Ferry Suite 140,Cape Town,South Africa,-33.944611,18.419046,Africa/Johannesburg,Action Figure,0.23,0.47,1,22:00,05:00
+688,Renee Anderson,50823 Yvonne Harbor,Sao Paulo,Brazil,-23.541015,-46.637711,America/Sao_Paulo,RC Car,0.93,9.38,1,22:00,05:00
+689,Gene Robinson,4973 Elizabeth Vista,Rome,Italy,41.913382,12.512798,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+690,Megan Pham,87232 Vanessa Parkway,Cape Town,South Africa,-33.934147,18.41162,Africa/Johannesburg,Drone,1.01,11.73,1,22:00,05:00
+691,Peter Bush,87720 Maria Point Apt. 755,Tokyo,Japan,35.674311,139.658319,Asia/Tokyo,Doll,0.21,1.67,1,22:00,05:00
+692,Jenna Ramirez,1982 Ernest Lights,Rome,Italy,41.883685,12.515293,Europe/Rome,Drone,1.6,12.54,1,22:00,05:00
+693,Haley Clark,33105 Adam Prairie Suite 969,Toronto,Canada,43.634678,-79.366426,America/Toronto,Puzzle 1000pcs,0.81,7.0,1,22:00,05:00
+694,Kerri Murillo,20623 Kyle Fort,Paris,France,48.855147,2.363857,Europe/Paris,Drone,0.68,12.98,1,22:00,05:00
+695,Sergio Miller,230 Frazier Manor Suite 745,Los Angeles,USA,34.053928,-118.256436,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+696,Jamie Martinez,8622 Kathy Cliffs,Los Angeles,USA,34.071184,-118.235113,America/Los_Angeles,Football,0.45,6.99,1,22:00,05:00
+697,Lisa Irwin,81714 Reynolds Squares Apt. 959,Toronto,Canada,43.649503,-79.336175,America/Toronto,Board Game,1.31,8.09,1,22:00,05:00
+698,Austin Arnold,5703 Sellers Gardens,London,UK,51.524849,-0.141456,Europe/London,Action Figure,0.26,0.48,1,22:00,05:00
+699,Cassandra Moore,325 Taylor Groves,Sydney,Australia,-33.876847,151.203717,Australia/Sydney,Board Game,1.97,5.42,1,22:00,05:00
+700,Eric Allison,5726 Daniel Drive,Berlin,Germany,52.512981,13.391694,Europe/Berlin,Teddy Bear,0.6,5.92,1,22:00,05:00
+701,Nancy Chandler,85092 Zachary Villages,New York,USA,40.716043,-73.99837,America/New_York,Drone,1.12,6.81,1,22:00,05:00
+702,Colton Hill,336 Roy Streets Suite 499,Chicago,USA,41.878097,-87.622362,America/Chicago,LEGO Set,0.65,8.45,1,22:00,05:00
+703,Deborah Russell,14339 Cohen Tunnel,Sao Paulo,Brazil,-23.549046,-46.649004,America/Sao_Paulo,Doll,0.79,4.26,1,22:00,05:00
+704,Alexander Simon,60309 Mosley Gateway,Cape Town,South Africa,-33.931007,18.439772,Africa/Johannesburg,LEGO Set,2.22,5.58,1,22:00,05:00
+705,Kathryn Chapman,1474 Rogers Locks Apt. 458,Chicago,USA,41.868128,-87.64822,America/Chicago,Action Figure,0.19,0.79,1,22:00,05:00
+706,Rachel Lawson,6927 Desiree Forges,Toronto,Canada,43.653738,-79.34527,America/Toronto,Football,0.46,6.66,1,22:00,05:00
+707,Krystal Wilkerson,8909 Collins Wells Suite 171,Singapore,Singapore,1.366522,103.806214,Asia/Singapore,Football,0.46,5.53,1,22:00,05:00
+708,Scott Rogers,98252 Michael Lock Suite 149,Paris,France,48.854763,2.363237,Europe/Paris,Drone,1.84,11.58,1,22:00,05:00
+709,Courtney Price,2127 Wendy Port Apt. 141,Paris,France,48.867641,2.341751,Europe/Paris,Action Figure,0.35,0.43,1,22:00,05:00
+710,Stuart Holt,140 Andrews Glen Apt. 305,Sydney,Australia,-33.868898,151.211359,Australia/Sydney,Doll,0.45,2.63,1,22:00,05:00
+711,David Holmes,851 Short Ville,Los Angeles,USA,34.053128,-118.261033,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+712,Alex Foster,528 Rogers Parkway,Los Angeles,USA,34.051615,-118.25975,America/Los_Angeles,Puzzle 1000pcs,1.16,5.63,1,22:00,05:00
+713,Jacqueline Brock,83727 Howard Island Apt. 122,Sao Paulo,Brazil,-23.546888,-46.651337,America/Sao_Paulo,Teddy Bear,0.21,14.05,1,22:00,05:00
+714,Jeremy Sawyer,94093 Underwood Well Suite 288,Sydney,Australia,-33.869144,151.224891,Australia/Sydney,LEGO Set,1.4,9.43,1,22:00,05:00
+715,Jeffrey Jimenez,068 Gibson Isle,Singapore,Singapore,1.348738,103.814563,Asia/Singapore,Game Console,2.53,4.24,1,22:00,05:00
+716,Alicia Shaffer,6698 Jennifer Light,Los Angeles,USA,34.065578,-118.260583,America/Los_Angeles,Action Figure,0.13,0.81,1,22:00,05:00
+717,Tracy Shepherd,80735 Roberson Stream Apt. 911,Rome,Italy,41.898213,12.484125,Europe/Rome,Game Console,3.25,5.07,1,22:00,05:00
+718,Kristin Gardner,73860 Anthony Vista Suite 340,Sao Paulo,Brazil,-23.548174,-46.623456,America/Sao_Paulo,Game Console,2.72,6.75,1,22:00,05:00
+719,Sally Hale,3140 Kimberly View Apt. 019,Sydney,Australia,-33.871717,151.193464,Australia/Sydney,Action Figure,0.22,0.54,1,22:00,05:00
+720,Shannon Hunter,0790 Bender Lakes Suite 061,Chicago,USA,41.879456,-87.625803,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+721,Kurt Gibson,5693 Kevin Valleys,Dubai,UAE,25.199669,55.281367,Asia/Dubai,Doll,0.57,3.47,1,22:00,05:00
+722,Carrie Hopkins,318 William Flats,Toronto,Canada,43.646073,-79.345005,America/Toronto,Doll,0.78,3.07,1,22:00,05:00
+723,Alexandra Larson,17147 Wendy Key Suite 038,Berlin,Germany,52.500008,13.386387,Europe/Berlin,LEGO Set,1.79,11.93,1,22:00,05:00
+724,Stephanie Fuentes,0791 Cook Plains,London,UK,51.487663,-0.108424,Europe/London,Doll,0.21,4.38,1,22:00,05:00
+725,Carla Perez,5628 Samuel Route Suite 403,Sao Paulo,Brazil,-23.537607,-46.616536,America/Sao_Paulo,Game Console,3.85,4.93,1,22:00,05:00
+726,Brian Avila,29370 Rachel Rue,New York,USA,40.711215,-74.019756,America/New_York,Game Console,2.5,5.54,1,22:00,05:00
+727,Kelly Terry,4763 Katherine Meadows,London,UK,51.491076,-0.131808,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+728,Mackenzie Dodson,3252 Fernandez Wells,Chicago,USA,41.877631,-87.613839,America/Chicago,Teddy Bear,0.8,6.6,1,22:00,05:00
+729,Sierra Yates,1746 Lopez Ports,Sao Paulo,Brazil,-23.538166,-46.638038,America/Sao_Paulo,Doll,0.41,4.36,1,22:00,05:00
+730,Kelly Jones,7532 Maria Stravenue Apt. 291,Berlin,Germany,52.53721,13.389822,Europe/Berlin,Game Console,3.86,7.8,1,22:00,05:00
+731,Jessica Wilkinson,788 Sarah Springs,Sydney,Australia,-33.873501,151.201491,Australia/Sydney,Action Figure,0.27,0.53,1,22:00,05:00
+732,Lisa Williams,957 Owens Loop Apt. 827,Sao Paulo,Brazil,-23.561668,-46.651279,America/Sao_Paulo,Puzzle 1000pcs,1.47,6.76,1,22:00,05:00
+733,Sarah Gibson,08041 Bianca Court,Tokyo,Japan,35.676389,139.639183,Asia/Tokyo,Puzzle 1000pcs,0.65,4.68,1,22:00,05:00
+734,Michael Daugherty,63286 Hayes Trail Apt. 384,Madrid,Spain,40.419658,-3.721828,Europe/Madrid,Teddy Bear,0.6,8.21,1,22:00,05:00
+735,Jonathan Williams,54323 Taylor Pass Suite 399,Sao Paulo,Brazil,-23.565285,-46.647905,America/Sao_Paulo,Football,0.48,6.14,1,22:00,05:00
+736,Hannah Watts,52965 Edwards Radial Apt. 647,Rome,Italy,41.90744,12.505827,Europe/Rome,Teddy Bear,0.47,8.16,1,22:00,05:00
+737,Christine Stephens,70539 Colleen Divide,Sydney,Australia,-33.851834,151.192884,Australia/Sydney,Puzzle 1000pcs,0.87,3.95,1,22:00,05:00
+738,Raymond Charles,3324 Walter Garden Apt. 666,Paris,France,48.860355,2.333168,Europe/Paris,Doll,0.57,4.97,1,22:00,05:00
+739,Jamie Huff,2229 Gonzalez Mission,Madrid,Spain,40.421727,-3.706181,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+740,Melvin Colon,34479 Barbara Falls Apt. 819,Cape Town,South Africa,-33.915761,18.407533,Africa/Johannesburg,Board Game,1.93,9.56,1,22:00,05:00
+741,Matthew Mendoza,78574 Benjamin Ferry Apt. 368,Dubai,UAE,25.218098,55.262307,Asia/Dubai,Teddy Bear,0.51,8.65,1,22:00,05:00
+742,Jeffrey Ramirez,0554 Robert Estate Apt. 527,Paris,France,48.84496,2.35372,Europe/Paris,Action Figure,0.33,0.68,1,22:00,05:00
+743,Erika Harris,559 Kayla Overpass Apt. 283,Tokyo,Japan,35.685397,139.635954,Asia/Tokyo,LEGO Set,1.44,11.06,1,22:00,05:00
+744,Elizabeth Scott,93841 Leroy Branch,Rome,Italy,41.884539,12.483213,Europe/Rome,Game Console,2.54,6.79,1,22:00,05:00
+745,Levi Moran,421 Shawn Dale Apt. 563,New York,USA,40.695464,-73.999585,America/New_York,Doll,0.72,1.57,1,22:00,05:00
+746,Jeffrey Logan,45929 Taylor Throughway Suite 660,Dubai,UAE,25.220136,55.266261,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+747,Charlene Hughes,6153 Lawson Islands,Paris,France,48.855986,2.356084,Europe/Paris,Board Game,1.35,6.75,1,22:00,05:00
+748,Kaitlyn Freeman,80059 Thompson Rue Apt. 448,Singapore,Singapore,1.360599,103.80139,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+749,Donna Buchanan,38844 Tina Parkways Suite 769,Chicago,USA,41.858835,-87.622428,America/Chicago,RC Car,1.2,11.85,1,22:00,05:00
+750,Joshua Webster,1030 Ellison Stravenue,Rome,Italy,41.893835,12.47888,Europe/Rome,Puzzle 1000pcs,1.39,7.07,1,22:00,05:00
+751,Gregory Lee,2669 Kennedy Flats,New York,USA,40.730565,-73.988035,America/New_York,Doll,0.74,3.8,1,22:00,05:00
+752,Debra Vargas,29881 Chelsea Square,Los Angeles,USA,34.061396,-118.242871,America/Los_Angeles,Board Game,1.24,7.44,1,22:00,05:00
+753,Emily Fitzpatrick,36480 Christina Inlet,Berlin,Germany,52.538821,13.421389,Europe/Berlin,Action Figure,0.14,0.76,1,22:00,05:00
+754,Nina Spears,9323 Cooper River,Tokyo,Japan,35.677854,139.662304,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+755,Angela Long,0934 Moran Fork Suite 988,Singapore,Singapore,1.33751,103.839627,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+756,Brittney White,833 Rowe Radial Apt. 966,Chicago,USA,41.8708,-87.627506,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+757,Andre Ward,55562 Garcia Ferry,Chicago,USA,41.887183,-87.619183,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+758,Stephanie Perez,79583 Bauer Mews Apt. 447,Sao Paulo,Brazil,-23.533149,-46.617535,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+759,Craig Mckenzie,75184 Adam Plain,Chicago,USA,41.86549,-87.619302,America/Chicago,RC Car,1.83,9.29,1,22:00,05:00
+760,Henry Lane,74382 Kyle Freeway Suite 224,Tokyo,Japan,35.665487,139.657795,Asia/Tokyo,Football,0.43,6.69,1,22:00,05:00
+761,William Elliott,961 Miller Meadow Suite 967,Madrid,Spain,40.425281,-3.708842,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+762,Jennifer Richardson,7498 Steven Squares Apt. 177,Toronto,Canada,43.632359,-79.336433,America/Toronto,RC Car,2.42,6.56,1,22:00,05:00
+763,Gregory Martin,58595 Anderson Isle,Sydney,Australia,-33.84927,151.219611,Australia/Sydney,Football,0.57,5.98,1,22:00,05:00
+764,Timothy Fuentes,51782 Jones Oval,Paris,France,48.871271,2.367703,Europe/Paris,LEGO Set,2.02,10.24,1,22:00,05:00
+765,Dawn Esparza,138 Jenkins Walks Apt. 932,Sao Paulo,Brazil,-23.557984,-46.62884,America/Sao_Paulo,Game Console,3.07,7.85,1,22:00,05:00
+766,Bryce Garza,11903 Linda Walks,Sao Paulo,Brazil,-23.539023,-46.632474,America/Sao_Paulo,LEGO Set,2.69,4.46,1,22:00,05:00
+767,Jessica Graham,0751 Michael River Apt. 805,Rome,Italy,41.898624,12.505807,Europe/Rome,Action Figure,0.33,0.97,1,22:00,05:00
+768,Linda Rodriguez,2316 Savage Port Apt. 503,Toronto,Canada,43.642717,-79.351093,America/Toronto,RC Car,1.58,7.96,1,22:00,05:00
+769,Betty Mccoy,49977 Sarah Path Apt. 785,Tokyo,Japan,35.692961,139.657898,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+770,Tyler Wyatt,7223 Tim Stravenue,Sao Paulo,Brazil,-23.550474,-46.646109,America/Sao_Paulo,Action Figure,0.14,0.59,1,22:00,05:00
+771,Joanne Thomas,2077 Renee Corners Suite 228,Madrid,Spain,40.397796,-3.705653,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+772,James Villegas,0396 Michelle Inlet,Paris,France,48.864269,2.368486,Europe/Paris,Teddy Bear,0.29,11.47,1,22:00,05:00
+773,Paula Smith,95366 Ramos Haven,Sydney,Australia,-33.874282,151.210253,Australia/Sydney,Action Figure,0.28,0.41,1,22:00,05:00
+774,Stephanie Schroeder,1746 Cynthia Walk Apt. 893,Rome,Italy,41.898024,12.50713,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+775,Kathleen Perez,01371 Justin Extensions Apt. 562,Chicago,USA,41.892853,-87.642645,America/Chicago,Puzzle 1000pcs,0.81,6.65,1,22:00,05:00
+776,Nichole Gibbs,893 Ellis Streets,Madrid,Spain,40.408351,-3.716572,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+777,Kelli Greer,5066 Pearson Ways,New York,USA,40.711146,-73.991784,America/New_York,LEGO Set,2.02,6.93,1,22:00,05:00
+778,Mark Cruz,909 Juarez Corners,Toronto,Canada,43.654624,-79.347987,America/Toronto,Teddy Bear,0.8,3.08,1,22:00,05:00
+779,Victoria Henderson,0137 Smith Grove Suite 379,Singapore,Singapore,1.353994,103.824591,Asia/Singapore,Board Game,0.76,4.89,1,22:00,05:00
+780,Mark Jones,740 Smith Spring,Sydney,Australia,-33.874839,151.195115,Australia/Sydney,Game Console,3.68,5.79,1,22:00,05:00
+781,Joshua Gilmore,568 Lori Overpass Suite 594,Singapore,Singapore,1.335608,103.804156,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+782,Sharon Salazar,55536 Garrett Courts,Sao Paulo,Brazil,-23.542506,-46.630409,America/Sao_Paulo,Football,0.55,5.72,1,22:00,05:00
+783,Eric Dean,398 Martin Prairie Apt. 156,New York,USA,40.696525,-74.014028,America/New_York,Puzzle 1000pcs,1.32,6.79,1,22:00,05:00
+784,Joshua Smith,085 Chapman Pass Apt. 315,Dubai,UAE,25.206819,55.262513,Asia/Dubai,RC Car,1.36,7.9,1,22:00,05:00
+785,Joseph Velazquez,19533 Shelby Roads Suite 308,Toronto,Canada,43.658903,-79.342533,America/Toronto,Action Figure,0.4,0.64,1,22:00,05:00
+786,Kara Hess,60797 Lauren Ports,Sao Paulo,Brazil,-23.546309,-46.621773,America/Sao_Paulo,Puzzle 1000pcs,1.11,4.58,1,22:00,05:00
+787,Patricia Morgan,09262 Davis Junction Suite 746,Rome,Italy,41.905806,12.50133,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+788,Gregory Lane,8270 Torres Shores,Sydney,Australia,-33.86889,151.221619,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+789,Destiny Patterson,64909 Ann Junctions Suite 757,New York,USA,40.697528,-74.007405,America/New_York,Board Game,1.74,9.99,1,22:00,05:00
+790,Cristina Adams,470 Brenda Knolls Suite 156,Berlin,Germany,52.50182,13.398986,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+791,Michael Smith,2751 Ryan Track,London,UK,51.497577,-0.145087,Europe/London,Action Figure,0.2,0.3,1,22:00,05:00
+792,Elijah Ware,3209 Alexander Knoll,Sydney,Australia,-33.875469,151.205142,Australia/Sydney,LEGO Set,2.58,3.94,1,22:00,05:00
+793,Kimberly Lane,566 Judith Port Apt. 136,Dubai,UAE,25.198317,55.277699,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+794,Travis Williams,21711 Lewis Hollow Apt. 062,Sydney,Australia,-33.870375,151.223909,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+795,Jerry Long,8289 Perez Stravenue Apt. 803,Sao Paulo,Brazil,-23.568259,-46.632457,America/Sao_Paulo,Doll,0.53,1.57,1,22:00,05:00
+796,Lisa Smith,53415 Shaw Summit Suite 367,Tokyo,Japan,35.68362,139.662281,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+797,Chelsea Joyce,42739 Ray Spring,Dubai,UAE,25.186047,55.290145,Asia/Dubai,Drone,1.4,9.51,1,22:00,05:00
+798,Dean Morgan,847 Barbara Vista,Tokyo,Japan,35.660874,139.661594,Asia/Tokyo,Doll,0.63,2.45,1,22:00,05:00
+799,Melanie Ali,96600 James Parkway,Los Angeles,USA,34.052082,-118.254194,America/Los_Angeles,RC Car,1.17,7.12,1,22:00,05:00
+800,Nichole Brown,26417 Watson Mountains,Los Angeles,USA,34.047169,-118.262204,America/Los_Angeles,Teddy Bear,0.64,3.3,1,22:00,05:00
+801,Madison Richards,6832 Mckay Garden,Madrid,Spain,40.432998,-3.717637,Europe/Madrid,Football,0.55,6.05,1,22:00,05:00
+802,Natasha Clark,8406 Donald Mews,Cape Town,South Africa,-33.931806,18.434879,Africa/Johannesburg,Action Figure,0.3,0.39,1,22:00,05:00
+803,Barry Ruiz,5443 Lisa Cape Suite 820,Sao Paulo,Brazil,-23.569038,-46.637796,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+804,Melissa King,64551 Tucker Meadow,Sydney,Australia,-33.854875,151.224175,Australia/Sydney,LEGO Set,0.76,9.66,1,22:00,05:00
+805,Monica Pratt,9352 Murray Circle,Sao Paulo,Brazil,-23.558001,-46.630198,America/Sao_Paulo,Board Game,1.12,5.16,1,22:00,05:00
+806,Ruben Love,7760 Padilla Run Apt. 031,London,UK,51.508691,-0.116889,Europe/London,RC Car,1.05,6.92,1,22:00,05:00
+807,Marc Lynch,94848 Boyd Lodge,New York,USA,40.731132,-74.003615,America/New_York,Action Figure,0.21,0.52,1,22:00,05:00
+808,Chelsey Davis,42608 Knight Circle Suite 372,Chicago,USA,41.895831,-87.61764,America/Chicago,Drone,0.7,11.52,1,22:00,05:00
+809,Larry Jenkins,8132 Wade Branch,Paris,France,48.858223,2.334229,Europe/Paris,LEGO Set,0.76,2.54,1,22:00,05:00
+810,Lawrence Short,55592 Gallegos Springs,Berlin,Germany,52.515677,13.413187,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+811,Dwayne Rice,13849 Parks Spur Apt. 612,Dubai,UAE,25.192726,55.281136,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+812,James Montgomery,4058 Andrew Row Apt. 989,Madrid,Spain,40.419512,-3.720083,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+813,Laura Bauer,3009 Colleen Valleys Apt. 117,Sydney,Australia,-33.860391,151.207916,Australia/Sydney,Board Game,0.89,9.37,1,22:00,05:00
+814,Brian Le,45255 Pope Manor Apt. 246,London,UK,51.523914,-0.132117,Europe/London,Doll,0.67,4.59,1,22:00,05:00
+815,Ryan Moreno,85133 Weaver Valley,Madrid,Spain,40.4163,-3.721185,Europe/Madrid,Football,0.49,5.34,1,22:00,05:00
+816,Desiree Mcdonald,0717 Jessica Orchard Suite 259,Cape Town,South Africa,-33.930955,18.427087,Africa/Johannesburg,Puzzle 1000pcs,1.32,6.98,1,22:00,05:00
+817,Kimberly Brooks,12445 Michael Terrace,Paris,France,48.858846,2.335037,Europe/Paris,Football,0.48,5.83,1,22:00,05:00
+818,Donna Jefferson,3006 Pennington Courts,Tokyo,Japan,35.665948,139.636661,Asia/Tokyo,Teddy Bear,0.54,12.77,1,22:00,05:00
+819,Joanna Medina,3369 Stanley Valley,Tokyo,Japan,35.673446,139.669508,Asia/Tokyo,Doll,0.53,2.33,1,22:00,05:00
+820,Angela Carroll,634 Wagner Ville Suite 627,Sydney,Australia,-33.862016,151.218875,Australia/Sydney,Football,0.42,6.19,1,22:00,05:00
+821,Brittany Ramirez,917 Castillo Trail,Paris,France,48.858804,2.365081,Europe/Paris,Puzzle 1000pcs,0.57,3.54,1,22:00,05:00
+822,Daniel Sandoval,931 Jeffrey Street,Dubai,UAE,25.208656,55.283595,Asia/Dubai,LEGO Set,0.73,10.17,1,22:00,05:00
+823,Ashley Crawford,33955 Dana Glen Apt. 974,Singapore,Singapore,1.355331,103.83,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+824,Julian Brown,8170 Warren Overpass Suite 891,London,UK,51.502999,-0.124683,Europe/London,Doll,0.38,4.28,1,22:00,05:00
+825,Gina Stein,39023 Kristin Cape,Sydney,Australia,-33.876618,151.227033,Australia/Sydney,Doll,0.79,3.54,1,22:00,05:00
+826,James Ferguson,359 Kent Unions,Tokyo,Japan,35.695657,139.646468,Asia/Tokyo,RC Car,0.91,11.31,1,22:00,05:00
+827,Jennifer Andrews,826 Tammie Forge,New York,USA,40.692834,-74.003599,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+828,Dennis Rowland,018 Jones Spurs Suite 786,Toronto,Canada,43.648339,-79.343408,America/Toronto,Puzzle 1000pcs,0.91,5.18,1,22:00,05:00
+829,Betty Taylor,257 Patterson Ports Apt. 031,Toronto,Canada,43.65757,-79.34802,America/Toronto,Puzzle 1000pcs,1.34,4.8,1,22:00,05:00
+830,Theresa Lewis,46628 Jacqueline Parkways,Berlin,Germany,52.506171,13.424898,Europe/Berlin,Drone,0.62,11.84,1,22:00,05:00
+831,Kristin Riddle,319 John Drives,Chicago,USA,41.886954,-87.630332,America/Chicago,Drone,0.72,11.78,1,22:00,05:00
+832,Kelly White,42217 Berg Inlet,Berlin,Germany,52.534406,13.420743,Europe/Berlin,Puzzle 1000pcs,1.12,5.27,1,22:00,05:00
+833,Marcia Mason,153 Jake Way Suite 403,Berlin,Germany,52.522082,13.403002,Europe/Berlin,Drone,1.19,6.07,1,22:00,05:00
+834,Kimberly Davis,62815 David Track,Madrid,Spain,40.430672,-3.71433,Europe/Madrid,Puzzle 1000pcs,1.43,5.88,1,22:00,05:00
+835,Jessica Thornton,412 Thompson Mountain Apt. 067,New York,USA,40.731929,-74.003274,America/New_York,Teddy Bear,0.78,14.54,1,22:00,05:00
+836,Michael Simmons,414 Amber Lakes,Los Angeles,USA,34.037883,-118.234448,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+837,Steven Murray,90020 Sullivan Shores,Singapore,Singapore,1.356503,103.809609,Asia/Singapore,Teddy Bear,0.88,9.47,1,22:00,05:00
+838,Natasha Bishop,5209 Joseph Key Apt. 453,Tokyo,Japan,35.6687,139.632411,Asia/Tokyo,LEGO Set,1.67,7.13,1,22:00,05:00
+839,Jesse Baker,01742 Wells Passage Suite 331,Madrid,Spain,40.419759,-3.710539,Europe/Madrid,RC Car,1.29,5.25,1,22:00,05:00
+840,Gregory Thompson,6065 Christopher Field Suite 661,Singapore,Singapore,1.356005,103.811963,Asia/Singapore,RC Car,0.9,8.31,1,22:00,05:00
+841,Trevor Pope,890 Gallegos Land,Chicago,USA,41.881014,-87.623547,America/Chicago,Game Console,2.05,6.91,1,22:00,05:00
+842,Michele Mcdowell,63875 Lauren Roads Suite 010,Chicago,USA,41.878324,-87.615742,America/Chicago,Drone,1.46,8.48,1,22:00,05:00
+843,Charles Charles,37484 Jacob Road Apt. 528,London,UK,51.487968,-0.143338,Europe/London,Game Console,3.48,7.95,1,22:00,05:00
+844,Anthony Tanner,741 Karen Club Apt. 384,Paris,France,48.868914,2.34265,Europe/Paris,Football,0.44,6.05,1,22:00,05:00
+845,Shawna Hammond,673 Melissa Radial,New York,USA,40.706514,-74.022624,America/New_York,Drone,1.77,12.77,1,22:00,05:00
+846,Sarah Hanson,63551 Kimberly Fork Apt. 702,Berlin,Germany,52.530815,13.394518,Europe/Berlin,Drone,0.9,12.61,1,22:00,05:00
+847,Courtney Jones,324 Jo Rapid,Paris,France,48.838773,2.342776,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+848,Justin Gonzalez,566 Shelley Well,London,UK,51.506451,-0.10987,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+849,Brian Yang,294 Olson Shore,Madrid,Spain,40.407305,-3.702582,Europe/Madrid,RC Car,2.38,8.14,1,22:00,05:00
+850,Holly Hoffman,1689 Patton Turnpike Apt. 884,Sydney,Australia,-33.876172,151.21051,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+851,Amanda Bowers,483 Chavez Common,Dubai,UAE,25.202071,55.287522,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+852,Jose Mccann,762 Meghan Crossing,London,UK,51.513574,-0.132154,Europe/London,Board Game,1.65,7.53,1,22:00,05:00
+853,Laura Burton,0358 Jones Valley Suite 415,Toronto,Canada,43.651868,-79.339906,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+854,Christina Martin,22055 Larry Shore Apt. 099,Dubai,UAE,25.187518,55.26725,Asia/Dubai,Football,0.47,6.45,1,22:00,05:00
+855,Donna Moreno,80650 Perez Brook Apt. 683,London,UK,51.495123,-0.146852,Europe/London,Game Console,3.31,9.01,1,22:00,05:00
+856,John Wilkinson,82647 Byrd Drive Apt. 449,Tokyo,Japan,35.681723,139.658623,Asia/Tokyo,Game Console,2.26,7.94,1,22:00,05:00
+857,Kevin Ross,553 Mary Plaza,Singapore,Singapore,1.358016,103.831928,Asia/Singapore,Teddy Bear,0.9,6.04,1,22:00,05:00
+858,Christopher Moreno,8756 Angela Island,Madrid,Spain,40.423219,-3.720771,Europe/Madrid,RC Car,2.11,9.85,1,22:00,05:00
+859,Marvin Patel,90345 Megan Summit Suite 713,Sydney,Australia,-33.858005,151.202236,Australia/Sydney,Teddy Bear,0.48,3.75,1,22:00,05:00
+860,Kevin Holmes,120 Christine Crest,Berlin,Germany,52.513306,13.387402,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+861,Michael Wilson,352 Armstrong Burg,Singapore,Singapore,1.340127,103.815505,Asia/Singapore,Teddy Bear,0.34,12.22,1,22:00,05:00
+862,Amber Butler,135 Phelps Coves,Toronto,Canada,43.655629,-79.362765,America/Toronto,RC Car,0.98,5.51,1,22:00,05:00
+863,Julie Torres,94305 Madeline Ford Suite 884,Tokyo,Japan,35.685302,139.661389,Asia/Tokyo,Football,0.43,6.28,1,22:00,05:00
+864,Kristin Henderson,89157 Murphy Radial,Singapore,Singapore,1.333613,103.815419,Asia/Singapore,Doll,0.74,3.51,1,22:00,05:00
+865,Shannon Moore,95824 Wilson Centers,Rome,Italy,41.911104,12.50724,Europe/Rome,Puzzle 1000pcs,1.34,6.9,1,22:00,05:00
+866,Madison Castillo,128 Karen Flats Apt. 749,Cape Town,South Africa,-33.942096,18.413134,Africa/Johannesburg,Football,0.42,6.07,1,22:00,05:00
+867,Seth Singh,379 Pittman Burg,Paris,France,48.849938,2.344313,Europe/Paris,Teddy Bear,0.57,13.24,1,22:00,05:00
+868,Chad Le,565 Brian Village,Paris,France,48.839818,2.350586,Europe/Paris,Board Game,0.93,4.24,1,22:00,05:00
+869,Kristen Hernandez,2297 Kimberly Ridges Suite 684,Berlin,Germany,52.526429,13.396955,Europe/Berlin,Teddy Bear,0.83,7.31,1,22:00,05:00
+870,Alicia Knight,7991 Katherine Oval,Los Angeles,USA,34.067609,-118.246181,America/Los_Angeles,LEGO Set,0.98,9.2,1,22:00,05:00
+871,Eugene Michael,726 Theresa Terrace Apt. 235,Tokyo,Japan,35.665739,139.645851,Asia/Tokyo,RC Car,1.65,11.75,1,22:00,05:00
+872,Darrell Potter,32269 Moss Station Apt. 711,Cape Town,South Africa,-33.926928,18.443933,Africa/Johannesburg,LEGO Set,1.34,9.21,1,22:00,05:00
+873,Katie Mitchell,5202 Michael Groves Suite 760,Berlin,Germany,52.504727,13.417284,Europe/Berlin,Football,0.59,6.74,1,22:00,05:00
+874,Robert Aguilar,13486 Perry Forge Suite 549,Rome,Italy,41.888758,12.499574,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+875,Brian Moore,18908 Jones Neck Apt. 023,New York,USA,40.711649,-73.989279,America/New_York,Drone,0.62,11.69,1,22:00,05:00
+876,Michael Davis,4263 Adam Court,Singapore,Singapore,1.344393,103.831548,Asia/Singapore,Drone,1.77,6.58,1,22:00,05:00
+877,Charles Flynn,9031 Chen Landing Apt. 160,Dubai,UAE,25.189053,55.270686,Asia/Dubai,Board Game,0.78,5.22,1,22:00,05:00
+878,Daniel Jones,19859 Clark Streets Apt. 204,Paris,France,48.869061,2.371488,Europe/Paris,Doll,0.27,3.89,1,22:00,05:00
+879,Amanda Macdonald,71309 Vargas Run,Rome,Italy,41.888293,12.509857,Europe/Rome,LEGO Set,1.98,5.36,1,22:00,05:00
+880,Alyssa Nelson,27170 Patricia Dale,Los Angeles,USA,34.043156,-118.233398,America/Los_Angeles,Doll,0.53,3.04,1,22:00,05:00
+881,Cameron Martinez,273 Stephen Village,Singapore,Singapore,1.355379,103.805135,Asia/Singapore,Game Console,2.75,4.95,1,22:00,05:00
+882,Isaiah Ramirez,27270 Frank Plaza,Singapore,Singapore,1.351579,103.800054,Asia/Singapore,Teddy Bear,0.91,10.12,1,22:00,05:00
+883,Patrick Moore,84370 Kayla Plaza Suite 445,London,UK,51.504049,-0.115504,Europe/London,Drone,0.89,11.76,1,22:00,05:00
+884,Brad Lopez,564 Shelly Meadows,Rome,Italy,41.900817,12.48597,Europe/Rome,LEGO Set,1.99,9.17,1,22:00,05:00
+885,Charles Johnson,168 Diaz Dale Suite 551,Tokyo,Japan,35.694212,139.655388,Asia/Tokyo,Doll,0.45,3.45,1,22:00,05:00
+886,Maxwell Young,58257 Burke Key,Toronto,Canada,43.63577,-79.345807,America/Toronto,Doll,0.72,4.95,1,22:00,05:00
+887,Thomas Gamble,613 James Cliff Apt. 055,Rome,Italy,41.891571,12.507213,Europe/Rome,RC Car,0.89,5.79,1,22:00,05:00
+888,Kenneth Chambers,3593 Carroll Wall,Chicago,USA,41.88551,-87.611057,America/Chicago,Drone,0.82,14.3,1,22:00,05:00
+889,Cory Lee,3659 Collins Trafficway,New York,USA,40.718594,-74.014597,America/New_York,Doll,0.57,4.62,1,22:00,05:00
+890,Scott Edwards,53247 Chaney Creek,Madrid,Spain,40.398533,-3.694183,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+891,Hailey Wood,26090 Karen Coves,Rome,Italy,41.887443,12.512203,Europe/Rome,Game Console,3.16,6.51,1,22:00,05:00
+892,Christopher Richardson,1872 Diane Gateway Suite 597,Sao Paulo,Brazil,-23.543426,-46.640273,America/Sao_Paulo,Doll,0.34,2.33,1,22:00,05:00
+893,Paula Alexander,4898 Anthony Spurs,Berlin,Germany,52.534795,13.400021,Europe/Berlin,Football,0.52,5.11,1,22:00,05:00
+894,David Johnson,9808 Aguirre Avenue,Berlin,Germany,52.505798,13.422115,Europe/Berlin,Puzzle 1000pcs,0.87,5.29,1,22:00,05:00
+895,Sarah Schultz,635 Ramirez Loop,Toronto,Canada,43.656351,-79.327993,America/Toronto,Drone,0.64,11.12,1,22:00,05:00
+896,Jeremy Jones,89541 Tyler Fort Suite 413,London,UK,51.49286,-0.113734,Europe/London,Drone,1.66,7.98,1,22:00,05:00
+897,Katie Henry,92926 Brandon Circle Suite 976,London,UK,51.511545,-0.116218,Europe/London,Game Console,3.81,7.47,1,22:00,05:00
+898,Rhonda Schmidt,86256 Pamela Drives Apt. 261,Rome,Italy,41.917,12.479859,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+899,Ruth Harvey,63619 Harrell Lodge,Madrid,Spain,40.43028,-3.712633,Europe/Madrid,Board Game,1.02,6.61,1,22:00,05:00
+900,Nicholas Hernandez,002 Hunter Course Apt. 066,Toronto,Canada,43.666743,-79.343344,America/Toronto,Game Console,3.8,6.51,1,22:00,05:00
+901,Benjamin Lopez,8057 Jessica Centers,New York,USA,40.694402,-74.007174,America/New_York,LEGO Set,1.56,5.94,1,22:00,05:00
+902,Charles Reese,39881 Moses Forges,Cape Town,South Africa,-33.912979,18.436952,Africa/Johannesburg,Board Game,0.81,8.52,1,22:00,05:00
+903,Evan Roberts,1511 Nancy River,Sao Paulo,Brazil,-23.541229,-46.615303,America/Sao_Paulo,RC Car,1.21,11.99,1,22:00,05:00
+904,Ashley Clark,432 Smith Islands Apt. 465,New York,USA,40.711991,-74.013807,America/New_York,Game Console,3.49,4.15,1,22:00,05:00
+905,Gregory Chavez,680 Bruce Parkway Apt. 046,Madrid,Spain,40.41535,-3.718255,Europe/Madrid,Drone,1.71,9.33,1,22:00,05:00
+906,John Lewis,20014 Kevin Mall,Madrid,Spain,40.424956,-3.723745,Europe/Madrid,Puzzle 1000pcs,1.39,4.66,1,22:00,05:00
+907,Ernest Gomez,318 Dominique Tunnel Suite 282,New York,USA,40.704664,-73.995884,America/New_York,Game Console,3.08,8.77,1,22:00,05:00
+908,Teresa Ross,24242 Rachel Ridges Apt. 807,Cape Town,South Africa,-33.917513,18.428918,Africa/Johannesburg,LEGO Set,1.79,11.1,1,22:00,05:00
+909,Lori Jarvis,6883 Li Underpass Apt. 144,Paris,France,48.872119,2.336639,Europe/Paris,Game Console,2.08,6.2,1,22:00,05:00
+910,Daniel Dunlap,195 Sarah Gateway Suite 478,Sydney,Australia,-33.866448,151.19198,Australia/Sydney,Board Game,0.88,6.01,1,22:00,05:00
+911,Kristine Johnson,5765 Teresa Place,Rome,Italy,41.887342,12.49554,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+912,Ronald Barnes,19624 White Gardens Suite 604,Cape Town,South Africa,-33.915099,18.413117,Africa/Johannesburg,RC Car,1.66,7.96,1,22:00,05:00
+913,Jesus Reed,02055 Rebecca Way Suite 994,New York,USA,40.695335,-74.012191,America/New_York,Action Figure,0.35,0.63,1,22:00,05:00
+914,Ashley Duncan,0894 Chad Crescent,Rome,Italy,41.909932,12.497714,Europe/Rome,Game Console,2.74,8.04,1,22:00,05:00
+915,Ashley Taylor,181 Andre Highway,Sao Paulo,Brazil,-23.538148,-46.615665,America/Sao_Paulo,Football,0.42,5.78,1,22:00,05:00
+916,James Ellis,855 Amy Forest Apt. 756,Chicago,USA,41.869635,-87.611535,America/Chicago,RC Car,0.99,6.04,1,22:00,05:00
+917,Kimberly Mcdonald,148 Turner Wells,Chicago,USA,41.8931,-87.628972,America/Chicago,RC Car,1.51,9.78,1,22:00,05:00
+918,Jennifer Lee,8437 Mejia Tunnel Apt. 138,Singapore,Singapore,1.337381,103.813668,Asia/Singapore,LEGO Set,1.23,2.63,1,22:00,05:00
+919,Danielle Hopkins,152 Valentine Passage Apt. 325,Dubai,UAE,25.21688,55.284198,Asia/Dubai,Doll,0.45,2.7,1,22:00,05:00
+920,Bonnie Williams,34435 Sheena Pass,Sydney,Australia,-33.857327,151.208746,Australia/Sydney,Action Figure,0.35,0.61,1,22:00,05:00
+921,Jeffrey Kim,49793 Richard Canyon,London,UK,51.51009,-0.111869,Europe/London,RC Car,1.19,7.6,1,22:00,05:00
+922,Kelly Campos,38908 Brian Village,London,UK,51.51819,-0.145907,Europe/London,Football,0.59,6.24,1,22:00,05:00
+923,Jamie Miranda,821 Matthew Divide,Chicago,USA,41.886572,-87.63839,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+924,Dillon Brewer,377 Jimenez Fort,Paris,France,48.859581,2.349836,Europe/Paris,Board Game,1.43,4.21,1,22:00,05:00
+925,Jacqueline Austin,9010 Day Vista Apt. 620,Paris,France,48.875721,2.338118,Europe/Paris,Drone,1.35,7.09,1,22:00,05:00
+926,Amanda Lewis,1470 Sherman Lane Suite 135,New York,USA,40.708982,-74.006023,America/New_York,Football,0.59,5.31,1,22:00,05:00
+927,Morgan Rodriguez,53162 Jennifer Junctions,Sao Paulo,Brazil,-23.548654,-46.633004,America/Sao_Paulo,RC Car,1.61,7.03,1,22:00,05:00
+928,Tanya Hartman,9463 Arellano Mountain,Cape Town,South Africa,-33.905672,18.427049,Africa/Johannesburg,Game Console,3.46,9.53,1,22:00,05:00
+929,Jeremy Smith,25896 Carrillo Light,Paris,France,48.864166,2.361466,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+930,William Newton,215 Wilkinson Estate Apt. 504,New York,USA,40.708865,-73.992365,America/New_York,Teddy Bear,0.53,10.3,1,22:00,05:00
+931,Valerie Davis,0408 Salazar Loop,Toronto,Canada,43.654407,-79.358129,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+932,Bruce Martinez,7134 Johnson Villages,Dubai,UAE,25.202618,55.277662,Asia/Dubai,Action Figure,0.22,0.64,1,22:00,05:00
+933,Travis Obrien,42272 Whitehead Plains,Tokyo,Japan,35.680403,139.668036,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+934,Douglas Davis,167 Anderson Green,Berlin,Germany,52.514785,13.399913,Europe/Berlin,Doll,0.38,3.06,1,22:00,05:00
+935,James Brooks,458 Hendrix Fields Apt. 554,Rome,Italy,41.886304,12.505514,Europe/Rome,Puzzle 1000pcs,1.3,4.44,1,22:00,05:00
+936,Scott Jones,26902 Jeremiah Valley,Cape Town,South Africa,-33.91578,18.440009,Africa/Johannesburg,Puzzle 1000pcs,0.64,5.94,1,22:00,05:00
+937,Joshua Freeman,8813 Smith Stream,Los Angeles,USA,34.037946,-118.251571,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+938,David Richards,2368 Kelly Meadows,Tokyo,Japan,35.686445,139.633838,Asia/Tokyo,RC Car,1.5,8.89,1,22:00,05:00
+939,Timothy Williams,96401 Danielle Point,Sao Paulo,Brazil,-23.547783,-46.616705,America/Sao_Paulo,Puzzle 1000pcs,0.79,5.45,1,22:00,05:00
+940,Jennifer Lee,2416 Clark Roads,Dubai,UAE,25.21785,55.284183,Asia/Dubai,Action Figure,0.32,0.46,1,22:00,05:00
+941,Mark Sandoval,9706 Brown Place Suite 261,Cape Town,South Africa,-33.944802,18.414607,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+942,Kelsey Campbell,6133 Linda Brook Apt. 986,London,UK,51.504086,-0.128125,Europe/London,Board Game,0.74,8.59,1,22:00,05:00
+943,Justin Miller,24518 Richard Squares,Madrid,Spain,40.436573,-3.721131,Europe/Madrid,Game Console,2.96,6.62,1,22:00,05:00
+944,Brenda Perry,31371 Underwood Gardens,London,UK,51.51252,-0.128758,Europe/London,Teddy Bear,0.57,11.8,1,22:00,05:00
+945,Lisa Sanford,2058 Rebecca Valleys Suite 653,New York,USA,40.726611,-74.019486,America/New_York,Doll,0.48,3.93,1,22:00,05:00
+946,Ashley Davis,2510 Lisa Islands Suite 925,Paris,France,48.843132,2.343107,Europe/Paris,Doll,0.23,2.52,1,22:00,05:00
+947,Nicole Patterson,20373 Erica Lock Apt. 252,Sydney,Australia,-33.851347,151.209855,Australia/Sydney,Drone,1.67,11.39,1,22:00,05:00
+948,Michael White,487 Jamie Center Apt. 885,Chicago,USA,41.879848,-87.614902,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+949,Lance Miles,5640 Rodriguez Keys Suite 249,Paris,France,48.840433,2.355402,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+950,Monica Cochran,3433 Diane Mall Suite 931,Cape Town,South Africa,-33.925504,18.417713,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+951,Linda Francis,7721 Joshua Wall Suite 787,Dubai,UAE,25.192337,55.286682,Asia/Dubai,Action Figure,0.35,0.8,1,22:00,05:00
+952,Kyle Brown,546 Todd Haven Suite 355,Sao Paulo,Brazil,-23.540248,-46.648741,America/Sao_Paulo,Teddy Bear,0.32,4.57,1,22:00,05:00
+953,Alexander Gibson,1584 Hill Mills Suite 875,New York,USA,40.711981,-74.013537,America/New_York,Football,0.58,6.2,1,22:00,05:00
+954,Loretta House,987 Teresa Ridge,Cape Town,South Africa,-33.906096,18.410988,Africa/Johannesburg,Teddy Bear,0.42,13.28,1,22:00,05:00
+955,Michele Powell,5076 Koch Groves,Chicago,USA,41.885622,-87.637503,America/Chicago,Teddy Bear,0.62,12.16,1,22:00,05:00
+956,Hannah Mclaughlin,815 Adam Garden Apt. 484,Los Angeles,USA,34.035309,-118.232712,America/Los_Angeles,LEGO Set,0.99,2.33,1,22:00,05:00
+957,Ashley Anderson,8947 Gregory Trail,Sydney,Australia,-33.868261,151.191671,Australia/Sydney,RC Car,0.87,7.11,1,22:00,05:00
+958,Lisa Dennis,436 Carrillo Bypass,New York,USA,40.722982,-73.994705,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+959,Christopher Curtis,4903 Espinoza Village,Sydney,Australia,-33.874739,151.192931,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+960,Edward Jensen,62039 Williams Manor Suite 517,Chicago,USA,41.892306,-87.618568,America/Chicago,Action Figure,0.27,0.37,1,22:00,05:00
+961,Christine Duncan,3662 Beck Mountain Suite 306,Tokyo,Japan,35.68673,139.651454,Asia/Tokyo,RC Car,1.09,10.28,1,22:00,05:00
+962,Brian Cox,6810 Wilson Grove Suite 703,New York,USA,40.731743,-74.022053,America/New_York,Action Figure,0.36,0.63,1,22:00,05:00
+963,Michael Mack,770 Miller Neck,Sao Paulo,Brazil,-23.546925,-46.635713,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+964,Melissa Bennett,1247 Clinton Prairie Apt. 081,Berlin,Germany,52.508571,13.394102,Europe/Berlin,Doll,0.27,1.89,1,22:00,05:00
+965,Shane Bradford,854 Thomas Ford Suite 204,Chicago,USA,41.877933,-87.63535,America/Chicago,LEGO Set,0.71,6.94,1,22:00,05:00
+966,Amy Pearson,593 Mcconnell Springs Apt. 827,Berlin,Germany,52.511344,13.409016,Europe/Berlin,Football,0.45,5.81,1,22:00,05:00
+967,Jason Pierce,30222 Chang Glens Suite 187,Dubai,UAE,25.201918,55.285071,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+968,Karen Gonzalez,267 Amy Pine Apt. 628,New York,USA,40.732749,-74.006334,America/New_York,Football,0.5,6.35,1,22:00,05:00
+969,Timothy Roberts,039 Terry Wall Suite 966,Los Angeles,USA,34.037935,-118.247675,America/Los_Angeles,Teddy Bear,0.94,13.71,1,22:00,05:00
+970,Alex Taylor,35649 Sheri Ferry,Chicago,USA,41.860688,-87.610792,America/Chicago,Game Console,3.69,6.43,1,22:00,05:00
+971,Andrew Ponce,458 Campbell Mews,Toronto,Canada,43.664594,-79.338007,America/Toronto,Game Console,3.19,8.54,1,22:00,05:00
+972,John Aguirre,267 Martin Islands,Cape Town,South Africa,-33.919147,18.420109,Africa/Johannesburg,Game Console,3.9,9.93,1,22:00,05:00
+973,Diana Kramer,232 Jamie Pass Apt. 699,Rome,Italy,41.893956,12.50712,Europe/Rome,RC Car,1.63,6.62,1,22:00,05:00
+974,Megan Rodriguez,4697 Christian Plaza Apt. 477,Chicago,USA,41.859289,-87.620288,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+975,Leslie Barnett,475 Bradford Shore Apt. 530,Berlin,Germany,52.524183,13.398078,Europe/Berlin,Game Console,2.19,4.46,1,22:00,05:00
+976,Amy Gordon,159 Aaron Village Suite 526,Cape Town,South Africa,-33.924102,18.423788,Africa/Johannesburg,RC Car,1.93,8.43,1,22:00,05:00
+977,Daniel Olsen,734 Hernandez Gardens Apt. 626,London,UK,51.509098,-0.115421,Europe/London,LEGO Set,2.88,2.32,1,22:00,05:00
+978,Cynthia Elliott,3321 Daniel Stravenue Suite 791,Berlin,Germany,52.535205,13.389765,Europe/Berlin,Puzzle 1000pcs,0.94,3.18,1,22:00,05:00
+979,Wendy Williams,5437 Tyler Tunnel,Chicago,USA,41.880367,-87.615386,America/Chicago,Drone,1.29,7.21,1,22:00,05:00
+980,Veronica Ramirez,50314 Adams Spring,Sao Paulo,Brazil,-23.554937,-46.62274,America/Sao_Paulo,Football,0.53,6.37,1,22:00,05:00
+981,Brandi Smith,9363 Kristin Vista Suite 028,Tokyo,Japan,35.674993,139.65279,Asia/Tokyo,LEGO Set,1.48,6.95,1,22:00,05:00
+982,Mary Butler,8303 Franklin Fork,Berlin,Germany,52.524678,13.399111,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+983,Mark Shannon,3715 Charles Gardens,Chicago,USA,41.891577,-87.635845,America/Chicago,LEGO Set,2.41,8.25,1,22:00,05:00
+984,Gerald Spence,50145 Miranda Trail Suite 668,Berlin,Germany,52.503894,13.398806,Europe/Berlin,Doll,0.23,2.35,1,22:00,05:00
+985,Maria Morris,350 Rhonda Manors Suite 849,Toronto,Canada,43.656993,-79.343314,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+986,Shelley Taylor,5813 Monique Springs,Chicago,USA,41.858888,-87.636755,America/Chicago,Puzzle 1000pcs,1.07,7.51,1,22:00,05:00
+987,Lisa Smith,0229 Harvey Glens,London,UK,51.488216,-0.129012,Europe/London,Doll,0.43,2.87,1,22:00,05:00
+988,Collin Miller,69540 Tanya Stream,Tokyo,Japan,35.660109,139.649834,Asia/Tokyo,Board Game,1.14,7.02,1,22:00,05:00
+989,Kyle Torres,382 Gavin Parkway Apt. 412,Cape Town,South Africa,-33.918204,18.410765,Africa/Johannesburg,Puzzle 1000pcs,0.7,6.18,1,22:00,05:00
+990,Hannah Williams,55197 Shannon Course,Cape Town,South Africa,-33.941887,18.438113,Africa/Johannesburg,RC Car,0.88,11.97,1,22:00,05:00
+991,Kevin Lane,5252 John Station Apt. 457,Berlin,Germany,52.532184,13.409983,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+992,Veronica Miles,681 Derek Lane Suite 573,Los Angeles,USA,34.054857,-118.242457,America/Los_Angeles,Doll,0.68,3.78,1,22:00,05:00
+993,Jessica Daugherty,9975 David Loaf Suite 218,London,UK,51.507586,-0.135804,Europe/London,Doll,0.32,2.91,1,22:00,05:00
+994,Jennifer Ortiz,53601 Eric Tunnel,Tokyo,Japan,35.676815,139.657162,Asia/Tokyo,LEGO Set,2.07,7.16,1,22:00,05:00
+995,Daniel Johnson,8407 Hughes Meadows,Chicago,USA,41.881174,-87.641282,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+996,Jasmine Terry,83564 Barnes Fort,Cape Town,South Africa,-33.920323,18.434865,Africa/Johannesburg,Game Console,3.45,4.36,1,22:00,05:00
+997,Jennifer Clark,368 Johnson Shore Apt. 499,Toronto,Canada,43.645641,-79.361105,America/Toronto,RC Car,2.24,7.87,1,22:00,05:00
+998,Tracy Molina,24480 Jeremy Plaza Suite 423,Dubai,UAE,25.218009,55.253377,Asia/Dubai,Puzzle 1000pcs,0.77,4.44,1,22:00,05:00
+999,Stephen Hodge,6449 Bridges Loop Apt. 037,Chicago,USA,41.868358,-87.625751,America/Chicago,Teddy Bear,0.35,3.33,1,22:00,05:00
+1000,Candice Robinson,400 Reeves Tunnel,Cape Town,South Africa,-33.911811,18.422666,Africa/Johannesburg,Puzzle 1000pcs,0.92,7.53,1,22:00,05:00
+1001,Michael Jackson,728 Jessica Overpass,Toronto,Canada,43.637444,-79.361558,America/Toronto,RC Car,1.92,6.23,1,22:00,05:00
+1002,Matthew Scott,58712 Phillips Village Apt. 589,Dubai,UAE,25.186489,55.279699,Asia/Dubai,LEGO Set,2.65,2.84,1,22:00,05:00
+1003,Joshua Martinez,7703 Cole Lodge,Tokyo,Japan,35.668119,139.632843,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1004,William Harris,53844 Schultz Flats,Berlin,Germany,52.537726,13.413969,Europe/Berlin,Teddy Bear,0.77,9.0,1,22:00,05:00
+1005,Stacy Mccall,948 Wiggins Landing,Los Angeles,USA,34.053078,-118.230541,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1006,Matthew Ritter,36959 Barber Divide Suite 926,Toronto,Canada,43.655063,-79.336087,America/Toronto,Game Console,3.47,8.84,1,22:00,05:00
+1007,Roy Bradley,3615 Thompson Shores,Sao Paulo,Brazil,-23.561062,-46.636385,America/Sao_Paulo,Drone,0.9,8.47,1,22:00,05:00
+1008,Stephanie Mathis,39224 Jocelyn Turnpike,Berlin,Germany,52.510172,13.408579,Europe/Berlin,Doll,0.62,1.9,1,22:00,05:00
+1009,Alison Young,7000 Peters Row Apt. 792,Rome,Italy,41.899751,12.50371,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+1010,Becky Johnson,930 Brittany Row Apt. 469,Dubai,UAE,25.197127,55.276616,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+1011,Eric Lewis,172 Veronica Mission,New York,USA,40.720427,-73.994448,America/New_York,Action Figure,0.22,0.75,1,22:00,05:00
+1012,Shannon Rice,70034 Wong Union,Sao Paulo,Brazil,-23.555986,-46.62081,America/Sao_Paulo,Board Game,1.81,6.33,1,22:00,05:00
+1013,Elizabeth Anderson,593 Elizabeth Forges Apt. 475,Singapore,Singapore,1.37053,103.8369,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+1014,Brittany Steele,67032 Patterson Trail Apt. 152,Toronto,Canada,43.642967,-79.332638,America/Toronto,Football,0.53,6.76,1,22:00,05:00
+1015,Cindy Montgomery,6160 David Throughway Apt. 690,Cape Town,South Africa,-33.919123,18.435673,Africa/Johannesburg,Teddy Bear,1.02,14.29,1,22:00,05:00
+1016,Jeffery Snyder,1948 Allison Corners,Madrid,Spain,40.426278,-3.68674,Europe/Madrid,Puzzle 1000pcs,1.38,7.1,1,22:00,05:00
+1017,William Torres,23816 Snyder Flat Suite 493,Dubai,UAE,25.191214,55.261239,Asia/Dubai,Puzzle 1000pcs,1.1,7.07,1,22:00,05:00
+1018,Melissa Williamson,329 Buckley Place Suite 446,Sao Paulo,Brazil,-23.557429,-46.625492,America/Sao_Paulo,Drone,1.48,13.12,1,22:00,05:00
+1019,Kayla Mercer,8627 Mathew Course,Chicago,USA,41.858223,-87.641797,America/Chicago,Game Console,2.16,4.95,1,22:00,05:00
+1020,Nicole Cox,79211 Lawrence Street,Rome,Italy,41.911343,12.507104,Europe/Rome,Drone,1.79,12.17,1,22:00,05:00
+1021,Nicole Ford,53357 Cooke Valley,Cape Town,South Africa,-33.907323,18.42216,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+1022,Erica Little,40893 Kane Tunnel Apt. 451,Dubai,UAE,25.197903,55.262072,Asia/Dubai,Doll,0.31,4.57,1,22:00,05:00
+1023,Levi Roman,18579 Melissa Bridge,Dubai,UAE,25.220174,55.259779,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+1024,David Wright,235 Keller Field Apt. 214,Singapore,Singapore,1.335659,103.818297,Asia/Singapore,Drone,0.67,11.56,1,22:00,05:00
+1025,Donald Gonzales,46719 Diane Shore,Tokyo,Japan,35.666606,139.633862,Asia/Tokyo,Game Console,2.23,8.31,1,22:00,05:00
+1026,Christopher Baker,6719 Kelly Knoll Apt. 947,Berlin,Germany,52.530934,13.422131,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+1027,Terry Garcia,82562 Kathleen Highway Apt. 154,Toronto,Canada,43.668912,-79.334479,America/Toronto,Football,0.48,5.86,1,22:00,05:00
+1028,Jennifer Wright,76044 Angela Causeway Suite 145,Toronto,Canada,43.655073,-79.327207,America/Toronto,Board Game,1.24,6.45,1,22:00,05:00
+1029,Steven Smith,4742 Sherry Bypass,Chicago,USA,41.859251,-87.610755,America/Chicago,Football,0.58,5.74,1,22:00,05:00
+1030,Teresa Hendricks,669 Nicole Place,Sydney,Australia,-33.862911,151.19273,Australia/Sydney,Doll,0.78,2.89,1,22:00,05:00
+1031,William Delgado,9406 Silva Cliff Apt. 308,Toronto,Canada,43.659603,-79.338677,America/Toronto,RC Car,0.92,8.9,1,22:00,05:00
+1032,Erin Martin,536 Richard Prairie Apt. 189,New York,USA,40.706115,-74.016606,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+1033,Adrienne Leon,89777 Hamilton Springs Suite 360,Tokyo,Japan,35.684583,139.662694,Asia/Tokyo,Action Figure,0.29,0.51,1,22:00,05:00
+1034,George Rhodes,8169 Mark Harbors,Berlin,Germany,52.52685,13.39029,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+1035,Cynthia Thompson,025 Coleman Bridge Apt. 130,Rome,Italy,41.902514,12.489967,Europe/Rome,Teddy Bear,0.52,9.37,1,22:00,05:00
+1036,Patricia Miles,5782 Marissa Lodge Suite 459,Chicago,USA,41.868516,-87.637269,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+1037,Donald Pham,7625 Abigail Park,Sao Paulo,Brazil,-23.556076,-46.636097,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1038,Cindy Williams,21887 Gregory Burg Suite 102,London,UK,51.508079,-0.130369,Europe/London,Football,0.55,5.3,1,22:00,05:00
+1039,Tanner Cruz,6722 Sherman Port,Dubai,UAE,25.221714,55.276266,Asia/Dubai,Board Game,0.89,5.38,1,22:00,05:00
+1040,Theresa Conway,747 Hubbard Landing,New York,USA,40.71161,-74.019458,America/New_York,Teddy Bear,1.2,14.13,1,22:00,05:00
+1041,Robert Rodriguez,41776 Coleman View Suite 344,New York,USA,40.710461,-73.986447,America/New_York,Football,0.5,6.69,1,22:00,05:00
+1042,Dan Kane,082 Rodriguez Wall Apt. 723,Dubai,UAE,25.190722,55.264784,Asia/Dubai,RC Car,1.11,6.18,1,22:00,05:00
+1043,Ann Smith,688 Chapman Rapids Suite 198,Rome,Italy,41.915703,12.49893,Europe/Rome,Board Game,1.46,9.83,1,22:00,05:00
+1044,Christopher Montoya,5590 Reed Expressway,Rome,Italy,41.913474,12.483623,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+1045,Joseph Perry,920 Calhoun Trace,Singapore,Singapore,1.345246,103.811171,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+1046,Alexandra Smith,0781 Alicia Unions Suite 769,Los Angeles,USA,34.065679,-118.257549,America/Los_Angeles,Football,0.49,6.91,1,22:00,05:00
+1047,Brenda Castaneda,726 Simpson Vista Apt. 760,Tokyo,Japan,35.68252,139.643477,Asia/Tokyo,Game Console,3.9,5.95,1,22:00,05:00
+1048,Lawrence Gordon,3729 George Rue Suite 514,Sao Paulo,Brazil,-23.530507,-46.617025,America/Sao_Paulo,Drone,0.9,6.44,1,22:00,05:00
+1049,Russell Ray,9055 Clarke Lodge,Sydney,Australia,-33.877482,151.221226,Australia/Sydney,Action Figure,0.39,0.57,1,22:00,05:00
+1050,Frederick Pennington,7039 West Valley Suite 039,Berlin,Germany,52.510207,13.394603,Europe/Berlin,Puzzle 1000pcs,0.59,7.26,1,22:00,05:00
+1051,Adam Campos,7072 Davis Walks,Chicago,USA,41.87364,-87.633704,America/Chicago,Drone,0.77,10.42,1,22:00,05:00
+1052,Renee Combs,723 Rodriguez Meadow,Berlin,Germany,52.529436,13.421868,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+1053,Michael Bartlett,0001 Mcgee Trace Suite 628,Dubai,UAE,25.199498,55.258795,Asia/Dubai,Puzzle 1000pcs,0.98,5.82,1,22:00,05:00
+1054,Kenneth Jensen,33545 Ann Throughway,Berlin,Germany,52.503609,13.401901,Europe/Berlin,Drone,1.21,9.83,1,22:00,05:00
+1055,Jeff Schneider,41616 Maurice Flats Suite 182,New York,USA,40.713334,-73.987069,America/New_York,Drone,1.9,10.75,1,22:00,05:00
+1056,Leslie Allen,80081 Erin Curve,Sydney,Australia,-33.867813,151.200928,Australia/Sydney,Football,0.46,6.97,1,22:00,05:00
+1057,George Stewart,53001 Hood Creek Apt. 856,Sydney,Australia,-33.852684,151.222962,Australia/Sydney,RC Car,1.77,8.86,1,22:00,05:00
+1058,Lindsey Mueller,8224 Eric Forest Apt. 299,Singapore,Singapore,1.333904,103.804105,Asia/Singapore,Teddy Bear,0.66,11.64,1,22:00,05:00
+1059,Monica Barton,964 Morgan Village,Dubai,UAE,25.194935,55.260994,Asia/Dubai,Action Figure,0.1,0.82,1,22:00,05:00
+1060,Sophia Harvey,71094 Roberto Row,Madrid,Spain,40.403982,-3.716512,Europe/Madrid,Teddy Bear,0.62,11.45,1,22:00,05:00
+1061,Latasha Escobar,033 Jenkins Trail Apt. 160,Paris,France,48.860088,2.3504,Europe/Paris,Game Console,3.62,6.05,1,22:00,05:00
+1062,Miguel Mcbride,75291 Bruce Grove Apt. 271,Singapore,Singapore,1.366954,103.807288,Asia/Singapore,Game Console,2.52,8.04,1,22:00,05:00
+1063,Sara Hicks,6474 Bailey Ville Apt. 891,Berlin,Germany,52.521375,13.385234,Europe/Berlin,Drone,1.52,10.14,1,22:00,05:00
+1064,Brandi Morris,6195 Cynthia Islands,Berlin,Germany,52.534751,13.423632,Europe/Berlin,Football,0.46,6.63,1,22:00,05:00
+1065,Brian Nunez,968 Mccall Circle,Tokyo,Japan,35.670629,139.657252,Asia/Tokyo,Puzzle 1000pcs,1.3,3.44,1,22:00,05:00
+1066,Brady Schneider,791 Robin Groves,Chicago,USA,41.858655,-87.645323,America/Chicago,Board Game,1.82,5.26,1,22:00,05:00
+1067,Joseph Cunningham,2205 Carla Forges,Sydney,Australia,-33.882994,151.198971,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+1068,Brian Patterson,633 Rose Forge,Madrid,Spain,40.402727,-3.706925,Europe/Madrid,Drone,1.63,10.01,1,22:00,05:00
+1069,Teresa Moyer,0304 Richard Villages Suite 735,Madrid,Spain,40.41566,-3.689408,Europe/Madrid,Board Game,1.08,8.98,1,22:00,05:00
+1070,Ashley Oconnell,36026 Cynthia Union,Berlin,Germany,52.502037,13.385315,Europe/Berlin,Puzzle 1000pcs,1.48,7.24,1,22:00,05:00
+1071,Erin Gray,8646 Brent Gardens,Sao Paulo,Brazil,-23.547354,-46.624057,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1072,Joshua Allen,580 Micheal Pike Apt. 279,Tokyo,Japan,35.685185,139.667711,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1073,Troy Delgado,687 Newman Freeway Suite 489,New York,USA,40.70968,-74.013366,America/New_York,Puzzle 1000pcs,1.39,3.58,1,22:00,05:00
+1074,Toni Harris,0037 Benjamin Lake,Tokyo,Japan,35.693759,139.644171,Asia/Tokyo,LEGO Set,0.9,9.26,1,22:00,05:00
+1075,Deanna Griffith,755 Amanda Streets Suite 610,Madrid,Spain,40.410554,-3.714516,Europe/Madrid,Doll,0.75,4.49,1,22:00,05:00
+1076,Charles Donaldson,724 Randall Turnpike,Sao Paulo,Brazil,-23.544222,-46.648054,America/Sao_Paulo,Puzzle 1000pcs,1.46,7.17,1,22:00,05:00
+1077,Michele Mercado,6479 Chavez Motorway Suite 218,Sydney,Australia,-33.8627,151.20371,Australia/Sydney,Drone,1.47,8.54,1,22:00,05:00
+1078,Jacob Maynard,30467 Kevin Summit,Sao Paulo,Brazil,-23.567052,-46.633984,America/Sao_Paulo,Drone,1.45,6.91,1,22:00,05:00
+1079,Sandra Coleman,452 Annette Island,Berlin,Germany,52.537722,13.404749,Europe/Berlin,Action Figure,0.11,0.31,1,22:00,05:00
+1080,Ann Huerta,79621 Mejia Lock Apt. 322,Singapore,Singapore,1.342532,103.826877,Asia/Singapore,Action Figure,0.11,0.34,1,22:00,05:00
+1081,Erica Hamilton,51906 Myers Place Apt. 056,Berlin,Germany,52.504559,13.394068,Europe/Berlin,Football,0.45,5.68,1,22:00,05:00
+1082,Brian Greene,53785 Snow Villages Suite 005,Paris,France,48.867375,2.363004,Europe/Paris,Drone,1.79,13.86,1,22:00,05:00
+1083,Jessica Watson,7762 Jones Locks,Tokyo,Japan,35.682979,139.658556,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1084,Michael Mitchell,41047 Larry Key,Cape Town,South Africa,-33.940463,18.408336,Africa/Johannesburg,Teddy Bear,1.02,3.5,1,22:00,05:00
+1085,Tyler Norton,36026 William Keys Suite 113,Los Angeles,USA,34.038882,-118.258978,America/Los_Angeles,Doll,0.29,2.52,1,22:00,05:00
+1086,Jenny Frost,8342 Jones Falls,Madrid,Spain,40.427279,-3.703864,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+1087,Michelle Warren,520 Barbara Glen,Chicago,USA,41.863019,-87.641724,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+1088,Samantha Greer,9756 Megan Lock,Paris,France,48.84807,2.33905,Europe/Paris,Puzzle 1000pcs,0.86,6.32,1,22:00,05:00
+1089,Joshua Rios,12279 Michael Loop,Chicago,USA,41.888228,-87.628614,America/Chicago,Drone,1.72,9.72,1,22:00,05:00
+1090,Rebecca Flowers,22623 Gary Stravenue,Berlin,Germany,52.535923,13.423074,Europe/Berlin,Doll,0.77,3.05,1,22:00,05:00
+1091,Gregory Wells,177 Cox Mountain Apt. 907,Cape Town,South Africa,-33.944502,18.43635,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+1092,David Hernandez,4277 Sandra Turnpike Apt. 215,Cape Town,South Africa,-33.938327,18.406559,Africa/Johannesburg,Drone,1.86,6.52,1,22:00,05:00
+1093,Bonnie Riley,836 Douglas Flat,Sydney,Australia,-33.849598,151.221263,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+1094,Kimberly Smith,228 Douglas Alley,Sao Paulo,Brazil,-23.548356,-46.641127,America/Sao_Paulo,Doll,0.2,2.48,1,22:00,05:00
+1095,Stephen Bowman,335 Sandra Expressway,Rome,Italy,41.907216,12.482274,Europe/Rome,Board Game,1.85,7.75,1,22:00,05:00
+1096,Charles Arellano,78123 Sean Mills Apt. 985,Tokyo,Japan,35.682281,139.658199,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1097,John Bowers,1889 Garza Land Suite 758,Los Angeles,USA,34.033679,-118.25032,America/Los_Angeles,Drone,1.33,10.87,1,22:00,05:00
+1098,Justin Romero,02232 Moore Lodge,Toronto,Canada,43.634783,-79.344944,America/Toronto,Drone,0.63,14.01,1,22:00,05:00
+1099,Rebecca Martinez,3346 Cameron Crossing,Rome,Italy,41.9065,12.486054,Europe/Rome,Puzzle 1000pcs,1.49,3.55,1,22:00,05:00
+1100,Christopher Sanchez,9211 Washington Springs,New York,USA,40.726463,-74.01561,America/New_York,Teddy Bear,0.25,10.81,1,22:00,05:00
+1101,Lauren Wagner,723 Amanda Rue,Los Angeles,USA,34.050149,-118.240803,America/Los_Angeles,Doll,0.79,4.32,1,22:00,05:00
+1102,Traci Alvarado,71566 Robertson Cove Suite 415,Tokyo,Japan,35.678824,139.666074,Asia/Tokyo,Action Figure,0.35,0.46,1,22:00,05:00
+1103,Corey King,82460 Kim Expressway,London,UK,51.498781,-0.116408,Europe/London,Drone,1.6,10.68,1,22:00,05:00
+1104,Sarah Whitney,81553 Simmons Pass,Toronto,Canada,43.635279,-79.346357,America/Toronto,Doll,0.47,2.01,1,22:00,05:00
+1105,Tracy Gentry,733 Wesley Mission Suite 521,Berlin,Germany,52.533138,13.388278,Europe/Berlin,Drone,1.27,10.02,1,22:00,05:00
+1106,Michelle West,147 Evans Lock,Paris,France,48.863673,2.34831,Europe/Paris,Puzzle 1000pcs,1.37,5.92,1,22:00,05:00
+1107,Christine Nicholson,522 Everett Land,Sydney,Australia,-33.871863,151.206903,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+1108,Tracy Caldwell,02329 Cain Ramp,Chicago,USA,41.863874,-87.644715,America/Chicago,Drone,1.96,10.62,1,22:00,05:00
+1109,Anita Schroeder,50315 Renee Valleys Apt. 352,Rome,Italy,41.887522,12.484906,Europe/Rome,Drone,1.92,9.32,1,22:00,05:00
+1110,Angela Tran,2149 Chaney Mews Apt. 421,Los Angeles,USA,34.056264,-118.247355,America/Los_Angeles,Game Console,2.58,7.14,1,22:00,05:00
+1111,Alexandra Brooks,744 Green Valleys,Los Angeles,USA,34.047059,-118.224059,America/Los_Angeles,Football,0.41,5.29,1,22:00,05:00
+1112,Angel Stevens,389 Montoya Unions,Cape Town,South Africa,-33.921315,18.406046,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+1113,Diana Rodriguez,2893 Ashley Plaza Suite 667,Madrid,Spain,40.396883,-3.701899,Europe/Madrid,LEGO Set,1.54,7.73,1,22:00,05:00
+1114,Nicholas Williams,53205 Austin Rue,Tokyo,Japan,35.674295,139.643813,Asia/Tokyo,Game Console,2.27,4.83,1,22:00,05:00
+1115,Michelle Oconnor,7898 Daniels Brook,Sydney,Australia,-33.870363,151.207297,Australia/Sydney,Doll,0.25,3.69,1,22:00,05:00
+1116,Judith Ellison,011 Spence Knoll,Tokyo,Japan,35.672585,139.639613,Asia/Tokyo,Action Figure,0.11,0.77,1,22:00,05:00
+1117,Brooke Bates,12445 Danny Rapid Suite 625,Madrid,Spain,40.426237,-3.697963,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+1118,Jason Copeland,8949 Jody Ramp,Sao Paulo,Brazil,-23.558146,-46.627494,America/Sao_Paulo,Teddy Bear,0.39,10.42,1,22:00,05:00
+1119,Roy Holt,4910 Delacruz Cliff,Tokyo,Japan,35.686505,139.668592,Asia/Tokyo,Football,0.5,5.04,1,22:00,05:00
+1120,Gwendolyn Gonzales,511 Anthony Crest,Sydney,Australia,-33.851353,151.19649,Australia/Sydney,Board Game,1.02,8.23,1,22:00,05:00
+1121,Stacey Parker,50969 Hayes Mountains,Singapore,Singapore,1.355282,103.803186,Asia/Singapore,Doll,0.44,1.66,1,22:00,05:00
+1122,Shannon Cummings,9803 Jessica Lakes,Dubai,UAE,25.222154,55.264398,Asia/Dubai,LEGO Set,2.65,5.17,1,22:00,05:00
+1123,Colin Ortiz,40533 Ward Shores,London,UK,51.491041,-0.108609,Europe/London,RC Car,1.04,6.79,1,22:00,05:00
+1124,Melissa Martinez,5733 Lee Lake Apt. 524,Los Angeles,USA,34.038369,-118.225613,America/Los_Angeles,LEGO Set,2.04,5.25,1,22:00,05:00
+1125,Mark Rasmussen,726 Thomas Dam,New York,USA,40.721332,-74.014079,America/New_York,Drone,1.18,8.92,1,22:00,05:00
+1126,Andrew French,143 Brown River Suite 944,Berlin,Germany,52.537663,13.42098,Europe/Berlin,Board Game,1.68,7.52,1,22:00,05:00
+1127,Edward Mora,833 Steven Light,Madrid,Spain,40.417145,-3.703623,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+1128,Lindsey Clark,14889 Shannon Shoal,Berlin,Germany,52.502618,13.386156,Europe/Berlin,LEGO Set,1.17,11.63,1,22:00,05:00
+1129,Daniel Ware,359 Chloe Springs Suite 541,Sydney,Australia,-33.88474,151.219819,Australia/Sydney,Drone,1.03,9.66,1,22:00,05:00
+1130,Pamela Johnson,69218 Luke Ranch,Los Angeles,USA,34.066051,-118.243683,America/Los_Angeles,Drone,1.12,14.87,1,22:00,05:00
+1131,Ashley Rogers,30433 Perez Ports Suite 500,Cape Town,South Africa,-33.935094,18.442205,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+1132,Stephen Sanders,82556 Carrillo Road,Madrid,Spain,40.435245,-3.698971,Europe/Madrid,Drone,0.6,14.4,1,22:00,05:00
+1133,Philip King,6136 Sandra Walk Apt. 914,Madrid,Spain,40.407732,-3.713764,Europe/Madrid,Doll,0.71,2.24,1,22:00,05:00
+1134,Hannah Jones,460 Timothy Lodge Apt. 972,Dubai,UAE,25.205213,55.252619,Asia/Dubai,Game Console,2.14,4.54,1,22:00,05:00
+1135,Jillian Beltran,338 Mark Branch Apt. 345,Sao Paulo,Brazil,-23.565581,-46.647714,America/Sao_Paulo,RC Car,2.29,6.48,1,22:00,05:00
+1136,Gina Odonnell,01784 Richard Stream,Rome,Italy,41.921097,12.489132,Europe/Rome,Doll,0.58,4.93,1,22:00,05:00
+1137,Jennifer Brewer,11248 Maria Hills,Sao Paulo,Brazil,-23.552391,-46.643463,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1138,Mitchell Dixon,83136 Wright Lane,Paris,France,48.837235,2.359874,Europe/Paris,LEGO Set,2.02,2.04,1,22:00,05:00
+1139,Theresa Martinez,1692 William Terrace,New York,USA,40.719708,-74.009473,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+1140,Courtney Woods,0285 Smith Mountain Suite 413,Cape Town,South Africa,-33.909831,18.430151,Africa/Johannesburg,Football,0.53,5.71,1,22:00,05:00
+1141,Christopher Mcgee,014 Bruce Parkways,Dubai,UAE,25.199855,55.274852,Asia/Dubai,LEGO Set,0.81,5.7,1,22:00,05:00
+1142,Kimberly Herrera,306 Benjamin Ridges,Toronto,Canada,43.648853,-79.358154,America/Toronto,RC Car,1.96,9.96,1,22:00,05:00
+1143,John Bailey,570 Jose Center Suite 730,Toronto,Canada,43.634669,-79.342477,America/Toronto,Board Game,1.0,6.96,1,22:00,05:00
+1144,Jesus Torres,472 Erickson Freeway,Paris,France,48.838072,2.351914,Europe/Paris,Game Console,2.42,5.18,1,22:00,05:00
+1145,Allen Smith,051 Ross Rue,Dubai,UAE,25.210337,55.255238,Asia/Dubai,Action Figure,0.25,0.69,1,22:00,05:00
+1146,Donna Lang,26977 Howard Point,Sydney,Australia,-33.859247,151.216187,Australia/Sydney,Drone,0.69,7.15,1,22:00,05:00
+1147,Bruce Porter,389 Molly Groves,Los Angeles,USA,34.037297,-118.226357,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1148,Larry Martin,05900 Jason Shores Suite 464,Dubai,UAE,25.211919,55.290478,Asia/Dubai,Action Figure,0.28,0.78,1,22:00,05:00
+1149,Marcus Schultz,45678 Robert Brook Suite 746,Singapore,Singapore,1.350257,103.837316,Asia/Singapore,LEGO Set,2.63,5.23,1,22:00,05:00
+1150,Karen Burton,9485 Allison Valley,Dubai,UAE,25.224604,55.261761,Asia/Dubai,Football,0.5,6.03,1,22:00,05:00
+1151,Brett Thompson,1624 Sullivan Common Suite 921,New York,USA,40.728152,-74.017018,America/New_York,Puzzle 1000pcs,1.03,4.58,1,22:00,05:00
+1152,Jennifer Brown,8950 Anderson Terrace Suite 927,Berlin,Germany,52.507784,13.388272,Europe/Berlin,LEGO Set,2.98,4.26,1,22:00,05:00
+1153,Barbara Gardner,94657 Wilkerson Junctions Suite 570,Sao Paulo,Brazil,-23.553547,-46.650322,America/Sao_Paulo,Drone,1.06,6.57,1,22:00,05:00
+1154,Lindsay Obrien,222 Pamela Crest Suite 295,Sydney,Australia,-33.884931,151.208499,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+1155,Nicole Smith,4059 Jennifer Valleys,Dubai,UAE,25.194816,55.255114,Asia/Dubai,Doll,0.7,4.38,1,22:00,05:00
+1156,Lisa Dyer,287 Robinson Highway,Rome,Italy,41.914564,12.514142,Europe/Rome,Game Console,2.88,4.57,1,22:00,05:00
+1157,Emily Nicholson,454 Stephanie Parkways,Madrid,Spain,40.419957,-3.720379,Europe/Madrid,LEGO Set,1.44,10.9,1,22:00,05:00
+1158,Jeffrey Hayes,3054 Jonathan Heights Apt. 777,Sao Paulo,Brazil,-23.567899,-46.648199,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1159,Angelica Hoffman,45476 Christopher Harbor,Berlin,Germany,52.502632,13.412103,Europe/Berlin,RC Car,2.24,7.81,1,22:00,05:00
+1160,Jennifer Casey,89764 Reed Drives,Tokyo,Japan,35.686279,139.639624,Asia/Tokyo,Game Console,2.02,6.3,1,22:00,05:00
+1161,Kevin Martinez,599 Lopez Brook Apt. 383,Cape Town,South Africa,-33.927776,18.428908,Africa/Johannesburg,LEGO Set,1.64,5.28,1,22:00,05:00
+1162,Veronica Perez,1192 Morgan Turnpike,Toronto,Canada,43.63539,-79.366523,America/Toronto,Game Console,3.58,5.16,1,22:00,05:00
+1163,Yvette Harper,195 Cynthia Squares Apt. 608,Tokyo,Japan,35.661239,139.650656,Asia/Tokyo,Football,0.54,5.89,1,22:00,05:00
+1164,Tammy Smith,740 Mahoney Drive,Toronto,Canada,43.636577,-79.365252,America/Toronto,Game Console,2.87,9.76,1,22:00,05:00
+1165,Joseph Medina,0820 Bartlett Locks Suite 138,Cape Town,South Africa,-33.93059,18.427447,Africa/Johannesburg,Drone,0.81,8.78,1,22:00,05:00
+1166,Samantha Johnson,3749 Blake Field Apt. 019,Paris,France,48.848243,2.371011,Europe/Paris,Drone,0.68,10.56,1,22:00,05:00
+1167,Katherine Williams,548 Steven Glen Suite 151,Dubai,UAE,25.207178,55.252984,Asia/Dubai,Board Game,1.53,5.21,1,22:00,05:00
+1168,Hunter Miller,290 Sarah Burg Suite 696,Los Angeles,USA,34.045862,-118.236986,America/Los_Angeles,Football,0.52,5.66,1,22:00,05:00
+1169,Jeffrey Mcdonald,8127 Mcdonald Orchard Suite 762,Tokyo,Japan,35.678844,139.643726,Asia/Tokyo,Doll,0.3,3.09,1,22:00,05:00
+1170,Robert Martin,99198 Johnson Freeway,Cape Town,South Africa,-33.908478,18.423937,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+1171,Allison Rogers,21471 Michele Point Suite 695,Toronto,Canada,43.640631,-79.337632,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+1172,Robert Smith,63079 Reynolds Shores,Berlin,Germany,52.50737,13.424595,Europe/Berlin,Teddy Bear,0.56,9.66,1,22:00,05:00
+1173,Michael Romero,41918 Mcdonald Isle Apt. 967,Chicago,USA,41.869723,-87.642024,America/Chicago,Doll,0.23,1.6,1,22:00,05:00
+1174,Gary Faulkner,49146 Isaiah Rapid Apt. 521,Toronto,Canada,43.642434,-79.358257,America/Toronto,Drone,1.08,10.99,1,22:00,05:00
+1175,Catherine Franklin,5117 Eaton Alley,Chicago,USA,41.86594,-87.642757,America/Chicago,Teddy Bear,0.22,11.13,1,22:00,05:00
+1176,Christina Avery,28965 Heather Plains,Berlin,Germany,52.526195,13.4204,Europe/Berlin,Board Game,1.1,5.44,1,22:00,05:00
+1177,Chelsea Kelly,692 Christopher Underpass Suite 500,Cape Town,South Africa,-33.930006,18.410954,Africa/Johannesburg,Game Console,3.76,9.27,1,22:00,05:00
+1178,Ian Myers,4194 White Pike Apt. 098,Los Angeles,USA,34.03694,-118.228391,America/Los_Angeles,Board Game,0.95,6.27,1,22:00,05:00
+1179,Curtis Robertson,682 Robbins Prairie Apt. 537,Paris,France,48.849318,2.349382,Europe/Paris,LEGO Set,2.41,7.87,1,22:00,05:00
+1180,Marvin Austin,2479 Lee Orchard Suite 067,Dubai,UAE,25.206219,55.282384,Asia/Dubai,LEGO Set,2.07,4.8,1,22:00,05:00
+1181,Stacy Patton,931 Sandoval Spring Apt. 481,Chicago,USA,41.89216,-87.611065,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+1182,Judy Thomas,52629 Michael Islands,Cape Town,South Africa,-33.91836,18.406695,Africa/Johannesburg,Action Figure,0.21,0.66,1,22:00,05:00
+1183,Connie Swanson,80790 Goodwin Light,Chicago,USA,41.870973,-87.634845,America/Chicago,Football,0.49,6.16,1,22:00,05:00
+1184,Rita Aguirre,7329 Stephens Bridge Apt. 625,Sydney,Australia,-33.851953,151.212659,Australia/Sydney,Board Game,1.86,6.71,1,22:00,05:00
+1185,Kevin Torres,0801 Matthew Island Apt. 155,Toronto,Canada,43.646906,-79.354775,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+1186,Jessica Terry,3137 Ray Springs Suite 317,London,UK,51.509422,-0.142427,Europe/London,Football,0.5,5.46,1,22:00,05:00
+1187,Connie Maldonado,897 Jacob Forge,New York,USA,40.71141,-74.001155,America/New_York,Football,0.49,5.74,1,22:00,05:00
+1188,Christine Adams,103 Sparks Lock,Madrid,Spain,40.409481,-3.708505,Europe/Madrid,Board Game,1.05,4.46,1,22:00,05:00
+1189,Ryan Morgan,8256 Leonard Terrace Apt. 108,Singapore,Singapore,1.335397,103.833504,Asia/Singapore,Teddy Bear,0.99,14.12,1,22:00,05:00
+1190,Norman Estrada,3653 Mullen Hollow,Los Angeles,USA,34.036944,-118.249291,America/Los_Angeles,Doll,0.32,2.65,1,22:00,05:00
+1191,Matthew Hall,5483 Jessica Falls Suite 939,London,UK,51.517208,-0.117061,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1192,Dillon Newman,25884 Jose Club,Dubai,UAE,25.214895,55.280393,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+1193,Stefanie Stone,492 Jesus Burgs,Paris,France,48.867925,2.348352,Europe/Paris,Game Console,3.52,4.07,1,22:00,05:00
+1194,Victoria Sanchez,741 James Turnpike,Sydney,Australia,-33.868294,151.219746,Australia/Sydney,Puzzle 1000pcs,0.73,6.62,1,22:00,05:00
+1195,William York,47909 George Estates,Toronto,Canada,43.650048,-79.346382,America/Toronto,Football,0.54,5.92,1,22:00,05:00
+1196,Chris Holmes,616 Patel Island,Cape Town,South Africa,-33.941465,18.437932,Africa/Johannesburg,Puzzle 1000pcs,0.71,5.25,1,22:00,05:00
+1197,Dylan Watson,38940 Kimberly Manor Suite 025,Rome,Italy,41.884004,12.481958,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+1198,Megan Dalton,25668 Patricia Stream Suite 491,Cape Town,South Africa,-33.918546,18.418286,Africa/Johannesburg,Puzzle 1000pcs,1.19,5.02,1,22:00,05:00
+1199,Stephanie Crosby,39202 Holmes Station,Cape Town,South Africa,-33.917279,18.416085,Africa/Johannesburg,Game Console,3.57,9.53,1,22:00,05:00
+1200,Katherine Thomas,731 Troy Port,Chicago,USA,41.89719,-87.61003,America/Chicago,Game Console,3.83,7.44,1,22:00,05:00
+1201,Angela Silva,873 Peters Burgs,Berlin,Germany,52.539207,13.393168,Europe/Berlin,Action Figure,0.22,0.63,1,22:00,05:00
+1202,Nathan Randall,73561 Carly Crossroad,Paris,France,48.859381,2.350261,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+1203,Tanya Velez,56165 Sean Estates,Chicago,USA,41.859382,-87.622239,America/Chicago,Drone,0.88,14.2,1,22:00,05:00
+1204,Taylor Baker,67888 Ellis Square Suite 205,Berlin,Germany,52.511353,13.394322,Europe/Berlin,Teddy Bear,0.65,7.42,1,22:00,05:00
+1205,Dawn Morton,47251 Kevin Dale,New York,USA,40.699673,-73.991612,America/New_York,Drone,1.99,7.16,1,22:00,05:00
+1206,Jesse Gonzales,374 Charles Fields Apt. 030,Berlin,Germany,52.51913,13.387751,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+1207,Susan Snow,52807 Reynolds Ports,Berlin,Germany,52.532716,13.411592,Europe/Berlin,Game Console,3.88,7.52,1,22:00,05:00
+1208,Kristin Vaughan,4330 Sandoval Cliff,Rome,Italy,41.911471,12.494758,Europe/Rome,Drone,1.22,13.42,1,22:00,05:00
+1209,Mary Torres,78618 Jordan Views Apt. 542,Tokyo,Japan,35.688503,139.651334,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1210,Kevin Vazquez,20784 Brown Viaduct Apt. 034,Sao Paulo,Brazil,-23.566856,-46.627448,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1211,Brian Reilly,64114 Woods Manor Apt. 108,London,UK,51.503044,-0.114863,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1212,Cheryl Conley,74188 Wright Oval,Sao Paulo,Brazil,-23.553217,-46.637913,America/Sao_Paulo,Game Console,2.19,8.19,1,22:00,05:00
+1213,Carrie Lawrence,3328 Amanda Courts Apt. 670,New York,USA,40.702388,-73.991178,America/New_York,Action Figure,0.19,0.94,1,22:00,05:00
+1214,Michael Martin,34478 Campbell Pike Apt. 825,Sao Paulo,Brazil,-23.541438,-46.617211,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1215,Kaitlin Ramirez,14569 Meghan Roads,Paris,France,48.839661,2.336409,Europe/Paris,Doll,0.45,2.08,1,22:00,05:00
+1216,Benjamin Tate,5669 Doyle Stream Apt. 064,Toronto,Canada,43.651313,-79.348528,America/Toronto,Football,0.48,6.49,1,22:00,05:00
+1217,Charlene Thomas,840 Sarah Knoll Suite 002,Dubai,UAE,25.192576,55.252311,Asia/Dubai,Drone,1.06,12.74,1,22:00,05:00
+1218,Joe Torres,914 Hawkins Drive,Madrid,Spain,40.415254,-3.720498,Europe/Madrid,Football,0.43,6.64,1,22:00,05:00
+1219,Thomas Morales,820 Martinez Drive,Dubai,UAE,25.191255,55.28434,Asia/Dubai,Drone,1.01,10.81,1,22:00,05:00
+1220,Deborah Pruitt,0470 Lawrence Pass Suite 351,Berlin,Germany,52.506738,13.411856,Europe/Berlin,RC Car,1.06,7.51,1,22:00,05:00
+1221,Brooke Lewis,50894 Jeffery Harbor,Toronto,Canada,43.659646,-79.331307,America/Toronto,Football,0.54,6.67,1,22:00,05:00
+1222,Kevin Solis,963 Mark Row,Cape Town,South Africa,-33.923985,18.430602,Africa/Johannesburg,Teddy Bear,0.59,6.7,1,22:00,05:00
+1223,David Lucas,278 Michael Green Suite 502,New York,USA,40.716728,-74.024053,America/New_York,Board Game,1.91,6.25,1,22:00,05:00
+1224,Sydney Dyer,38389 Scott Ville Suite 797,Toronto,Canada,43.639069,-79.366373,America/Toronto,LEGO Set,1.34,3.92,1,22:00,05:00
+1225,Samantha Henderson,353 Ryan Light Suite 459,Sydney,Australia,-33.886273,151.22765,Australia/Sydney,Drone,1.61,6.4,1,22:00,05:00
+1226,Luis Morrison,5940 Martinez Cape,Rome,Italy,41.887107,12.489486,Europe/Rome,Board Game,1.51,9.61,1,22:00,05:00
+1227,Taylor Smith,47525 Benjamin Track,Berlin,Germany,52.537557,13.389832,Europe/Berlin,Doll,0.39,1.55,1,22:00,05:00
+1228,Michelle Jimenez,786 Wright Oval,Sydney,Australia,-33.87615,151.204867,Australia/Sydney,Teddy Bear,0.86,6.34,1,22:00,05:00
+1229,James Williamson,2622 Cherry Coves Apt. 494,Tokyo,Japan,35.670959,139.632993,Asia/Tokyo,RC Car,2.1,8.5,1,22:00,05:00
+1230,Charlene Jones,80865 Andrews Grove,Los Angeles,USA,34.060701,-118.23205,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1231,David Shaffer,8476 Roberts Mount,Tokyo,Japan,35.669174,139.655535,Asia/Tokyo,Drone,1.06,11.72,1,22:00,05:00
+1232,John Armstrong,47927 Andrew Plains,Singapore,Singapore,1.359605,103.838921,Asia/Singapore,Teddy Bear,0.54,10.3,1,22:00,05:00
+1233,Kimberly Mcdonald,587 Murray Union,Tokyo,Japan,35.674156,139.650741,Asia/Tokyo,Action Figure,0.28,0.99,1,22:00,05:00
+1234,Derek Dennis,3138 Ryan Corner Suite 470,Toronto,Canada,43.631919,-79.336657,America/Toronto,Board Game,1.66,8.54,1,22:00,05:00
+1235,Debra Castaneda,226 Bradley Courts Apt. 525,Tokyo,Japan,35.659376,139.635802,Asia/Tokyo,Board Game,0.9,5.23,1,22:00,05:00
+1236,Ashley Mercado,6007 Edward Brook Apt. 884,New York,USA,40.702323,-73.996988,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+1237,Caleb Harvey,70072 Collins Trafficway,London,UK,51.500102,-0.116321,Europe/London,Puzzle 1000pcs,1.15,4.44,1,22:00,05:00
+1238,Molly Dawson,82967 Black Courts,New York,USA,40.70196,-73.996685,America/New_York,Board Game,1.4,9.44,1,22:00,05:00
+1239,Dwayne Wright,253 Kimberly Village,Sydney,Australia,-33.849265,151.221358,Australia/Sydney,Board Game,1.49,6.29,1,22:00,05:00
+1240,David Castillo,266 Allison Shores Suite 033,Paris,France,48.843942,2.357391,Europe/Paris,Football,0.41,5.38,1,22:00,05:00
+1241,Patricia Brown,4630 Chelsea Shore,Sydney,Australia,-33.849119,151.226831,Australia/Sydney,Drone,1.43,13.48,1,22:00,05:00
+1242,Lisa Jones,36611 Craig Knoll,Singapore,Singapore,1.340275,103.820097,Asia/Singapore,Football,0.46,6.44,1,22:00,05:00
+1243,Maria Shannon,35466 Jenkins Burgs Suite 242,Toronto,Canada,43.648031,-79.342781,America/Toronto,Game Console,2.9,7.81,1,22:00,05:00
+1244,Chad Hale,0208 Cooper Lights,London,UK,51.521897,-0.128553,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1245,Ashley Robertson,875 Tommy Ports,Madrid,Spain,40.413708,-3.699424,Europe/Madrid,Drone,1.75,13.14,1,22:00,05:00
+1246,Joy Taylor,69388 Michele Circle Suite 570,New York,USA,40.723277,-74.008904,America/New_York,RC Car,1.81,6.07,1,22:00,05:00
+1247,Jerry Jensen,88601 Edward Flats,Sao Paulo,Brazil,-23.563472,-46.638082,America/Sao_Paulo,RC Car,1.44,9.24,1,22:00,05:00
+1248,William Dickson,87496 Williams Flat Apt. 782,Los Angeles,USA,34.045529,-118.235105,America/Los_Angeles,Board Game,0.71,9.17,1,22:00,05:00
+1249,Pamela Gordon,48331 Robertson Villages Suite 148,Sao Paulo,Brazil,-23.541486,-46.633642,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1250,Kristen Werner,0803 Sarah Way Suite 189,Madrid,Spain,40.409112,-3.684299,Europe/Madrid,LEGO Set,2.98,3.24,1,22:00,05:00
+1251,Debra Ross,8116 Aguilar Brook,Singapore,Singapore,1.354724,103.807569,Asia/Singapore,RC Car,2.11,10.26,1,22:00,05:00
+1252,Shelly Stevenson,4850 Christopher Place,Paris,France,48.856984,2.351745,Europe/Paris,LEGO Set,2.13,11.27,1,22:00,05:00
+1253,Carl Rosales,55708 Daniels Via Apt. 249,Sao Paulo,Brazil,-23.560628,-46.634191,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1254,Alex Stark,20862 Hines Mount Apt. 124,Sao Paulo,Brazil,-23.543873,-46.647385,America/Sao_Paulo,Drone,0.96,11.42,1,22:00,05:00
+1255,Jessica Bridges,0454 Koch Plains,Sydney,Australia,-33.855139,151.189793,Australia/Sydney,Puzzle 1000pcs,0.9,5.93,1,22:00,05:00
+1256,Jerome Parker,97318 David Circle Suite 382,Singapore,Singapore,1.335314,103.836198,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+1257,Linda Nelson,8386 Jennifer Pike,London,UK,51.507426,-0.126472,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1258,Michelle Johns,34965 Matthew Crescent Apt. 139,Singapore,Singapore,1.369073,103.834577,Asia/Singapore,Game Console,3.55,6.07,1,22:00,05:00
+1259,Debra Turner,750 Brittney Passage,Chicago,USA,41.868861,-87.641419,America/Chicago,RC Car,0.81,6.18,1,22:00,05:00
+1260,Marie Oliver,2149 Stacy Walk Apt. 607,Madrid,Spain,40.396863,-3.721006,Europe/Madrid,Action Figure,0.23,0.5,1,22:00,05:00
+1261,Jacob Peterson,69727 Justin Station,Berlin,Germany,52.506825,13.399986,Europe/Berlin,Board Game,1.33,7.02,1,22:00,05:00
+1262,Jeffrey Reynolds,26938 Anderson Green,Los Angeles,USA,34.050226,-118.231125,America/Los_Angeles,LEGO Set,2.37,10.09,1,22:00,05:00
+1263,Morgan Tucker,3396 Brown Route Suite 698,Toronto,Canada,43.641444,-79.330924,America/Toronto,Game Console,2.22,7.82,1,22:00,05:00
+1264,Sarah Liu,99508 Williams Green Suite 637,Los Angeles,USA,34.043925,-118.248591,America/Los_Angeles,Doll,0.22,2.32,1,22:00,05:00
+1265,Carlos Guzman,20821 Jesse Springs Apt. 345,Madrid,Spain,40.423712,-3.719768,Europe/Madrid,LEGO Set,2.16,9.89,1,22:00,05:00
+1266,Bryan Morgan,3869 George Shoals,New York,USA,40.696674,-74.005107,America/New_York,Game Console,3.04,9.77,1,22:00,05:00
+1267,Thomas Johnson,727 Lee Coves,London,UK,51.524685,-0.128871,Europe/London,Puzzle 1000pcs,0.84,6.41,1,22:00,05:00
+1268,Scott Morris,098 Emily Mountains Apt. 779,Paris,France,48.876578,2.364874,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+1269,Michael Roberts,81125 Erika Inlet,Paris,France,48.871523,2.364451,Europe/Paris,Puzzle 1000pcs,1.23,7.44,1,22:00,05:00
+1270,Scott Gregory,37960 Matthew Plaza,Chicago,USA,41.859127,-87.644884,America/Chicago,Board Game,1.18,7.71,1,22:00,05:00
+1271,Corey Harrison,1613 Flynn Groves Suite 610,Sydney,Australia,-33.854006,151.209897,Australia/Sydney,LEGO Set,2.97,11.58,1,22:00,05:00
+1272,Linda Davis,530 Christy Burg Suite 120,Dubai,UAE,25.197687,55.276151,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+1273,Christopher Cook,1445 Moss Turnpike,Madrid,Spain,40.412807,-3.699296,Europe/Madrid,Puzzle 1000pcs,1.44,7.71,1,22:00,05:00
+1274,Justin Hoffman,240 Stacy Center Apt. 196,Madrid,Spain,40.436275,-3.689516,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+1275,James Schultz,034 Morales Key,Chicago,USA,41.892894,-87.614751,America/Chicago,Action Figure,0.11,0.65,1,22:00,05:00
+1276,Benjamin Nguyen,355 Burke Pike,Los Angeles,USA,34.044254,-118.236778,America/Los_Angeles,Football,0.43,5.89,1,22:00,05:00
+1277,Alison Lam,0995 Barker Isle,Los Angeles,USA,34.051487,-118.242073,America/Los_Angeles,Drone,1.65,11.94,1,22:00,05:00
+1278,Shannon Faulkner,4459 Matthew Light Suite 262,Los Angeles,USA,34.036419,-118.223966,America/Los_Angeles,Doll,0.74,4.18,1,22:00,05:00
+1279,Michelle Cobb,1211 Anderson Park Suite 420,Toronto,Canada,43.659837,-79.340378,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+1280,Kelly Lopez,73915 Donovan Path,Sydney,Australia,-33.859783,151.192918,Australia/Sydney,Board Game,1.91,8.6,1,22:00,05:00
+1281,Andrea Chaney,11111 Jimenez Turnpike Suite 828,Tokyo,Japan,35.658787,139.644029,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1282,Jenna Smith,425 Marshall Hollow Apt. 404,Dubai,UAE,25.202278,55.260135,Asia/Dubai,RC Car,0.95,5.62,1,22:00,05:00
+1283,Kelly Mclaughlin,6909 John Cliffs,Sao Paulo,Brazil,-23.546812,-46.645774,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1284,Rachel Cisneros,06863 Rios Points Apt. 534,Berlin,Germany,52.523077,13.385067,Europe/Berlin,Action Figure,0.16,0.57,1,22:00,05:00
+1285,Mary Flynn,90789 Dennis Ferry,Berlin,Germany,52.512786,13.399601,Europe/Berlin,Drone,1.33,11.41,1,22:00,05:00
+1286,Brianna Jacobs,3831 Bernard Road Apt. 201,Toronto,Canada,43.635333,-79.366647,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+1287,Melinda Diaz,22351 Nelson Field,Dubai,UAE,25.193556,55.277999,Asia/Dubai,RC Car,1.05,9.66,1,22:00,05:00
+1288,Edward Chandler,0632 Toni Ways Apt. 946,Cape Town,South Africa,-33.91179,18.405474,Africa/Johannesburg,Action Figure,0.4,0.39,1,22:00,05:00
+1289,Katherine Espinoza,5229 Alexander Park,Dubai,UAE,25.213061,55.269931,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+1290,Eric Schmidt,69083 Gordon Walk Apt. 319,New York,USA,40.732046,-74.012674,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+1291,Peter Hansen,7836 Lori Overpass Apt. 648,Toronto,Canada,43.659086,-79.364912,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+1292,Brandon Baldwin,91430 Preston Gateway,London,UK,51.526776,-0.12143,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1293,Gina Davis,0520 Fry Lakes,Sydney,Australia,-33.869863,151.203232,Australia/Sydney,Teddy Bear,0.73,6.4,1,22:00,05:00
+1294,Joseph Bowman,2448 Bond Points,Sao Paulo,Brazil,-23.533577,-46.625256,America/Sao_Paulo,Teddy Bear,0.33,12.03,1,22:00,05:00
+1295,Lynn Wilson,8772 Nicholas Orchard,Tokyo,Japan,35.690834,139.632465,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1296,Carla Anderson,32772 Kevin Valleys Apt. 515,Chicago,USA,41.875775,-87.630502,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+1297,Phyllis Mitchell,1919 Henry Trail Suite 507,Sao Paulo,Brazil,-23.54445,-46.638811,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1298,Thomas Allen,05255 Mclean Drive,Chicago,USA,41.873162,-87.610492,America/Chicago,Drone,1.9,6.86,1,22:00,05:00
+1299,Joe Wilkerson,71678 Cunningham Way,Madrid,Spain,40.403985,-3.721701,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+1300,Stephanie Smith,87355 Patel Locks,Sydney,Australia,-33.859898,151.1991,Australia/Sydney,Puzzle 1000pcs,0.99,6.44,1,22:00,05:00
+1301,Jennifer Maldonado,490 Bell Neck,Chicago,USA,41.884212,-87.634785,America/Chicago,Teddy Bear,0.98,13.38,1,22:00,05:00
+1302,Alisha Patterson,92852 Ramirez Lakes,Sydney,Australia,-33.873516,151.214593,Australia/Sydney,LEGO Set,0.8,2.83,1,22:00,05:00
+1303,Dana Cunningham,1091 Joseph Lakes,Madrid,Spain,40.422456,-3.687461,Europe/Madrid,Game Console,3.15,7.44,1,22:00,05:00
+1304,Charles Smith,854 Kimberly Walks,London,UK,51.515149,-0.144018,Europe/London,Puzzle 1000pcs,0.98,6.22,1,22:00,05:00
+1305,Shawn Hughes,00959 Dunlap Turnpike,Berlin,Germany,52.511935,13.390009,Europe/Berlin,Action Figure,0.16,0.87,1,22:00,05:00
+1306,Eric Lopez,69691 Banks River Suite 385,New York,USA,40.708552,-73.993301,America/New_York,Action Figure,0.25,0.66,1,22:00,05:00
+1307,Melissa Turner,2656 Gray Shore,Tokyo,Japan,35.677759,139.663053,Asia/Tokyo,Board Game,1.96,9.39,1,22:00,05:00
+1308,Tanya Taylor,29502 Lowery Rapid,Chicago,USA,41.89258,-87.621991,America/Chicago,Football,0.56,5.25,1,22:00,05:00
+1309,John Andrews,12857 Acosta Island Suite 405,Chicago,USA,41.881103,-87.623694,America/Chicago,RC Car,2.25,5.25,1,22:00,05:00
+1310,Richard Adams,87765 Lucas Valley Suite 602,Los Angeles,USA,34.052446,-118.249158,America/Los_Angeles,Puzzle 1000pcs,1.48,6.29,1,22:00,05:00
+1311,Anna Murray,6786 Nguyen Skyway Apt. 683,Toronto,Canada,43.643094,-79.329166,America/Toronto,RC Car,1.92,8.11,1,22:00,05:00
+1312,Tina Thompson,33400 Barnes Shoal,Tokyo,Japan,35.675818,139.642817,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1313,Roy Middleton,4409 Robertson Hollow Apt. 255,Sao Paulo,Brazil,-23.56654,-46.620509,America/Sao_Paulo,Board Game,0.88,9.14,1,22:00,05:00
+1314,Gregory Lewis,39892 Garcia Trail Apt. 357,Toronto,Canada,43.669367,-79.342929,America/Toronto,Doll,0.37,4.05,1,22:00,05:00
+1315,Ariel Underwood,516 Beasley Trail Apt. 561,Berlin,Germany,52.502974,13.395199,Europe/Berlin,Drone,1.16,6.75,1,22:00,05:00
+1316,Amanda Combs,07656 Davis Lights,London,UK,51.514461,-0.110192,Europe/London,Board Game,0.79,8.4,1,22:00,05:00
+1317,Joel Caldwell,191 Michael Course,Sydney,Australia,-33.860928,151.197005,Australia/Sydney,Action Figure,0.28,0.59,1,22:00,05:00
+1318,Kenneth Miller,704 Ryan Lights,Chicago,USA,41.870754,-87.618289,America/Chicago,Game Console,2.49,5.62,1,22:00,05:00
+1319,James Martinez,690 John Hollow,Rome,Italy,41.8872,12.498335,Europe/Rome,Teddy Bear,0.56,7.0,1,22:00,05:00
+1320,Thomas Martinez,648 Renee Groves Apt. 641,London,UK,51.493253,-0.115876,Europe/London,Teddy Bear,0.58,14.63,1,22:00,05:00
+1321,Sarah Ward,86059 Matthew Ramp,Berlin,Germany,52.538071,13.416309,Europe/Berlin,Action Figure,0.32,0.51,1,22:00,05:00
+1322,Christopher Washington,8386 Erica Spur Apt. 890,Dubai,UAE,25.217072,55.254622,Asia/Dubai,Game Console,3.73,7.31,1,22:00,05:00
+1323,Holly Greene,790 Ashley Forest,Tokyo,Japan,35.660163,139.632219,Asia/Tokyo,Puzzle 1000pcs,0.68,7.03,1,22:00,05:00
+1324,Elizabeth Haley,810 Jordan Underpass,Sydney,Australia,-33.85008,151.210567,Australia/Sydney,Puzzle 1000pcs,0.98,3.64,1,22:00,05:00
+1325,Sarah Price,5163 Jones Cliff,New York,USA,40.720266,-73.997471,America/New_York,Drone,1.13,12.62,1,22:00,05:00
+1326,Amanda Johnson,67232 Katie Freeway,New York,USA,40.729538,-74.000432,America/New_York,Board Game,1.58,6.51,1,22:00,05:00
+1327,Sarah Rhodes,4390 Gavin Forge Suite 322,Madrid,Spain,40.404124,-3.68435,Europe/Madrid,Action Figure,0.19,0.97,1,22:00,05:00
+1328,Julie Farley,6165 Lewis Fort Apt. 542,Rome,Italy,41.920467,12.511656,Europe/Rome,Coal,0.2,0.5,0,22:00,05:00
+1329,Luke Graham,89463 Michelle Radial,London,UK,51.503661,-0.135291,Europe/London,Teddy Bear,0.28,5.88,1,22:00,05:00
+1330,Tommy Garcia,560 Collins Stream,Los Angeles,USA,34.038805,-118.261404,America/Los_Angeles,Action Figure,0.38,0.87,1,22:00,05:00
+1331,Sarah Montes,60919 Ashley Gateway Apt. 609,New York,USA,40.731287,-74.009041,America/New_York,Drone,1.27,10.64,1,22:00,05:00
+1332,Barbara Frost,275 Sally Lock Suite 710,Sydney,Australia,-33.853277,151.217215,Australia/Sydney,Game Console,2.38,8.99,1,22:00,05:00
+1333,Shelly Jones,413 Jodi Extension Suite 600,New York,USA,40.721366,-73.997896,America/New_York,Board Game,1.99,7.97,1,22:00,05:00
+1334,Amy Collins,4536 Elizabeth Lakes,Singapore,Singapore,1.365035,103.835013,Asia/Singapore,Game Console,2.08,6.69,1,22:00,05:00
+1335,Robin White,17306 Heather Estate Suite 924,Chicago,USA,41.885081,-87.614523,America/Chicago,Board Game,0.93,6.2,1,22:00,05:00
+1336,Tonya Black,57518 Spears Flat,Chicago,USA,41.878647,-87.611701,America/Chicago,Puzzle 1000pcs,0.67,7.85,1,22:00,05:00
+1337,Harold Flores,16841 Miller Harbors,Paris,France,48.873162,2.342191,Europe/Paris,Teddy Bear,0.49,8.8,1,22:00,05:00
+1338,Lori Little,65182 Bentley Island,London,UK,51.495923,-0.118279,Europe/London,Board Game,1.9,9.57,1,22:00,05:00
+1339,Nicole Garrett,8884 Caroline Road,Sydney,Australia,-33.868179,151.225037,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+1340,Elizabeth Robbins,9837 Young Turnpike Suite 887,New York,USA,40.717421,-74.012858,America/New_York,LEGO Set,1.37,9.22,1,22:00,05:00
+1341,Drew Baker,13701 Erica Hill Suite 032,Berlin,Germany,52.514181,13.389054,Europe/Berlin,Teddy Bear,0.73,13.78,1,22:00,05:00
+1342,Kelly Pratt,1459 Peters Hollow,Berlin,Germany,52.504954,13.404496,Europe/Berlin,RC Car,1.18,7.77,1,22:00,05:00
+1343,Christie Nash,427 Bishop Lakes,London,UK,51.50198,-0.112112,Europe/London,RC Car,0.98,8.07,1,22:00,05:00
+1344,Sarah Gonzales,2004 Hernandez Centers,Dubai,UAE,25.202374,55.256395,Asia/Dubai,LEGO Set,1.4,10.71,1,22:00,05:00
+1345,Vincent Green,657 Stewart Alley Apt. 423,Toronto,Canada,43.635497,-79.355619,America/Toronto,Puzzle 1000pcs,1.24,7.5,1,22:00,05:00
+1346,Tracy Stanton,76237 Martinez Centers Suite 979,Chicago,USA,41.884748,-87.611865,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+1347,Samuel White,714 Andrew Views,Madrid,Spain,40.428793,-3.695227,Europe/Madrid,Puzzle 1000pcs,1.0,7.62,1,22:00,05:00
+1348,Kirsten York,41934 Ryan Brook,Dubai,UAE,25.217826,55.256057,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+1349,Andrea Peck,67494 Daniels Springs,New York,USA,40.723495,-74.01654,America/New_York,Doll,0.46,3.59,1,22:00,05:00
+1350,George Wilson,788 Guzman Roads Apt. 816,New York,USA,40.710173,-74.014421,America/New_York,Puzzle 1000pcs,0.75,3.76,1,22:00,05:00
+1351,Robert Morris,9332 Caitlin Stravenue Suite 372,Rome,Italy,41.890274,12.487646,Europe/Rome,RC Car,2.49,6.73,1,22:00,05:00
+1352,Tony Tucker,835 Turner Landing,Dubai,UAE,25.201966,55.269756,Asia/Dubai,Teddy Bear,0.9,9.03,1,22:00,05:00
+1353,Lori Hampton,8539 Wright Wall,Chicago,USA,41.865647,-87.615605,America/Chicago,Drone,0.92,7.19,1,22:00,05:00
+1354,Shawna Parker,05107 Bryant Gateway Apt. 768,New York,USA,40.703754,-74.018313,America/New_York,LEGO Set,2.04,2.91,1,22:00,05:00
+1355,Melissa Weiss,83774 Jones Plains,New York,USA,40.708014,-74.005001,America/New_York,Board Game,0.99,6.56,1,22:00,05:00
+1356,Sara Jefferson,976 Jeremy Walk,New York,USA,40.713195,-74.000245,America/New_York,RC Car,1.42,11.6,1,22:00,05:00
+1357,Megan Kim,6751 Shaun Gateway,Sao Paulo,Brazil,-23.553777,-46.640506,America/Sao_Paulo,LEGO Set,0.5,8.6,1,22:00,05:00
+1358,Jose Garcia,254 Paul Fall Apt. 824,Paris,France,48.845079,2.351082,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+1359,Becky Graham,758 Debbie Path,Madrid,Spain,40.411343,-3.711626,Europe/Madrid,LEGO Set,2.21,9.7,1,22:00,05:00
+1360,Zachary Boyd,52163 Sandra Tunnel,Chicago,USA,41.871348,-87.620148,America/Chicago,Game Console,3.06,6.23,1,22:00,05:00
+1361,Amanda Warner,4689 Hall Parkway Suite 222,Sydney,Australia,-33.877762,151.212673,Australia/Sydney,Teddy Bear,0.33,11.91,1,22:00,05:00
+1362,Samantha Ramos,127 Brown Plains Suite 279,Los Angeles,USA,34.033842,-118.224967,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1363,Melissa Spence,9133 Roth Crescent Apt. 958,Los Angeles,USA,34.035195,-118.241837,America/Los_Angeles,Football,0.6,5.4,1,22:00,05:00
+1364,Susan Lee,49660 Cory Lake Suite 919,Sao Paulo,Brazil,-23.564353,-46.648187,America/Sao_Paulo,RC Car,2.32,10.32,1,22:00,05:00
+1365,Colleen Shepard,8845 Shari Cliffs Apt. 327,Dubai,UAE,25.221073,55.289805,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+1366,Eric Smith,63704 Hernandez Springs,Berlin,Germany,52.502708,13.40176,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+1367,Sharon Mitchell,1568 Flowers Coves Apt. 147,London,UK,51.515268,-0.142643,Europe/London,Game Console,2.12,9.83,1,22:00,05:00
+1368,Jason Fernandez,5119 Rosales Rest,Toronto,Canada,43.660699,-79.351115,America/Toronto,Action Figure,0.39,0.42,1,22:00,05:00
+1369,Mark Garza,6754 Andrew Lights Apt. 366,Cape Town,South Africa,-33.924529,18.4266,Africa/Johannesburg,Game Console,2.54,5.1,1,22:00,05:00
+1370,Seth Hernandez,602 Beth Estates,Chicago,USA,41.880976,-87.626115,America/Chicago,Action Figure,0.24,0.8,1,22:00,05:00
+1371,Beth Garcia,04004 Blackburn Ramp Apt. 223,Rome,Italy,41.893153,12.510499,Europe/Rome,RC Car,1.74,6.2,1,22:00,05:00
+1372,Douglas Williams,59906 Austin Dam Suite 255,New York,USA,40.714143,-74.014326,America/New_York,RC Car,2.38,6.89,1,22:00,05:00
+1373,Michelle Hunt,6070 Harris Shores,Cape Town,South Africa,-33.942839,18.443301,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+1374,Gabrielle Lopez,9719 Mitchell Circle Apt. 097,Paris,France,48.861907,2.371089,Europe/Paris,Action Figure,0.18,0.39,1,22:00,05:00
+1375,Daisy James,04355 Davis Field Suite 938,Singapore,Singapore,1.356559,103.812785,Asia/Singapore,LEGO Set,2.56,4.19,1,22:00,05:00
+1376,Crystal Richardson,42557 Megan Cove,London,UK,51.494469,-0.108936,Europe/London,Game Console,2.21,8.47,1,22:00,05:00
+1377,Douglas Williams,70229 Terri Views Suite 289,Berlin,Germany,52.537826,13.395294,Europe/Berlin,Game Console,3.1,8.9,1,22:00,05:00
+1378,Shelly Lewis,42779 Joshua Corner,Toronto,Canada,43.644041,-79.358858,America/Toronto,Puzzle 1000pcs,0.66,4.16,1,22:00,05:00
+1379,Richard Reed,63601 Thomas Loop Suite 392,Sao Paulo,Brazil,-23.553144,-46.647367,America/Sao_Paulo,Football,0.44,5.37,1,22:00,05:00
+1380,Veronica Roberts,9469 Lauren Tunnel,Dubai,UAE,25.191844,55.273586,Asia/Dubai,Coal,0.2,0.5,0,22:00,05:00
+1381,Alan Wilson,90661 Nicole Lodge,Chicago,USA,41.89351,-87.6171,America/Chicago,Board Game,0.79,4.43,1,22:00,05:00
+1382,Tony Becker,7873 Amber Brooks Apt. 342,Toronto,Canada,43.649271,-79.34121,America/Toronto,Action Figure,0.14,0.83,1,22:00,05:00
+1383,Michael Hays,18636 Richardson Locks Suite 786,New York,USA,40.716932,-74.010885,America/New_York,LEGO Set,2.41,8.44,1,22:00,05:00
+1384,Allison Juarez,1257 Castro Coves Apt. 281,New York,USA,40.698087,-73.995195,America/New_York,Game Console,2.03,9.8,1,22:00,05:00
+1385,Katherine Klein,1188 John Canyon,Cape Town,South Africa,-33.940646,18.433545,Africa/Johannesburg,Teddy Bear,0.4,8.77,1,22:00,05:00
+1386,Todd Howard,00965 Macdonald Circles Apt. 033,Tokyo,Japan,35.691896,139.662919,Asia/Tokyo,Football,0.43,5.11,1,22:00,05:00
+1387,Jaime Butler,838 Jimmy Drives Suite 841,Sao Paulo,Brazil,-23.559802,-46.631555,America/Sao_Paulo,LEGO Set,0.76,4.97,1,22:00,05:00
+1388,Kevin Smith,4889 Brandon Street Apt. 125,Rome,Italy,41.918258,12.493011,Europe/Rome,Board Game,0.73,6.56,1,22:00,05:00
+1389,Jennifer Jones,36609 Roy Harbors,Chicago,USA,41.872232,-87.638326,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+1390,Steve Pugh,5465 David Lock,Singapore,Singapore,1.336596,103.806582,Asia/Singapore,Teddy Bear,1.16,6.38,1,22:00,05:00
+1391,George Ford,0247 Henry Estates,Los Angeles,USA,34.056828,-118.258966,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1392,Brian Matthews,8418 Jones Estate,Chicago,USA,41.875245,-87.636406,America/Chicago,Puzzle 1000pcs,0.65,6.34,1,22:00,05:00
+1393,Amanda Ray,668 Tucker Spurs,London,UK,51.51239,-0.13632,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1394,Andrea Barton,259 Matthew Inlet Apt. 307,Singapore,Singapore,1.342716,103.836079,Asia/Singapore,LEGO Set,2.65,11.78,1,22:00,05:00
+1395,Jill Diaz,1384 Ayala Squares,Cape Town,South Africa,-33.918666,18.41691,Africa/Johannesburg,Football,0.56,5.23,1,22:00,05:00
+1396,Victoria Nichols,94398 Bianca Mill Suite 178,Berlin,Germany,52.538383,13.396139,Europe/Berlin,Drone,0.85,9.47,1,22:00,05:00
+1397,Robert Marshall,90105 Moore Junction,Paris,France,48.856368,2.351452,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+1398,Carolyn Hill,106 Wilson Course Apt. 956,Cape Town,South Africa,-33.907139,18.440964,Africa/Johannesburg,Action Figure,0.25,0.67,1,22:00,05:00
+1399,Marco Key,8796 Charles Mountains,Rome,Italy,41.904249,12.485605,Europe/Rome,Puzzle 1000pcs,1.03,6.88,1,22:00,05:00
+1400,Samantha Perkins,280 Christina Orchard Suite 994,Cape Town,South Africa,-33.914969,18.432224,Africa/Johannesburg,LEGO Set,1.01,10.51,1,22:00,05:00
+1401,Ashley Parsons,181 Molly Light Suite 436,Paris,France,48.858935,2.370505,Europe/Paris,Coal,0.2,0.5,0,22:00,05:00
+1402,Hunter Fowler,94549 Miles Rue,Dubai,UAE,25.219471,55.28356,Asia/Dubai,Drone,1.77,10.96,1,22:00,05:00
+1403,Jeffrey Little,153 Arthur Ranch,Singapore,Singapore,1.368618,103.8095,Asia/Singapore,Coal,0.2,0.5,0,22:00,05:00
+1404,Tracy Smith,8877 Lopez Creek,Sao Paulo,Brazil,-23.542341,-46.638202,America/Sao_Paulo,Puzzle 1000pcs,0.87,6.51,1,22:00,05:00
+1405,Sabrina Keller,31389 Tina Vista Suite 693,Sydney,Australia,-33.865536,151.208373,Australia/Sydney,Drone,0.64,9.29,1,22:00,05:00
+1406,Angela Madden,498 Timothy Inlet Apt. 149,Los Angeles,USA,34.042002,-118.263201,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1407,Kaitlyn Sanders,287 Wall Rapids Suite 714,Sao Paulo,Brazil,-23.564896,-46.632202,America/Sao_Paulo,Coal,0.2,0.5,0,22:00,05:00
+1408,Crystal Williams,85333 Anderson Trafficway,Cape Town,South Africa,-33.919106,18.404628,Africa/Johannesburg,LEGO Set,2.7,2.32,1,22:00,05:00
+1409,Tyler Orr,88067 Pierce Path Apt. 284,Cape Town,South Africa,-33.937957,18.410514,Africa/Johannesburg,Puzzle 1000pcs,1.18,7.38,1,22:00,05:00
+1410,Barry Herrera,264 Hunt Stream Apt. 817,Rome,Italy,41.911256,12.486722,Europe/Rome,RC Car,2.01,7.97,1,22:00,05:00
+1411,Angela Hill,8778 Elizabeth Trail Suite 200,Chicago,USA,41.868973,-87.646123,America/Chicago,Drone,1.64,9.6,1,22:00,05:00
+1412,Robert Cruz,34994 Macdonald Lakes Apt. 016,New York,USA,40.701556,-74.018652,America/New_York,Action Figure,0.28,0.35,1,22:00,05:00
+1413,Carrie Graham,66870 Michelle Mission Suite 607,Sao Paulo,Brazil,-23.551763,-46.640772,America/Sao_Paulo,Puzzle 1000pcs,0.66,7.02,1,22:00,05:00
+1414,Shannon Austin,915 Kennedy Isle,Sydney,Australia,-33.871831,151.200097,Australia/Sydney,Doll,0.56,4.46,1,22:00,05:00
+1415,Charles Moore,6476 Bell Rapids Suite 324,New York,USA,40.702381,-74.01949,America/New_York,Board Game,1.48,8.54,1,22:00,05:00
+1416,Matthew Willis,51999 Martinez Alley Apt. 917,London,UK,51.49491,-0.139731,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1417,Elizabeth Moreno,0765 Jason Drive,Tokyo,Japan,35.657995,139.66976,Asia/Tokyo,LEGO Set,1.29,11.44,1,22:00,05:00
+1418,Leslie Mason,65213 Kim Ranch Apt. 428,New York,USA,40.732022,-73.995933,America/New_York,Coal,0.2,0.5,0,22:00,05:00
+1419,Gabriella Mcguire,86349 David Estate,Sao Paulo,Brazil,-23.556267,-46.648119,America/Sao_Paulo,Doll,0.44,4.1,1,22:00,05:00
+1420,Dominic Jackson,14699 Young Isle Apt. 328,Los Angeles,USA,34.052287,-118.232698,America/Los_Angeles,Puzzle 1000pcs,0.98,7.34,1,22:00,05:00
+1421,Derrick Gordon,575 Wendy Village,New York,USA,40.704405,-74.019938,America/New_York,Teddy Bear,1.15,5.78,1,22:00,05:00
+1422,Daniel Lee,90433 Anderson Dam,Toronto,Canada,43.663369,-79.340846,America/Toronto,Drone,1.99,10.51,1,22:00,05:00
+1423,Christopher Mitchell,019 Timothy Coves Suite 475,Sao Paulo,Brazil,-23.54615,-46.632369,America/Sao_Paulo,Football,0.56,5.68,1,22:00,05:00
+1424,Steven Thomas,7463 Thompson Island Apt. 023,Paris,France,48.861539,2.369806,Europe/Paris,Puzzle 1000pcs,0.74,7.99,1,22:00,05:00
+1425,Kristen Wagner,681 Green Streets,Tokyo,Japan,35.6592,139.636396,Asia/Tokyo,Football,0.42,5.03,1,22:00,05:00
+1426,Rodney Wyatt,00268 Katherine Lakes Apt. 262,Cape Town,South Africa,-33.910082,18.425985,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+1427,Robert Ford,878 Hall Island Apt. 907,Chicago,USA,41.895462,-87.643341,America/Chicago,Doll,0.41,1.75,1,22:00,05:00
+1428,Christian Mahoney,40592 Antonio Isle,Sao Paulo,Brazil,-23.539622,-46.642982,America/Sao_Paulo,RC Car,2.1,8.09,1,22:00,05:00
+1429,George Harvey,0871 Shane Drive,Singapore,Singapore,1.337718,103.804759,Asia/Singapore,LEGO Set,1.41,4.87,1,22:00,05:00
+1430,John Coleman,05636 Julia Manors Suite 053,Berlin,Germany,52.53428,13.421686,Europe/Berlin,Doll,0.51,3.69,1,22:00,05:00
+1431,Kaitlin Solomon,2275 Patel Flat,Paris,France,48.851547,2.359488,Europe/Paris,RC Car,2.29,11.94,1,22:00,05:00
+1432,Janice Stewart,3998 Livingston Port Apt. 941,New York,USA,40.717625,-74.000245,America/New_York,Board Game,1.61,7.36,1,22:00,05:00
+1433,Adam Foley,526 Melissa Orchard Suite 621,Chicago,USA,41.892222,-87.638174,America/Chicago,Puzzle 1000pcs,1.35,4.12,1,22:00,05:00
+1434,Jennifer Snyder,3296 Garcia Skyway Apt. 326,Dubai,UAE,25.203291,55.25454,Asia/Dubai,Action Figure,0.37,0.63,1,22:00,05:00
+1435,Kristine Vargas,084 Sandra Locks Apt. 013,Los Angeles,USA,34.039411,-118.259366,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1436,Jeffrey Delgado,3047 Young Islands,Paris,France,48.839179,2.345897,Europe/Paris,Board Game,1.61,6.86,1,22:00,05:00
+1437,Christian Herrera,140 Jason Well Apt. 278,London,UK,51.505583,-0.125997,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1438,Peter Davis,812 Lori Ways,New York,USA,40.732312,-73.995032,America/New_York,Doll,0.67,4.92,1,22:00,05:00
+1439,Benjamin Lara,4663 Eric Viaduct,Toronto,Canada,43.633233,-79.332294,America/Toronto,Coal,0.2,0.5,0,22:00,05:00
+1440,Barbara Austin,52504 Chambers Via,Los Angeles,USA,34.03787,-118.252744,America/Los_Angeles,Football,0.57,6.05,1,22:00,05:00
+1441,Zoe Johnson,9784 Tina Stravenue,Sydney,Australia,-33.853077,151.196663,Australia/Sydney,Puzzle 1000pcs,0.84,6.77,1,22:00,05:00
+1442,Thomas Young,63872 Wilson Locks,Chicago,USA,41.866044,-87.612122,America/Chicago,Action Figure,0.31,0.41,1,22:00,05:00
+1443,Dennis Wood,021 Stephanie Rapid Apt. 606,Sao Paulo,Brazil,-23.553029,-46.616796,America/Sao_Paulo,LEGO Set,1.9,10.94,1,22:00,05:00
+1444,Shelly Flores,89294 Anderson Inlet Suite 640,Toronto,Canada,43.634182,-79.340297,America/Toronto,Doll,0.6,4.38,1,22:00,05:00
+1445,Kenneth Stephens,5798 Dean Ramp,Sao Paulo,Brazil,-23.540787,-46.623831,America/Sao_Paulo,Drone,1.86,14.4,1,22:00,05:00
+1446,Patrick Martinez,03865 Houston Motorway Apt. 451,Madrid,Spain,40.431372,-3.719256,Europe/Madrid,Coal,0.2,0.5,0,22:00,05:00
+1447,Anthony Moore,75530 Sharp Burgs Apt. 121,Madrid,Spain,40.434533,-3.689509,Europe/Madrid,Game Console,2.19,5.31,1,22:00,05:00
+1448,Joel Davenport,48404 Sara Hills,Toronto,Canada,43.647877,-79.345172,America/Toronto,Puzzle 1000pcs,0.72,4.05,1,22:00,05:00
+1449,Deborah Joseph,05950 Zamora Mall Apt. 177,Toronto,Canada,43.66994,-79.343942,America/Toronto,Doll,0.21,4.64,1,22:00,05:00
+1450,Curtis Stokes,4935 Moreno Prairie,Rome,Italy,41.915562,12.48139,Europe/Rome,Football,0.48,5.7,1,22:00,05:00
+1451,Andre Hayes,32553 Emily Turnpike,Dubai,UAE,25.206499,55.271727,Asia/Dubai,Teddy Bear,1.13,8.51,1,22:00,05:00
+1452,Charles Henson,926 Yolanda Drive,Paris,France,48.843676,2.355996,Europe/Paris,Puzzle 1000pcs,0.79,6.3,1,22:00,05:00
+1453,Kyle Carey,765 Patrick Drives Suite 726,Sydney,Australia,-33.8713,151.20063,Australia/Sydney,Teddy Bear,1.2,12.67,1,22:00,05:00
+1454,Kelsey Lewis,589 Moore Lake,Los Angeles,USA,34.035786,-118.263043,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1455,Amanda Beard,86010 Jason Cape Suite 122,Singapore,Singapore,1.353889,103.825141,Asia/Singapore,LEGO Set,2.17,10.52,1,22:00,05:00
+1456,Anthony Rocha,2587 White Islands Apt. 325,Toronto,Canada,43.639985,-79.34883,America/Toronto,Board Game,1.81,9.7,1,22:00,05:00
+1457,Stephen Haynes,74179 Harrington Estate,Paris,France,48.875305,2.368761,Europe/Paris,Puzzle 1000pcs,0.51,4.87,1,22:00,05:00
+1458,Allen Smith,4143 Williams Pine,Toronto,Canada,43.651372,-79.356311,America/Toronto,RC Car,2.23,10.57,1,22:00,05:00
+1459,Kim Cooper,511 Angel Road,Berlin,Germany,52.526932,13.385166,Europe/Berlin,Coal,0.2,0.5,0,22:00,05:00
+1460,Matthew Russo,2626 Stephen Lodge Suite 950,Paris,France,48.870231,2.352959,Europe/Paris,Doll,0.4,4.86,1,22:00,05:00
+1461,John Townsend,2545 Karen Plaza,Berlin,Germany,52.509673,13.42394,Europe/Berlin,Puzzle 1000pcs,1.33,7.01,1,22:00,05:00
+1462,Brandon Flores,44401 Atkinson Center Suite 052,Tokyo,Japan,35.673364,139.667876,Asia/Tokyo,Drone,1.16,8.86,1,22:00,05:00
+1463,Robin Cole,55939 Wilson Circle Apt. 429,Chicago,USA,41.875596,-87.645817,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+1464,Joshua Smith,4551 Samantha Drives Suite 754,Berlin,Germany,52.533721,13.410093,Europe/Berlin,Action Figure,0.15,0.53,1,22:00,05:00
+1465,Misty Stone,2010 Timothy Landing Apt. 543,Los Angeles,USA,34.035931,-118.246203,America/Los_Angeles,Game Console,2.31,7.71,1,22:00,05:00
+1466,Joshua Miller,2754 Davidson Causeway,Rome,Italy,41.919624,12.479551,Europe/Rome,Drone,1.98,11.71,1,22:00,05:00
+1467,Mary Black,23094 David Street Suite 037,Cape Town,South Africa,-33.930575,18.413689,Africa/Johannesburg,Coal,0.2,0.5,0,22:00,05:00
+1468,George Scott,40772 Hayley Burgs,Sao Paulo,Brazil,-23.539299,-46.621858,America/Sao_Paulo,LEGO Set,1.19,11.35,1,22:00,05:00
+1469,Larry Garner,325 Keller Garden,Sydney,Australia,-33.887874,151.228692,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+1470,Laura Holt,9797 Nash Curve Suite 979,Los Angeles,USA,34.037873,-118.25322,America/Los_Angeles,Teddy Bear,0.69,7.34,1,22:00,05:00
+1471,Leonard Matthews,0039 Erik Landing,Dubai,UAE,25.193119,55.254827,Asia/Dubai,Puzzle 1000pcs,0.57,7.8,1,22:00,05:00
+1472,Nicole Walker,2621 Morris Centers,Los Angeles,USA,34.040612,-118.246904,America/Los_Angeles,Coal,0.2,0.5,0,22:00,05:00
+1473,Nancy Phillips,9184 Suarez Shores,New York,USA,40.728946,-73.999613,America/New_York,LEGO Set,0.79,5.43,1,22:00,05:00
+1474,Jessica King,5267 Turner Mountains,Paris,France,48.855956,2.35676,Europe/Paris,Drone,1.33,8.29,1,22:00,05:00
+1475,Julian Carlson,730 Ingram Trace,Los Angeles,USA,34.039914,-118.262518,America/Los_Angeles,Action Figure,0.33,0.45,1,22:00,05:00
+1476,Kenneth Moyer,322 Meyer Valley,Paris,France,48.841192,2.340878,Europe/Paris,Board Game,0.81,8.15,1,22:00,05:00
+1477,Marissa Brock,2094 Stokes Streets,Chicago,USA,41.868804,-87.630537,America/Chicago,Coal,0.2,0.5,0,22:00,05:00
+1478,Ashley Rollins,667 Bauer Village,Madrid,Spain,40.426608,-3.703968,Europe/Madrid,Puzzle 1000pcs,1.42,4.25,1,22:00,05:00
+1479,William Copeland,3671 Brian Wells Suite 050,Toronto,Canada,43.658552,-79.331522,America/Toronto,Puzzle 1000pcs,0.6,6.97,1,22:00,05:00
+1480,Dana Alexander,552 Willie Roads Apt. 589,Tokyo,Japan,35.668663,139.662064,Asia/Tokyo,Coal,0.2,0.5,0,22:00,05:00
+1481,Stephen Burns,0996 Ruiz Passage,Tokyo,Japan,35.686083,139.662936,Asia/Tokyo,Game Console,2.77,5.2,1,22:00,05:00
+1482,Lauren Martin,32707 Nelson Dale Apt. 312,Paris,France,48.851558,2.357508,Europe/Paris,Drone,1.85,14.62,1,22:00,05:00
+1483,Brianna Lopez,443 Smith Plain,London,UK,51.510875,-0.136061,Europe/London,Coal,0.2,0.5,0,22:00,05:00
+1484,Anthony Hart,3564 Brown Islands Suite 221,Chicago,USA,41.890462,-87.632625,America/Chicago,Board Game,0.79,7.94,1,22:00,05:00
+1485,Jason Garcia,94475 Thomas Plaza,Paris,France,48.842402,2.344778,Europe/Paris,LEGO Set,2.29,4.14,1,22:00,05:00
+1486,Jason Bennett,466 Strong Dale,Tokyo,Japan,35.68801,139.66625,Asia/Tokyo,Puzzle 1000pcs,0.78,4.06,1,22:00,05:00
+1487,Aaron Daniel,18199 Michelle Ramp,Toronto,Canada,43.635187,-79.355893,America/Toronto,Teddy Bear,0.77,10.76,1,22:00,05:00
+1488,Kelsey Vaughan,3807 Gray Locks,Sydney,Australia,-33.858552,151.202011,Australia/Sydney,Board Game,0.76,6.96,1,22:00,05:00
+1489,Jake Moss,65091 Kayla Grove Suite 246,New York,USA,40.73241,-74.009151,America/New_York,Drone,1.44,11.32,1,22:00,05:00
+1490,Victoria Doyle,772 Lisa Divide,Toronto,Canada,43.654127,-79.355614,America/Toronto,Game Console,3.98,9.47,1,22:00,05:00
+1491,Michael Castillo,51964 Andrea Manors Apt. 958,London,UK,51.492642,-0.109126,Europe/London,Action Figure,0.38,0.33,1,22:00,05:00
+1492,David Glenn,29224 Bowers Hill,Sydney,Australia,-33.888149,151.208096,Australia/Sydney,Coal,0.2,0.5,0,22:00,05:00
+1493,Michael Mitchell,513 Key Streets,Cape Town,South Africa,-33.931067,18.407291,Africa/Johannesburg,Football,0.52,5.79,1,22:00,05:00
+1494,James Holland,2594 Brett Unions Suite 672,Sao Paulo,Brazil,-23.531141,-46.633567,America/Sao_Paulo,Teddy Bear,1.04,14.25,1,22:00,05:00
+1495,Lisa Escobar,96757 Vanessa Fall,Los Angeles,USA,34.033372,-118.261787,America/Los_Angeles,Teddy Bear,1.19,13.34,1,22:00,05:00
+1496,Robert Hernandez,4251 Joe Harbors Suite 960,Sao Paulo,Brazil,-23.553073,-46.646492,America/Sao_Paulo,Doll,0.69,3.38,1,22:00,05:00
+1497,Kenneth Dunlap,0572 Mcdonald Ville,New York,USA,40.730164,-73.991279,America/New_York,LEGO Set,0.78,11.47,1,22:00,05:00
+1498,Barbara Marks,901 Ellis Station Suite 896,Los Angeles,USA,34.042749,-118.236183,America/Los_Angeles,Puzzle 1000pcs,0.77,3.85,1,22:00,05:00
+1499,Tracy Velazquez,1376 Reynolds Coves,Chicago,USA,41.881438,-87.645004,America/Chicago,Drone,1.65,13.99,1,22:00,05:00
+1500,Scott Williams,20100 Beasley Mission,Singapore,Singapore,1.348632,103.817671,Asia/Singapore,Action Figure,0.17,0.63,1,22:00,05:00
