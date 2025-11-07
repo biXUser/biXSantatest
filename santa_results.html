@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎅 Santa Delivery Results</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #c94b4b 0%, #4b134f 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .tabs {
+            display: flex;
+            background: #f5f5f5;
+            border-bottom: 2px solid #ddd;
+        }
+
+        .tab {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            border: none;
+            background: none;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .tab:hover {
+            background: #e0e0e0;
+        }
+
+        .tab.active {
+            background: white;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .tab-content {
+            display: none;
+            padding: 30px;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .score-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .score-value {
+            font-size: 4em;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .stat-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 10px 0;
+        }
+
+        .stat-label {
+            font-size: 1em;
+            color: #666;
+            font-weight: 600;
+        }
+
+        .bonus-list, .penalty-list {
+            margin: 20px 0;
+        }
+
+        .bonus-item, .penalty-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            margin-bottom: 8px;
+        }
+
+        .bonus-item {
+            background: rgba(76, 175, 80, 0.2);
+        }
+
+        .penalty-item {
+            background: rgba(244, 67, 54, 0.2);
+        }
+
+        #map {
+            height: 600px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .trip-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .trip-card {
+            background: #f9f9f9;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+        }
+
+        .trip-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ddd;
+        }
+
+        .trip-header h3 {
+            color: #667eea;
+        }
+
+        .badge {
+            background: #4CAF50;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.9em;
+        }
+
+        .legend {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 8px 0;
+        }
+
+        .legend-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .nice { background: #4CAF50; }
+        .naughty { background: #f44336; }
+        .depot { background: #2196F3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎅 Santa Delivery Results 🎄</h1>
+            <p>Vollständige Analyse der 1500-Kinder Lieferroute</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('dashboard')">📊 Dashboard</button>
+            <button class="tab" onclick="showTab('map')">🗺️ Karte</button>
+            <button class="tab" onclick="showTab('trips')">🛷 Trips</button>
+        </div>
+
+        <div id="dashboard" class="tab-content active">
+            <div class="score-card">
+                <h2>🏆 Final Score</h2>
+                <div class="score-value" id="totalScore">150</div>
+                <div id="scoreBreakdown"></div>
+            </div>
+
+            <div class="stats-grid" id="statsGrid"></div>
+        </div>
+
+        <div id="map-content" class="tab-content">
+            <div class="legend">
+                <h3>Legende</h3>
+                <div class="legend-item">
+                    <span class="legend-icon nice"></span>
+                    <span>Brave Kinder (Geschenke)</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon naughty"></span>
+                    <span>Unartige Kinder (Kohle)</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon depot"></span>
+                    <span>Nordpol Depot</span>
+                </div>
+            </div>
+            <div id="map"></div>
+        </div>
+
+        <div id="trips" class="tab-content">
+            <h2>🛷 Alle Trips im Detail</h2>
+            <div class="trip-list" id="tripList"></div>
+        </div>
+    </div>
+
+    <script>
+        let map = null;
+        let routeData = null;
+        let statsData = null;
+
+        // Load data
+        async function loadData() {
+            try {
+                const statsResponse = await fetch('http://127.0.0.1:5000/api/stats');
+                statsData = await statsResponse.json();
+
+                const routeResponse = await fetch('http://127.0.0.1:5000/api/route');
+                routeData = await routeResponse.json();
+
+                renderDashboard();
+            } catch (error) {
+                console.error('Error loading data:', error);
+                // Fallback: Show message to user
+                document.body.innerHTML = '<div style="padding: 40px; text-align: center;"><h1>⚠️ Verbindungsfehler</h1><p>Die App läuft auf Port 5000, ist aber nicht von außen erreichbar.</p><p><strong>Lösung:</strong> Öffne das Terminal und führe aus:<br><code>python app.py</code><br>Dann verwende Port-Forwarding in deiner Entwicklungsumgebung.</p></div>';
+            }
+        }
+
+        function showTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+
+            // Show selected tab
+            document.getElementById(tabName === 'map' ? 'map-content' : tabName).classList.add('active');
+            event.target.classList.add('active');
+
+            // Initialize map if needed
+            if (tabName === 'map' && !map && routeData) {
+                initMap();
+            }
+        }
+
+        function renderDashboard() {
+            if (!statsData) return;
+
+            // Score
+            document.getElementById('totalScore').textContent = statsData.score.total;
+
+            // Score breakdown
+            let breakdownHTML = '<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">';
+
+            if (statsData.score.bonuses && Object.keys(statsData.score.bonuses).length > 0) {
+                breakdownHTML += '<div><h3>✅ Bonuspunkte</h3><div class="bonus-list">';
+                for (const [key, value] of Object.entries(statsData.score.bonuses)) {
+                    breakdownHTML += `<div class="bonus-item"><span>${key.replace(/_/g, ' ')}</span><span>+${value}</span></div>`;
+                }
+                breakdownHTML += '</div></div>';
+            }
+
+            if (statsData.score.penalties && Object.keys(statsData.score.penalties).length > 0) {
+                breakdownHTML += '<div><h3>❌ Strafpunkte</h3><div class="penalty-list">';
+                for (const [key, value] of Object.entries(statsData.score.penalties)) {
+                    breakdownHTML += `<div class="penalty-item"><span>${key.replace(/_/g, ' ')}</span><span>${value}</span></div>`;
+                }
+                breakdownHTML += '</div></div>';
+            }
+
+            breakdownHTML += '</div>';
+            document.getElementById('scoreBreakdown').innerHTML = breakdownHTML;
+
+            // Stats
+            const stats = [
+                { icon: '🛷', value: statsData.total_trips, label: 'Total Trips' },
+                { icon: '🌍', value: statsData.total_distance_km.toFixed(2) + ' km', label: 'Gesamtdistanz' },
+                { icon: '📦', value: 1500 - statsData.children_not_delivered, label: 'Kinder beliefert' },
+                { icon: '⏰', value: statsData.late_deliveries, label: 'Verspätungen' },
+                { icon: '⚡', value: statsData.energy_depleted_count, label: 'Energie erschöpft' },
+                { icon: '⚖️', value: statsData.capacity_violations, label: 'Kapazitätsfehler' }
+            ];
+
+            let statsHTML = '';
+            stats.forEach(stat => {
+                statsHTML += `
+                    <div class="stat-card">
+                        <div class="stat-icon">${stat.icon}</div>
+                        <div class="stat-value">${stat.value}</div>
+                        <div class="stat-label">${stat.label}</div>
+                    </div>
+                `;
+            });
+            document.getElementById('statsGrid').innerHTML = statsHTML;
+
+            // Trips
+            if (statsData.trips) {
+                let tripsHTML = '';
+                statsData.trips.forEach(trip => {
+                    tripsHTML += `
+                        <div class="trip-card">
+                            <div class="trip-header">
+                                <h3>Trip ${trip.trip_number}</h3>
+                                <span class="badge">${trip.stops} Stopps</span>
+                            </div>
+                            <p><strong>Distanz:</strong> ${trip.total_distance_km.toFixed(2)} km</p>
+                            <p><strong>Lieferungen:</strong> ${trip.stops} Kinder</p>
+                        </div>
+                    `;
+                });
+                document.getElementById('tripList').innerHTML = tripsHTML;
+            }
+        }
+
+        function initMap() {
+            if (!routeData) return;
+
+            map = L.map('map').setView([30, 0], 2);
+
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '© OpenStreetMap contributors'
+            }).addTo(map);
+
+            routeData.features.forEach(feature => {
+                const props = feature.properties;
+
+                if (feature.geometry.type === 'Point') {
+                    let color = props.type === 'depot' ? '#2196F3' : (props.nice ? '#4CAF50' : '#f44336');
+                    let radius = props.type === 'depot' ? 10 : 5;
+
+                    const marker = L.circleMarker(
+                        [feature.geometry.coordinates[1], feature.geometry.coordinates[0]],
+                        {
+                            radius: radius,
+                            fillColor: color,
+                            color: '#fff',
+                            weight: 2,
+                            fillOpacity: 0.8
+                        }
+                    );
+
+                    if (props.type === 'delivery') {
+                        marker.bindPopup(`
+                            <strong>${props.name}</strong><br>
+                            ${props.city}, ${props.country}<br>
+                            Trip ${props.trip}, Stop #${props.stop_number}
+                        `);
+                    } else if (props.type === 'depot') {
+                        marker.bindPopup(`<strong>${props.name}</strong><br>Trip ${props.trip} Start/End`);
+                    }
+
+                    marker.addTo(map);
+                }
+            });
+        }
+
+        // Load data on page load
+        window.onload = loadData;
+    </script>
+</body>
+</html>
